@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T02:22:00+05:30",
+  "harvestedAt": "2026-12-27T03:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -6630,6 +6630,126 @@
       "comments": 260,
       "publishedAt": "2026-12-25T06:15:25Z",
       "creatorName": "Bhoomika Dash",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2234168957459219/",
+      "code": "2234168957459219",
+      "category": "travel",
+      "likes": 1600,
+      "comments": 230,
+      "publishedAt": "2026-12-25T05:00:55Z",
+      "creatorName": "Dale Philip",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1733613148354579/",
+      "code": "1733613148354579",
+      "category": "travel",
+      "likes": 3000,
+      "comments": 36,
+      "publishedAt": "2026-12-25T05:58:40Z",
+      "creatorName": "One World",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1489612276101085/",
+      "code": "1489612276101085",
+      "category": "family",
+      "likes": 12000,
+      "comments": 330,
+      "publishedAt": "2026-12-25T11:31:31Z",
+      "creatorName": "Daud Kim",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1492894388976556/",
+      "code": "1492894388976556",
+      "category": "animals",
+      "likes": 1700,
+      "comments": 11,
+      "publishedAt": "2026-12-25T13:24:00Z",
+      "creatorName": "Catty Tamil",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1819041436051968/",
+      "code": "1819041436051968",
+      "category": "animals",
+      "likes": 2500,
+      "comments": 100,
+      "publishedAt": "2026-12-26T13:17:06Z",
+      "creatorName": "Villager Jim",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1176863358407439/",
+      "code": "1176863358407439",
+      "category": "animals",
+      "likes": 9800,
+      "comments": 110,
+      "publishedAt": "2026-12-26T12:36:05Z",
+      "creatorName": "Girl With The Dogs",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1567173225239746/",
+      "code": "1567173225239746",
+      "category": "animals",
+      "likes": 2500,
+      "comments": 75,
+      "publishedAt": "2026-12-26T12:47:43Z",
+      "creatorName": "Chris Pisano",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3322984997891957/",
+      "code": "3322984997891957",
+      "category": "animals",
+      "likes": 2000,
+      "comments": 67,
+      "publishedAt": "2026-12-25T17:20:47Z",
+      "creatorName": "Drennon Davis",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1373724498157345/",
+      "code": "1373724498157345",
+      "category": "animals",
+      "likes": 63000,
+      "comments": 5800,
+      "publishedAt": "2026-12-25T00:27:17Z",
+      "creatorName": "Plies",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1187729650318076/",
+      "code": "1187729650318076",
+      "category": "animals",
+      "likes": 8800,
+      "comments": 130,
+      "publishedAt": "2026-12-25T14:30:06Z",
+      "creatorName": "Learn Chinese",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1728252705475826/",
+      "code": "1728252705475826",
+      "category": "animals",
+      "likes": 2000,
+      "comments": 19,
+      "publishedAt": "2026-12-25T23:02:21Z",
+      "creatorName": "LADbible Ireland",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/4611085745805429/",
+      "code": "4611085745805429",
+      "category": "animals",
+      "likes": 2600,
+      "comments": 21,
+      "publishedAt": "2026-12-25T02:47:42Z",
+      "creatorName": "9GAG TV",
       "username": null
     }
   ]
