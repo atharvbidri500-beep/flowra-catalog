@@ -1,6 +1,6 @@
 {
-  "harvestedAt": "2026-12-26T22:22:00+05:30",
-  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23",
+  "harvestedAt": "2026-12-26T23:22:00+05:30",
+  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23",
   "reels": [
     {
       "url": "https://www.facebook.com/reel/1723600329334582/",
@@ -6260,6 +6260,126 @@
       "comments": 51,
       "publishedAt": "2026-12-25T19:53:35Z",
       "creatorName": "ESPN MMA",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1702163408032925/",
+      "code": "1702163408032925",
+      "category": "food",
+      "likes": 2600,
+      "comments": 110,
+      "publishedAt": "2026-12-23T04:19:41Z",
+      "creatorName": "Bhukkadmahi",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1144646648391458/",
+      "code": "1144646648391458",
+      "category": "food",
+      "likes": 6900,
+      "comments": 140,
+      "publishedAt": "2026-12-24T21:47:28Z",
+      "creatorName": "The Food Ranger",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1082988138139060/",
+      "code": "1082988138139060",
+      "category": "food",
+      "likes": 2300,
+      "comments": 140,
+      "publishedAt": "2026-12-24T22:26:09Z",
+      "creatorName": "Tspeed",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1483984866615883/",
+      "code": "1483984866615883",
+      "category": "food",
+      "likes": 6100,
+      "comments": 190,
+      "publishedAt": "2026-12-23T03:30:14Z",
+      "creatorName": "Mahesh Kale",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1833241861228985/",
+      "code": "1833241861228985",
+      "category": "dance",
+      "likes": 13000,
+      "comments": 270,
+      "publishedAt": "2026-12-23T13:27:48Z",
+      "creatorName": "Aarti’s viral world",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1494771516140322/",
+      "code": "1494771516140322",
+      "category": "dance",
+      "likes": 14000,
+      "comments": 120,
+      "publishedAt": "2026-12-23T11:04:01Z",
+      "creatorName": "Nabanita Das",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2304027526879815/",
+      "code": "2304027526879815",
+      "category": "dance",
+      "likes": 2500,
+      "comments": 31,
+      "publishedAt": "2026-12-24T12:39:54Z",
+      "creatorName": "Archita official Dancer",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1521728953229763/",
+      "code": "1521728953229763",
+      "category": "dance",
+      "likes": 1800,
+      "comments": 61,
+      "publishedAt": "2026-12-25T10:47:22Z",
+      "creatorName": "Shakuntala Ray",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2100998080614518/",
+      "code": "2100998080614518",
+      "category": "tech",
+      "likes": 3300,
+      "comments": 34,
+      "publishedAt": "2026-12-25T14:25:49Z",
+      "creatorName": "Creative Soniya",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1168340002458925/",
+      "code": "1168340002458925",
+      "category": "tech",
+      "likes": 9900,
+      "comments": 57,
+      "publishedAt": "2026-12-25T03:42:38Z",
+      "creatorName": "Mr. Bindass Photoshoot",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1783347383214106/",
+      "code": "1783347383214106",
+      "category": "tech",
+      "likes": 2400,
+      "comments": 60,
+      "publishedAt": "2026-12-24T11:39:36Z",
+      "creatorName": "Beebom",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2292821795004748/",
+      "code": "2292821795004748",
+      "category": "tech",
+      "likes": 5300,
+      "comments": 24,
+      "publishedAt": "2026-12-23T10:38:31Z",
+      "creatorName": "Magic FB",
       "username": null
     }
   ]
