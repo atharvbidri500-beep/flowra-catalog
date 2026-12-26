@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-26T12:22:00+05:30",
- "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23",
+ "harvestedAt": "2026-12-26T14:22:00+05:30",
+ "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1723600329334582/",
@@ -5300,6 +5300,116 @@
    "comments": 94,
    "publishedAt": "2026-12-23T02:28:14Z",
    "creatorName": "Richa Dixit",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1364674702395736/",
+   "code": "1364674702395736",
+   "category": "festivals",
+   "likes": 15000,
+   "comments": 350,
+   "publishedAt": "2026-12-23T21:22:31Z",
+   "creatorName": "Maggie McGaugh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2225135454781601/",
+   "code": "2225135454781601",
+   "category": "tech",
+   "likes": 4100,
+   "comments": 97,
+   "publishedAt": "2026-12-23T10:08:44Z",
+   "creatorName": "Gale Shook",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/29581022631561562/",
+   "code": "29581022631561562",
+   "category": "tech",
+   "likes": 13000,
+   "comments": 86,
+   "publishedAt": "2026-12-25T18:35:15Z",
+   "creatorName": "Kuldeep Singhania",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1751910983387714/",
+   "code": "1751910983387714",
+   "category": "animals",
+   "likes": 36000,
+   "comments": 220,
+   "publishedAt": "2026-12-24T09:28:21Z",
+   "creatorName": "Thầy Beo U40",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2632466317250821/",
+   "code": "2632466317250821",
+   "category": "animals",
+   "likes": 3700,
+   "comments": 57,
+   "publishedAt": "2026-12-24T17:40:24Z",
+   "creatorName": "Drennon Davis",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1659662055294811/",
+   "code": "1659662055294811",
+   "category": "animals",
+   "likes": 3700,
+   "comments": 130,
+   "publishedAt": "2026-12-25T17:21:43Z",
+   "creatorName": "Drennon Davis",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1330445325907579/",
+   "code": "1330445325907579",
+   "category": "animals",
+   "likes": 3900,
+   "comments": 150,
+   "publishedAt": "2026-12-24T18:30:40Z",
+   "creatorName": "The Oreo Cat",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1546465400630766/",
+   "code": "1546465400630766",
+   "category": "animals",
+   "likes": 11000,
+   "comments": 110,
+   "publishedAt": "2026-12-25T22:00:37Z",
+   "creatorName": "The Pet Collective",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1778446907623156/",
+   "code": "1778446907623156",
+   "category": "animals",
+   "likes": 2300,
+   "comments": 49,
+   "publishedAt": "2026-12-25T11:22:05Z",
+   "creatorName": "Noureen Afrose",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1217436707515277/",
+   "code": "1217436707515277",
+   "category": "animals",
+   "likes": 3100,
+   "comments": 100,
+   "publishedAt": "2026-12-23T20:35:41Z",
+   "creatorName": "TeamCasp47",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1711007894096940/",
+   "code": "1711007894096940",
+   "category": "animals",
+   "likes": 13000,
+   "comments": 51,
+   "publishedAt": "2026-12-25T14:35:12Z",
+   "creatorName": "Betch",
    "username": null
   }
  ]
