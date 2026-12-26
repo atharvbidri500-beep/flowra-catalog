@@ -1,6 +1,6 @@
 {
-  "harvestedAt": "2026-12-26T20:22:00+05:30",
-  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23",
+  "harvestedAt": "2026-12-26T22:22:00+05:30",
+  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23",
   "reels": [
     {
       "url": "https://www.facebook.com/reel/1723600329334582/",
@@ -6180,6 +6180,86 @@
       "comments": 430,
       "publishedAt": "2026-12-21T09:09:32Z",
       "creatorName": "muse tech",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1692364062590972/",
+      "code": "1692364062590972",
+      "category": "animals",
+      "likes": 25000,
+      "comments": 320,
+      "publishedAt": "2026-12-25T12:00:44Z",
+      "creatorName": "Evan Era",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1073977215733506/",
+      "code": "1073977215733506",
+      "category": "animals",
+      "likes": 36000,
+      "comments": 550,
+      "publishedAt": "2026-12-23T09:32:01Z",
+      "creatorName": "Animals Asia",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2243782966213719/",
+      "code": "2243782966213719",
+      "category": "animals",
+      "likes": 2700,
+      "comments": 59,
+      "publishedAt": "2026-12-23T20:44:22Z",
+      "creatorName": "Juniper Fox",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1383949420450209/",
+      "code": "1383949420450209",
+      "category": "animals",
+      "likes": 1500,
+      "comments": 140,
+      "publishedAt": "2026-12-25T12:50:16Z",
+      "creatorName": "Anneka Svenska",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1872831910631526/",
+      "code": "1872831910631526",
+      "category": "animals",
+      "likes": 4700,
+      "comments": 230,
+      "publishedAt": "2026-12-26T15:56:07Z",
+      "creatorName": "Bunnie Xo",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1840024147259762/",
+      "code": "1840024147259762",
+      "category": "animals",
+      "likes": 17000,
+      "comments": 150,
+      "publishedAt": "2026-12-24T00:49:08Z",
+      "creatorName": "9GAG Aww",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/4460044190974258/",
+      "code": "4460044190974258",
+      "category": "animals",
+      "likes": 31000,
+      "comments": 140,
+      "publishedAt": "2026-12-26T09:33:15Z",
+      "creatorName": "Thầy Beo U40",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1800134827724098/",
+      "code": "1800134827724098",
+      "category": "comedy",
+      "likes": 2600,
+      "comments": 51,
+      "publishedAt": "2026-12-25T19:53:35Z",
+      "creatorName": "ESPN MMA",
       "username": null
     }
   ]
