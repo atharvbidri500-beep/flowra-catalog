@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-26T11:22:00+05:30",
- "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22",
+ "harvestedAt": "2026-12-26T12:22:00+05:30",
+ "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1723600329334582/",
@@ -4850,6 +4850,306 @@
    "comments": 100,
    "publishedAt": "2026-12-23T01:30:10Z",
    "creatorName": "Aakash Chopra",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1497795242297105/",
+   "code": "1497795242297105",
+   "category": "comedy",
+   "likes": 3300,
+   "comments": 25,
+   "publishedAt": "2026-12-24T00:39:40Z",
+   "creatorName": "Abraz khan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1568606675097085/",
+   "code": "1568606675097085",
+   "category": "comedy",
+   "likes": 88000,
+   "comments": 1900,
+   "publishedAt": "2026-12-23T19:34:01Z",
+   "creatorName": "Adarsh Anand",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1525360369307060/",
+   "code": "1525360369307060",
+   "category": "comedy",
+   "likes": 120000,
+   "comments": 600,
+   "publishedAt": "2026-12-24T03:30:49Z",
+   "creatorName": "RJ Praveen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1160621643505899/",
+   "code": "1160621643505899",
+   "category": "comedy",
+   "likes": 14000,
+   "comments": 42,
+   "publishedAt": "2026-12-24T11:44:20Z",
+   "creatorName": "Arjun Bijlani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1167258089506263/",
+   "code": "1167258089506263",
+   "category": "comedy",
+   "likes": 9400,
+   "comments": 63,
+   "publishedAt": "2026-12-23T04:11:55Z",
+   "creatorName": "Ozzy Raja",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1176335575366832/",
+   "code": "1176335575366832",
+   "category": "comedy",
+   "likes": 5400,
+   "comments": 46,
+   "publishedAt": "2026-12-25T08:44:06Z",
+   "creatorName": "KL BRO Biju Rithvik",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2176362609676954/",
+   "code": "2176362609676954",
+   "category": "comedy",
+   "likes": 14000,
+   "comments": 410,
+   "publishedAt": "2026-12-23T16:22:24Z",
+   "creatorName": "Deepika Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2347155089463336/",
+   "code": "2347155089463336",
+   "category": "comedy",
+   "likes": 2300,
+   "comments": 50,
+   "publishedAt": "2026-12-25T03:30:13Z",
+   "creatorName": "Dr. Sanket Bhosale",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1489750089248953/",
+   "code": "1489750089248953",
+   "category": "comedy",
+   "likes": 4500,
+   "comments": 6,
+   "publishedAt": "2026-12-23T10:30:05Z",
+   "creatorName": "India's Got Latent",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1153883394107922/",
+   "code": "1153883394107922",
+   "category": "comedy",
+   "likes": 31000,
+   "comments": 140,
+   "publishedAt": "2026-12-23T06:38:40Z",
+   "creatorName": "RJ Naved",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4287459501551343/",
+   "code": "4287459501551343",
+   "category": "comedy",
+   "likes": 45000,
+   "comments": 240,
+   "publishedAt": "2026-12-24T14:23:51Z",
+   "creatorName": "Sindhu Vee",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1667717645132565/",
+   "code": "1667717645132565",
+   "category": "comedy",
+   "likes": 2700,
+   "comments": 9,
+   "publishedAt": "2026-12-24T00:26:31Z",
+   "creatorName": "Kertasy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1521321683258494/",
+   "code": "1521321683258494",
+   "category": "dance",
+   "likes": 3700,
+   "comments": 27,
+   "publishedAt": "2026-12-24T02:35:12Z",
+   "creatorName": "Partha P S",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1169804159349728/",
+   "code": "1169804159349728",
+   "category": "dance",
+   "likes": 12000,
+   "comments": 470,
+   "publishedAt": "2026-12-24T01:37:39Z",
+   "creatorName": "Mai Xiong",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1628154306024807/",
+   "code": "1628154306024807",
+   "category": "dance",
+   "likes": 91000,
+   "comments": 1200,
+   "publishedAt": "2026-12-23T18:53:54Z",
+   "creatorName": "Young10zin",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4293518287449090/",
+   "code": "4293518287449090",
+   "category": "dance",
+   "likes": 2700,
+   "comments": 130,
+   "publishedAt": "2026-12-23T03:01:09Z",
+   "creatorName": "Swisher3x",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1228949196458258/",
+   "code": "1228949196458258",
+   "category": "dance",
+   "likes": 19000,
+   "comments": 390,
+   "publishedAt": "2026-12-23T09:57:32Z",
+   "creatorName": "Vijay Maadhhav",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1190924583399547/",
+   "code": "1190924583399547",
+   "category": "dance",
+   "likes": 3400,
+   "comments": 140,
+   "publishedAt": "2026-12-24T03:27:03Z",
+   "creatorName": "OG Hood rat",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1735975057890494/",
+   "code": "1735975057890494",
+   "category": "dance",
+   "likes": 17000,
+   "comments": 160,
+   "publishedAt": "2026-12-24T13:30:13Z",
+   "creatorName": "ILLIT",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1914536739865463/",
+   "code": "1914536739865463",
+   "category": "dance",
+   "likes": 29000,
+   "comments": 520,
+   "publishedAt": "2026-12-24T23:34:54Z",
+   "creatorName": "Jacques Ze Whipper",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1024427014073603/",
+   "code": "1024427014073603",
+   "category": "dance",
+   "likes": 3600,
+   "comments": 28,
+   "publishedAt": "2026-12-23T14:17:58Z",
+   "creatorName": "ASquare crew",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2597909044027492/",
+   "code": "2597909044027492",
+   "category": "dance",
+   "likes": 4500,
+   "comments": 94,
+   "publishedAt": "2026-12-24T12:17:47Z",
+   "creatorName": "JZyNo",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3537871666696443/",
+   "code": "3537871666696443",
+   "category": "dance",
+   "likes": 3900,
+   "comments": 32,
+   "publishedAt": "2026-12-25T16:57:26Z",
+   "creatorName": "Mannliketj",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2650867865377975/",
+   "code": "2650867865377975",
+   "category": "dance",
+   "likes": 33000,
+   "comments": 510,
+   "publishedAt": "2026-12-24T13:07:47Z",
+   "creatorName": "Enhypen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3150223085310242/",
+   "code": "3150223085310242",
+   "category": "dance",
+   "likes": 8400,
+   "comments": 1300,
+   "publishedAt": "2026-12-23T19:51:43Z",
+   "creatorName": "Ozonna",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1504680380988431/",
+   "code": "1504680380988431",
+   "category": "dance",
+   "likes": 4300,
+   "comments": 30,
+   "publishedAt": "2026-12-23T11:01:16Z",
+   "creatorName": "NMIXX",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2115146309199837/",
+   "code": "2115146309199837",
+   "category": "dance",
+   "likes": 20000,
+   "comments": 590,
+   "publishedAt": "2026-12-25T11:40:40Z",
+   "creatorName": "Mc Mbakara",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1914694446652237/",
+   "code": "1914694446652237",
+   "category": "dance",
+   "likes": 22000,
+   "comments": 280,
+   "publishedAt": "2026-12-25T14:00:12Z",
+   "creatorName": "CORTIS",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1495317486023142/",
+   "code": "1495317486023142",
+   "category": "dance",
+   "likes": 3600,
+   "comments": 34,
+   "publishedAt": "2026-12-24T16:00:01Z",
+   "creatorName": "Bach Buquen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1728621275446188/",
+   "code": "1728621275446188",
+   "category": "dance",
+   "likes": 14000,
+   "comments": 130,
+   "publishedAt": "2026-12-24T19:20:12Z",
+   "creatorName": "Young10zin",
    "username": null
   }
  ]
