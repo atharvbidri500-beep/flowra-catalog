@@ -1,6 +1,6 @@
 {
-  "harvestedAt": "2026-12-27T01:22:00+05:30",
-  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24",
+  "harvestedAt": "2026-12-27T02:22:00+05:30",
+  "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24",
   "reels": [
     {
       "url": "https://www.facebook.com/reel/1723600329334582/",
@@ -6530,6 +6530,106 @@
       "comments": 30,
       "publishedAt": "2026-12-24T18:09:43Z",
       "creatorName": "Myscmme Bosu",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/29851877334453282/",
+      "code": "29851877334453282",
+      "category": "food",
+      "likes": 13000,
+      "comments": 39,
+      "publishedAt": "2026-12-24T06:09:53Z",
+      "creatorName": "Ayyub Ahmad Ansari",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1051715003885785/",
+      "code": "1051715003885785",
+      "category": "food",
+      "likes": 1500,
+      "comments": 15,
+      "publishedAt": "2026-12-24T03:01:50Z",
+      "creatorName": "India Eat Mania",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1946243033468123/",
+      "code": "1946243033468123",
+      "category": "fashion",
+      "likes": 2700,
+      "comments": 210,
+      "publishedAt": "2026-12-25T14:15:07Z",
+      "creatorName": "Classic Stylish Reels",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2665384220604752/",
+      "code": "2665384220604752",
+      "category": "fashion",
+      "likes": 4800,
+      "comments": 190,
+      "publishedAt": "2026-12-26T04:27:36Z",
+      "creatorName": "Zivanyaa Sharma",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2357051395073092/",
+      "code": "2357051395073092",
+      "category": "fashion",
+      "likes": 4900,
+      "comments": 290,
+      "publishedAt": "2026-12-26T04:30:11Z",
+      "creatorName": "Isha Koppikar",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1879925186683683/",
+      "code": "1879925186683683",
+      "category": "fashion",
+      "likes": 1900,
+      "comments": 51,
+      "publishedAt": "2026-12-26T03:00:56Z",
+      "creatorName": "Nabanita Mondal",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3035939606771598/",
+      "code": "3035939606771598",
+      "category": "fashion",
+      "likes": 4900,
+      "comments": 110,
+      "publishedAt": "2026-12-25T04:51:39Z",
+      "creatorName": "Mis S Art",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1239383641748953/",
+      "code": "1239383641748953",
+      "category": "fashion",
+      "likes": 18000,
+      "comments": 510,
+      "publishedAt": "2026-12-26T12:49:34Z",
+      "creatorName": "Honey Rose",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2277168559810610/",
+      "code": "2277168559810610",
+      "category": "fashion",
+      "likes": 2800,
+      "comments": 49,
+      "publishedAt": "2026-12-24T03:27:40Z",
+      "creatorName": "Seemoon",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3477997975832817/",
+      "code": "3477997975832817",
+      "category": "fashion",
+      "likes": 12000,
+      "comments": 260,
+      "publishedAt": "2026-12-25T06:15:25Z",
+      "creatorName": "Bhoomika Dash",
       "username": null
     }
   ]
