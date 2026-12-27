@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T09:22:00+05:30",
+  "harvestedAt": "2026-12-27T10:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -7420,6 +7420,116 @@
       "comments": 100,
       "publishedAt": "2026-12-26T02:46:47Z",
       "creatorName": "Archana Vlogs",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/935322379607244/",
+      "code": "935322379607244",
+      "category": "animals",
+      "likes": 1700,
+      "comments": 22,
+      "publishedAt": "2026-12-26T19:01:04Z",
+      "creatorName": "Casey Buscher",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1870521867325243/",
+      "code": "1870521867325243",
+      "category": "animals",
+      "likes": 2200,
+      "comments": 390,
+      "publishedAt": "2026-12-25T18:08:00Z",
+      "creatorName": "Jude Redfield WDRB",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1482700156822718/",
+      "code": "1482700156822718",
+      "category": "animals",
+      "likes": 1900,
+      "comments": 79,
+      "publishedAt": "2026-12-25T21:12:54Z",
+      "creatorName": "Joyce White Vance",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1868500357600349/",
+      "code": "1868500357600349",
+      "category": "animals",
+      "likes": 39000,
+      "comments": 420,
+      "publishedAt": "2026-12-25T20:00:15Z",
+      "creatorName": "Animal Legal Defense Fund",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1837835693937813/",
+      "code": "1837835693937813",
+      "category": "animals",
+      "likes": 6500,
+      "comments": 170,
+      "publishedAt": "2026-12-25T18:06:25Z",
+      "creatorName": "Miss Peaches",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3110422989349916/",
+      "code": "3110422989349916",
+      "category": "family",
+      "likes": 10000,
+      "comments": 210,
+      "publishedAt": "2026-12-24T12:46:31Z",
+      "creatorName": "Shanid.and.company",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2094478224584727/",
+      "code": "2094478224584727",
+      "category": "family",
+      "likes": 6200,
+      "comments": 260,
+      "publishedAt": "2026-12-25T12:54:30Z",
+      "creatorName": "Avani Rajeev",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1877611023579193/",
+      "code": "1877611023579193",
+      "category": "family",
+      "likes": 7300,
+      "comments": 220,
+      "publishedAt": "2026-12-25T13:56:04Z",
+      "creatorName": "प्रियंका कुमारी",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1801949228191872/",
+      "code": "1801949228191872",
+      "category": "family",
+      "likes": 2300,
+      "comments": 30,
+      "publishedAt": "2026-12-24T03:58:22Z",
+      "creatorName": "Kranti Redkar Offical Page",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2354110578770364/",
+      "code": "2354110578770364",
+      "category": "family",
+      "likes": 3700,
+      "comments": 160,
+      "publishedAt": "2026-12-25T18:06:30Z",
+      "creatorName": "Trisia Jackson",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1950104872622878/",
+      "code": "1950104872622878",
+      "category": "family",
+      "likes": 3200,
+      "comments": 120,
+      "publishedAt": "2026-12-24T18:36:41Z",
+      "creatorName": "India Forums",
       "username": null
     }
   ]
