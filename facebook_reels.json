@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T05:22:00+05:30",
+  "harvestedAt": "2026-12-27T06:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -7050,6 +7050,136 @@
       "comments": 490,
       "publishedAt": "2026-12-26T00:00:35Z",
       "creatorName": "Australian Open",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1165547352752032/",
+      "code": "1165547352752032",
+      "category": "comedy",
+      "likes": 1500,
+      "comments": 50,
+      "publishedAt": "2026-12-24T07:02:04Z",
+      "creatorName": "Aalok Shaw",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1131935516563635/",
+      "code": "1131935516563635",
+      "category": "comedy",
+      "likes": 12000,
+      "comments": 19,
+      "publishedAt": "2026-12-24T05:58:37Z",
+      "creatorName": "Moj Masti",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2449981395541367/",
+      "code": "2449981395541367",
+      "category": "comedy",
+      "likes": 1700,
+      "comments": 11,
+      "publishedAt": "2026-12-25T05:44:55Z",
+      "creatorName": "Vishal.fatteybaaz",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1165164266342853/",
+      "code": "1165164266342853",
+      "category": "comedy",
+      "likes": 3700,
+      "comments": 33,
+      "publishedAt": "2026-12-26T05:14:44Z",
+      "creatorName": "Aditya Choudhary",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1671368224286688/",
+      "code": "1671368224286688",
+      "category": "comedy",
+      "likes": 2000,
+      "comments": 10,
+      "publishedAt": "2026-12-25T13:34:45Z",
+      "creatorName": "Ayyub _Ali",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1186202820463117/",
+      "code": "1186202820463117",
+      "category": "comedy",
+      "likes": 1700,
+      "comments": 40,
+      "publishedAt": "2026-12-24T07:35:42Z",
+      "creatorName": "chhotu.rajput.08",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1724317419385442/",
+      "code": "1724317419385442",
+      "category": "comedy",
+      "likes": 7500,
+      "comments": 210,
+      "publishedAt": "2026-12-24T16:27:19Z",
+      "creatorName": "Pat D Lucky",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1530254852655967/",
+      "code": "1530254852655967",
+      "category": "comedy",
+      "likes": 26000,
+      "comments": 120,
+      "publishedAt": "2026-12-25T08:36:34Z",
+      "creatorName": "CarryMinati",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1587711886714945/",
+      "code": "1587711886714945",
+      "category": "comedy",
+      "likes": 4800,
+      "comments": 48,
+      "publishedAt": "2026-12-25T22:08:58Z",
+      "creatorName": "Ronnie’s Family",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1721221139650704/",
+      "code": "1721221139650704",
+      "category": "comedy",
+      "likes": 4400,
+      "comments": 99,
+      "publishedAt": "2026-12-24T04:45:31Z",
+      "creatorName": "Trevor Noah",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1624168722799894/",
+      "code": "1624168722799894",
+      "category": "motivation",
+      "likes": 13000,
+      "comments": 210,
+      "publishedAt": "2026-12-25T20:44:44Z",
+      "creatorName": "Joe De Sena",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/29535619559381782/",
+      "code": "29535619559381782",
+      "category": "motivation",
+      "likes": 3300,
+      "comments": 47,
+      "publishedAt": "2026-12-25T13:00:44Z",
+      "creatorName": "Goalcast",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/29986785034292082/",
+      "code": "29986785034292082",
+      "category": "fitness",
+      "likes": 2400,
+      "comments": 71,
+      "publishedAt": "2026-12-24T12:01:14Z",
+      "creatorName": "Naa Ashorkor Mensah-Doku",
       "username": null
     }
   ]
