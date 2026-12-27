@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T18:22:00+05:30",
+  "harvestedAt": "2026-12-27T19:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24 + 2026-12-27 13:22 sports/dance social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -8090,6 +8090,46 @@
       "comments": 36,
       "publishedAt": "2026-12-25T14:40:16Z",
       "creatorName": "MJ5",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1455422506341483/",
+      "code": "1455422506341483",
+      "category": "comedy",
+      "likes": 3800,
+      "comments": 11,
+      "publishedAt": "2026-12-26T10:30:07Z",
+      "creatorName": "India's Got Latent",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2696354837461089/",
+      "code": "2696354837461089",
+      "category": "animals",
+      "likes": 35000,
+      "comments": 2100,
+      "publishedAt": "2026-12-24T15:17:02Z",
+      "creatorName": "Ricky Gervais",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1195148299640753/",
+      "code": "1195148299640753",
+      "category": "animals",
+      "likes": 18000,
+      "comments": 300,
+      "publishedAt": "2026-12-25T10:00:13Z",
+      "creatorName": "Sang Trần",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1646955419985657/",
+      "code": "1646955419985657",
+      "category": "comedy",
+      "likes": 5800,
+      "comments": 38,
+      "publishedAt": "2026-12-26T06:08:59Z",
+      "creatorName": "RJ Naved",
       "username": null
     }
   ]
