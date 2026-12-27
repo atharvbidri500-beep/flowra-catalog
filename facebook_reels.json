@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T10:22:00+05:30",
+  "harvestedAt": "2026-12-27T11:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -7530,6 +7530,96 @@
       "comments": 120,
       "publishedAt": "2026-12-24T18:36:41Z",
       "creatorName": "India Forums",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1809403906815969/",
+      "code": "1809403906815969",
+      "category": "food",
+      "likes": 3600,
+      "comments": 9,
+      "publishedAt": "2026-12-24T13:30:12Z",
+      "creatorName": "Aryan.mehta",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1158870623439111/",
+      "code": "1158870623439111",
+      "category": "food",
+      "likes": 4300,
+      "comments": 24,
+      "publishedAt": "2026-12-26T09:35:52Z",
+      "creatorName": "Sister's Samayal",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1466116742350576/",
+      "code": "1466116742350576",
+      "category": "food",
+      "likes": 1900,
+      "comments": 50,
+      "publishedAt": "2026-12-24T12:58:10Z",
+      "creatorName": "Chef Deena's Kitchen",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1183998921226873/",
+      "code": "1183998921226873",
+      "category": "food",
+      "likes": 6300,
+      "comments": 61,
+      "publishedAt": "2026-12-24T15:56:20Z",
+      "creatorName": "Marina Ali",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1017064084385930/",
+      "code": "1017064084385930",
+      "category": "food",
+      "likes": 2800,
+      "comments": 28,
+      "publishedAt": "2026-12-24T09:08:40Z",
+      "creatorName": "VillageGirl Poorna",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1961024908194502/",
+      "code": "1961024908194502",
+      "category": "food",
+      "likes": 1800,
+      "comments": 100,
+      "publishedAt": "2026-12-26T04:36:36Z",
+      "creatorName": "NishaMadhulika",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3433411316850482/",
+      "code": "3433411316850482",
+      "category": "food",
+      "likes": 1600,
+      "comments": 18,
+      "publishedAt": "2026-12-24T16:01:06Z",
+      "creatorName": "Food Code ASMR",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1531008012256042/",
+      "code": "1531008012256042",
+      "category": "travel",
+      "likes": 1900,
+      "comments": 85,
+      "publishedAt": "2026-12-25T13:59:14Z",
+      "creatorName": "Mrclicker Siliguri",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/3384000971801177/",
+      "code": "3384000971801177",
+      "category": "travel",
+      "likes": 3900,
+      "comments": 36,
+      "publishedAt": "2026-12-24T16:17:15Z",
+      "creatorName": "Purvirajdev",
       "username": null
     }
   ]
