@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T20:22:00+05:30",
+  "harvestedAt": "2026-12-27T21:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24 + 2026-12-27 13:22 sports/dance social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -8180,6 +8180,46 @@
       "comments": 150,
       "publishedAt": "2026-12-26T09:59:00Z",
       "creatorName": "Womaniya",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2365173604235166/",
+      "code": "2365173604235166",
+      "category": "comedy",
+      "likes": 8500,
+      "comments": 17,
+      "publishedAt": "2026-12-24T16:15:17Z",
+      "creatorName": "suneel creator",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2747983275703446/",
+      "code": "2747983275703446",
+      "category": "comedy",
+      "likes": 28000,
+      "comments": 84,
+      "publishedAt": "2026-12-25T12:23:14Z",
+      "creatorName": "Bhavesh Manglani",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1809367360363128/",
+      "code": "1809367360363128",
+      "category": "regional",
+      "likes": 1500,
+      "comments": 26,
+      "publishedAt": "2026-12-24T04:25:44Z",
+      "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1699565461621937/",
+      "code": "1699565461621937",
+      "category": "comedy",
+      "likes": 4300,
+      "comments": 29,
+      "publishedAt": "2026-12-26T15:49:49Z",
+      "creatorName": "Sahil Kadak",
       "username": null
     }
   ]
