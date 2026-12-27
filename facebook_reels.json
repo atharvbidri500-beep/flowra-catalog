@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T19:22:00+05:30",
+  "harvestedAt": "2026-12-27T20:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24 + 2026-12-27 13:22 sports/dance social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -8130,6 +8130,56 @@
       "comments": 38,
       "publishedAt": "2026-12-26T06:08:59Z",
       "creatorName": "RJ Naved",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1177390758016054/",
+      "code": "1177390758016054",
+      "category": "travel",
+      "likes": 1800,
+      "comments": 11,
+      "publishedAt": "2026-12-26T13:52:52Z",
+      "creatorName": "MyGov Arunachal Pradesh",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2236143133636581/",
+      "code": "2236143133636581",
+      "category": "food",
+      "likes": 14000,
+      "comments": 53,
+      "publishedAt": "2026-12-24T05:26:59Z",
+      "creatorName": "Sandhu.foodietales",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2201263920496285/",
+      "code": "2201263920496285",
+      "category": "food",
+      "likes": 2300,
+      "comments": 31,
+      "publishedAt": "2026-12-25T03:51:01Z",
+      "creatorName": "Thefoodclub182",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1530392435632520/",
+      "code": "1530392435632520",
+      "category": "motivation",
+      "likes": 6100,
+      "comments": 400,
+      "publishedAt": "2026-12-27T06:34:06Z",
+      "creatorName": "Manoj Dey",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2203633143878839/",
+      "code": "2203633143878839",
+      "category": "motivation",
+      "likes": 7400,
+      "comments": 150,
+      "publishedAt": "2026-12-26T09:59:00Z",
+      "creatorName": "Womaniya",
       "username": null
     }
   ]
