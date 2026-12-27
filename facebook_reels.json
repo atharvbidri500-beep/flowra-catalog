@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T17:22:00+05:30",
+  "harvestedAt": "2026-12-27T18:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24 + 2026-12-27 13:22 sports/dance social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -8030,6 +8030,66 @@
       "comments": 100,
       "publishedAt": "2026-12-27T03:21:55Z",
       "creatorName": "Foodie_incarnate",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1712826850197828/",
+      "code": "1712826850197828",
+      "category": "dance",
+      "likes": 2700,
+      "comments": 54,
+      "publishedAt": "2026-12-26T15:42:56Z",
+      "creatorName": "Rakhee Maheshwari",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1849199966415570/",
+      "code": "1849199966415570",
+      "category": "dance",
+      "likes": 87000,
+      "comments": 1200,
+      "publishedAt": "2026-12-25T03:30:11Z",
+      "creatorName": "adorable aanyaa",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/30048748858094683/",
+      "code": "30048748858094683",
+      "category": "dance",
+      "likes": 9500,
+      "comments": 140,
+      "publishedAt": "2026-12-27T03:31:27Z",
+      "creatorName": "AJ Azahar",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2291082808422013/",
+      "code": "2291082808422013",
+      "category": "dance",
+      "likes": 1700,
+      "comments": 54,
+      "publishedAt": "2026-12-25T12:43:10Z",
+      "creatorName": "Saweety boora",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2572371120196358/",
+      "code": "2572371120196358",
+      "category": "dance",
+      "likes": 24000,
+      "comments": 240,
+      "publishedAt": "2026-12-24T08:51:10Z",
+      "creatorName": "HD Shahid Khan",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2663271534121325/",
+      "code": "2663271534121325",
+      "category": "dance",
+      "likes": 7700,
+      "comments": 36,
+      "publishedAt": "2026-12-25T14:40:16Z",
+      "creatorName": "MJ5",
       "username": null
     }
   ]
