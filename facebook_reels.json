@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T11:22:00+05:30",
+  "harvestedAt": "2026-12-27T12:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -7620,6 +7620,96 @@
       "comments": 36,
       "publishedAt": "2026-12-24T16:17:15Z",
       "creatorName": "Purvirajdev",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2458058285010230/",
+      "code": "2458058285010230",
+      "category": "motivation",
+      "likes": 2700,
+      "comments": 9,
+      "publishedAt": "2026-12-24T17:00:55Z",
+      "creatorName": "Brian Tracy",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1473108194495121/",
+      "code": "1473108194495121",
+      "category": "regional",
+      "likes": 2600,
+      "comments": 110,
+      "publishedAt": "2026-12-25T13:35:43Z",
+      "creatorName": "Amar Chari Fataski",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/30065126133100180/",
+      "code": "30065126133100180",
+      "category": "regional",
+      "likes": 17000,
+      "comments": 330,
+      "publishedAt": "2026-12-26T09:35:28Z",
+      "creatorName": "Abhijit Chowbey",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1168121156124237/",
+      "code": "1168121156124237",
+      "category": "regional",
+      "likes": 34000,
+      "comments": 190,
+      "publishedAt": "2026-12-25T08:05:07Z",
+      "creatorName": "Prenit More Marathi",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/29344030648612038/",
+      "code": "29344030648612038",
+      "category": "regional",
+      "likes": 2200,
+      "comments": 23,
+      "publishedAt": "2026-12-26T14:01:44Z",
+      "creatorName": "Aarti Jalgaonkar",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1736397248087799/",
+      "code": "1736397248087799",
+      "category": "regional",
+      "likes": 1500,
+      "comments": 23,
+      "publishedAt": "2026-12-26T02:17:05Z",
+      "creatorName": "Mrsingerprince",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1709321177479187/",
+      "code": "1709321177479187",
+      "category": "regional",
+      "likes": 7300,
+      "comments": 140,
+      "publishedAt": "2026-12-25T05:09:41Z",
+      "creatorName": "Prakash Kumar Jha",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1806268681109313/",
+      "code": "1806268681109313",
+      "category": "regional",
+      "likes": 1900,
+      "comments": 33,
+      "publishedAt": "2026-12-26T04:55:36Z",
+      "creatorName": "Gujju patel vibes",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1011505118306987/",
+      "code": "1011505118306987",
+      "category": "regional",
+      "likes": 9100,
+      "comments": 230,
+      "publishedAt": "2026-12-24T16:52:41Z",
+      "creatorName": "Harsh Rajput 2.0",
       "username": null
     }
   ]
