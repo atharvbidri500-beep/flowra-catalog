@@ -1,5 +1,5 @@
 {
-  "harvestedAt": "2026-12-27T14:22:00+05:30",
+  "harvestedAt": "2026-12-27T15:22:00+05:30",
   "source": "social.search facebook engagement (comedy/cricket/dance/food/regional/motivation, since 2026-11-22) + 2026-12-22 devotional/classics/family supply (+90) + 2026-12-26 rotation cricket/food/regional 11:22 + 2026-12-26 12:22 rotation comedy/dance social.search engagement since 2026-12-23 + 2026-12-26 14:22 tech/animals/festivals + 2026-12-26 16:22 gaming/Bollywood/Marathi-regional + 2026-12-26 17:22 winter-travel + 2026-12-26 20:22 punjabi/nature-animals social.search engagement since 2026-12-23 + 2026-12-26 22:22 animals/festivals/comedy social.search engagement since 2026-12-23 + 2026-12-26 23:22 cricket/food/dance/tech social.search engagement since 2026-12-23 + 2026-12-27 00:22 regional/news/motivation social.search engagement since 2026-12-24 + 2026-12-27 01:22 fitness/music social.search engagement since 2026-12-24 + 2026-12-27 02:22 food/fashion social.search engagement since 2026-12-24 + 2026-12-27 04:22 devotional/festivals social.search engagement since 2026-12-24 + 2026-12-27 13:22 sports/dance social.search engagement since 2026-12-24",
   "reels": [
     {
@@ -7880,6 +7880,76 @@
       "comments": 290,
       "publishedAt": "2026-12-26T15:45:34Z",
       "creatorName": "Carly Pearce",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1650994319550841/",
+      "code": "1650994319550841",
+      "category": "cricket",
+      "likes": 1800,
+      "comments": 19,
+      "publishedAt": "2026-12-27T08:05:26Z",
+      "creatorName": "Indian Cricket Team",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/2270479647239557/",
+      "code": "2270479647239557",
+      "category": "fashion",
+      "likes": 9800,
+      "comments": 310,
+      "publishedAt": "2026-12-25T04:53:59Z",
+      "creatorName": "Angel rai",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1548014323899453/",
+      "code": "1548014323899453",
+      "category": "fashion",
+      "likes": 3400,
+      "comments": 130,
+      "publishedAt": "2026-12-24T07:44:08Z",
+      "creatorName": "Juhi Parmar",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1194191786482022/",
+      "code": "1194191786482022",
+      "category": "fashion",
+      "likes": 6400,
+      "comments": 130,
+      "publishedAt": "2026-12-26T11:05:36Z",
+      "creatorName": "Dinakshie Priyasad",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1478160671158192/",
+      "code": "1478160671158192",
+      "category": "festivals",
+      "likes": 6100,
+      "comments": 160,
+      "publishedAt": "2026-12-24T05:15:10Z",
+      "creatorName": "Famgirl",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1210376891426370/",
+      "code": "1210376891426370",
+      "category": "regional",
+      "likes": 1600,
+      "comments": 62,
+      "publishedAt": "2026-12-25T05:05:17Z",
+      "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+      "username": null
+    },
+    {
+      "url": "https://www.facebook.com/reel/1195333349813445/",
+      "code": "1195333349813445",
+      "category": "regional",
+      "likes": 3900,
+      "comments": 30,
+      "publishedAt": "2026-12-24T06:42:49Z",
+      "creatorName": "Sayali Patil",
       "username": null
     }
   ]
