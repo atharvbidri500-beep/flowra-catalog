@@ -1,0 +1,55 @@
+# Flowra Watcher — standalone alag server (GitHub Actions free), app server
+# pe ZERO load, Muse credits ZERO. Live home: flowra-catalog repo
+# (.github/workflows/flowra-watcher.yml) kyunki wahi catalog files hain aur
+# GITHUB_TOKEN wahi likh sakta hai — main repo push/redeploy kabhi nahi.
+# Secrets (repo Settings > Secrets, Boss/parent ek baar): YOUTUBE_API_KEY,
+# META_ACCESS_TOKEN, IG_USER_ID (@flowra.feed), META_OEMBED_TOKEN (optional).
+# Bina secrets ke bhi run hota hai (RSS/verify), accepted kam hoga — honest.
+name: flowra-watcher
+on:
+  schedule: [{ cron: '7,37 * * * *' }]   # har 30 min, 24/7 (growth window)
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: flowra-watcher, cancel-in-progress: false }
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: watcher state cache (quota/snapshots/rotation)
+        uses: actions/cache@v4
+        with:
+          path: watcher/state
+          key: watcher-state-${{ github.run_id }}
+          restore-keys: watcher-state-
+      - run: node watcher/test.mjs
+      - name: watchers chalao (664 directions, dedupe worker, quality gate)
+        run: node watcher/run.mjs --once
+        env:
+          WATCHER_SEED_DIR: ${{ github.workspace }}
+          WATCHER_CHANNEL_SOURCES: ${{ github.workspace }}/watcher/channel_sources.json
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: '61597655322027'
+          META_OEMBED_TOKEN: ${{ secrets.META_OEMBED_TOKEN }}
+          WATCHER_ALERT_WEBHOOK: ${{ secrets.WATCHER_ALERT_WEBHOOK }}
+      - name: catalog commit (sirf accepted > 0 par; main kabhi nahi)
+        run: |
+          ACC=$(python3 -c "import json;print(json.loads(open('watcher/state/runs.jsonl').readlines()[-1])['accepted'])" 2>/dev/null || echo 0)
+          echo "accepted=$ACC"
+          if [ "$ACC" = "0" ]; then git checkout -- instagram_reels.json facebook_reels.json social_posts.json; echo "no new verified content, catalog untouched"; exit 0; fi
+          git config user.name "flowra-watcher"; git config user.email "watcher@flowra.nx.kg"
+          git add instagram_reels.json facebook_reels.json social_posts.json
+          git commit -m "watcher: +$ACC verified trending/viral (catalog only)" || exit 0
+          git push
+      - name: health verify (app zinda hai?)
+        if: always()
+        run: curl -sf -m 20 https://flowra.nx.kg/v1/health && echo " health OK"
+      - name: status artifact (Muse alert check)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: watcher-status, path: watcher/state/status.json, if-no-files-found: ignore }
