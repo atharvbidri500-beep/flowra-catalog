@@ -1,0 +1,645 @@
+{
+ "channels": [
+  {
+   "category": "gaming",
+   "channelId": "UCx6F-rETGiz7xf_vkMmX2yQ",
+   "handle": "@Mythpat",
+   "name": "Mythpat",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UCX8pnu3DYUnx8qy8V_c6oHg",
+   "handle": "@TechnoGamerzOfficial",
+   "name": "Techno Gamerz",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UC5c9VlYTSvBSCaoMu_GI6gQ",
+   "handle": "@TotalGaming093",
+   "name": "Total Gaming",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UChXi_PlJkRMPYFQBOJ3MpxA",
+   "handle": "@GyanGaming",
+   "name": "Gyan Gaming",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UCI86prlqXhbkREDMTaORvLQ",
+   "handle": "@BeastBoyShub",
+   "name": "BeastBoyShub",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UC0IWRLai-BAwci_e9MylNGw",
+   "handle": "@CarryisLive",
+   "name": "CarryisLive",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UCIPPMRA040LQr5QPyJEbmXA",
+   "handle": "@MrBeastGaming",
+   "name": "MrBeast Gaming",
+   "region": "US"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCOhHO2ICt0ti9KAh-QHvttQ",
+   "handle": "@TechnicalGuruji",
+   "name": "Technical Guruji",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCEPL07qzVsOcHd3sMUws65g",
+   "handle": "@TrakinTech",
+   "name": "Trakin Tech",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCO2WJZKQoDW4Te6NHx4KfTg",
+   "handle": "@GeekyRanjit",
+   "name": "Geekyranjit",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCvpfclapgcuJo0M_x65pfRw",
+   "handle": "@BeebomCo",
+   "name": "Beebom",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCBJycsmduvYEL83R_U4JriQ",
+   "handle": "@mkbhd",
+   "name": "Marques Brownlee",
+   "region": "US"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCMiJRAwDNSNzuYeN2uWa0pA",
+   "handle": "@Mrwhosetheboss",
+   "name": "Mrwhosetheboss",
+   "region": "GB"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCqwUrj10mAEsqezcItqvwEw",
+   "handle": "@BBKiVines",
+   "name": "BB Ki Vines",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UC7eHZXheF8nVOfwB2PEslMw",
+   "handle": "@AshishChanchlaniVines",
+   "name": "ashish chanchlani vines",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCNJcSUSzUeFm8W9P7UUlSeQ",
+   "handle": "@TheViralFever",
+   "name": "The Viral Fever",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UC7IMq6lLHbptAnSucW1pClA",
+   "handle": "@FilterCopy",
+   "name": "FilterCopy",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCt4atlExw8aj3Bm79nv1fig",
+   "handle": "@Round2hell",
+   "name": "Round2hell",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCAov2BBv1ZJav0c_yHEciAw",
+   "handle": "@SamayRainaOfficial",
+   "name": "Samay Raina",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCj22tfcQrWG7EMEKS0qLeEg",
+   "handle": "@CarryMinati",
+   "name": "CarryMinati",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UCjeD2I8jwXg2l_nvXb_6Hzw",
+   "handle": "@yrf",
+   "name": "YRF",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UCGdHCtXEzkCB7-g_NXYZPcw",
+   "handle": "@DharmaProductions",
+   "name": "Dharma Productions",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UCyoXW-Dse7fURq30EWl_CUA",
+   "handle": "@GoldminesTelefilms",
+   "name": "Goldmines",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCt4t-jeY85JegMlZ-E5UWtA",
+   "handle": "@aajtak",
+   "language": "Hindi",
+   "name": "Aaj Tak",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCZFMm1mMw0F81Z37aaEzTUA",
+   "handle": "@ndtv",
+   "name": "NDTV",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCYPvAwZP8pZhSMW8qs7cVCw",
+   "handle": "@indiatoday",
+   "name": "India Today",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCRWFSbif-RFENbBrSiez1DA",
+   "handle": "@abpnews",
+   "language": "Hindi",
+   "name": "ABP NEWS",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCN7B-QD0Qgn2boVH5Q0pOWg",
+   "handle": "@BBCHindi",
+   "language": "Hindi",
+   "name": "BBC News Hindi",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCq-Fj5jknLsUf-MWSy4_brA",
+   "handle": "@tseries",
+   "name": "T-Series",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCFFbwnve3yF62-tVXkTyHqg",
+   "handle": "@zeemusiccompany",
+   "name": "Zee Music Company",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UC56gTxNs4f9xZ7Pa2i5xNzg",
+   "handle": "@SonyMusicIndia",
+   "name": "Sony Music India",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCJrDMFOdv1I2k8n9oK_V21w",
+   "handle": "@TipsOfficial",
+   "name": "Tips Official",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UC_A7K2dXFsTMAciGmnNxy-Q",
+   "handle": "@SaregamaMusic",
+   "name": "Saregama Music",
+   "region": "IN"
+  },
+  {
+   "category": "food",
+   "channelId": "UCe2JAC5FUfbxLCfAvBWmNJA",
+   "handle": "@YourFoodLab",
+   "name": "Your Food Lab",
+   "region": "IN"
+  },
+  {
+   "category": "food",
+   "channelId": "UCChqsCRFePrP2X897iQkyAA",
+   "handle": "@KabitasKitchen",
+   "name": "Kabita's Kitchen",
+   "region": "IN"
+  },
+  {
+   "category": "food",
+   "channelId": "UChYpOn9tfcJkfjq7e0KaAhw",
+   "handle": "@GetCurried",
+   "name": "Get Curried",
+   "region": "IN"
+  },
+  {
+   "category": "food",
+   "channelId": "UCk3JZr7eS3pg5AGEvBdEvFg",
+   "handle": "@VillageCookingChannel",
+   "language": "Tamil",
+   "name": "Village Cooking Channel",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UCDnq05Q89oYq-Tz5boL73Tw",
+   "handle": "@curlytalesdigital",
+   "name": "Curly Tales",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UCNSdjX4ry9fICqeObdZPAZQ",
+   "handle": "@FlyingBeast320",
+   "name": "Flying Beast",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UCl5dXugC3XZeDVsDkTaWJ4g",
+   "handle": "@MountainTrekker",
+   "name": "MOUNTAIN TREKKER",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UCgilhqoyZrXV2EBlaaAtVaw",
+   "handle": "@NomadicIndian",
+   "name": "Nomadic Indian",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UCt_NLJ4McJlCyYM-dSPRo7Q",
+   "handle": "@LostLeBlanc",
+   "name": "Lost LeBlanc",
+   "region": "US"
+  },
+  {
+   "category": "fashion",
+   "channelId": "UCx2JNgWJPPTBODN-U56O-tg",
+   "handle": "@komalpandey3894",
+   "name": "Komal Pandey",
+   "region": "IN"
+  },
+  {
+   "category": "fashion",
+   "channelId": "UCWOaoQnABqbf529ezxM6vAw",
+   "handle": "@ThatQuirkyMiss",
+   "name": "That Quirky Miss",
+   "region": "IN"
+  },
+  {
+   "category": "fitness",
+   "channelId": "UCYC6Vcczj8v-Y5OgpEJTFBw",
+   "handle": "@FitTuber",
+   "name": "Fit Tuber",
+   "region": "IN"
+  },
+  {
+   "category": "fitness",
+   "channelId": "UCPxMZIFE856tbTfdkdjzTSQ",
+   "handle": "@BeerBiceps",
+   "name": "BeerBiceps",
+   "region": "IN"
+  },
+  {
+   "category": "fitness",
+   "channelId": "UCGMOauU8dOd4mv2bT3Tx57w",
+   "handle": "@GuruMannFitness",
+   "name": "Guru Mann Fitness",
+   "region": "IN"
+  },
+  {
+   "category": "nature",
+   "channelId": "UCwmZiChSryoWQCZMIQezgTg",
+   "handle": "@bbcearth",
+   "name": "BBC Earth",
+   "region": "GB"
+  },
+  {
+   "category": "nature",
+   "channelId": "UCcIPw0eP8KQPUXh5rK4wp3A",
+   "handle": "@SonyBBCEarth",
+   "name": "Sony BBC Earth",
+   "region": "IN"
+  },
+  {
+   "category": "nature",
+   "channelId": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+   "handle": "@NatGeo",
+   "name": "National Geographic",
+   "region": "US"
+  },
+  {
+   "category": "cars",
+   "channelId": "UCjWs7BxyjO5SLqevxSmp4vQ",
+   "handle": "@autocarindia1",
+   "name": "Autocar India",
+   "region": "IN"
+  },
+  {
+   "category": "cars",
+   "channelId": "UCSXOsOIzeJqJb4h0QlimDww",
+   "handle": "@MotorOctane",
+   "name": "MotorOctane",
+   "region": "IN"
+  },
+  {
+   "category": "animals",
+   "channelId": "UCINb0wqPz-A0dV9nARjJlOQ",
+   "handle": "@thedodo",
+   "name": "The Dodo",
+   "region": "US"
+  },
+  {
+   "category": "animals",
+   "channelId": "UC6E2mP01ZLH_kbAyeazCNdg",
+   "handle": "@BraveWilderness",
+   "name": "Brave Wilderness",
+   "region": "US"
+  },
+  {
+   "category": "news",
+   "channelId": "UC6cxTsUnfSZrj96KNHhRTHQ",
+   "handle": "@SaamTV",
+   "language": "Marathi",
+   "name": "Saam TV News",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UC5MHSwQ2menwYF2DqKoJsZg",
+   "handle": "@Lokmat",
+   "language": "Marathi",
+   "name": "Lokmat",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UC8md0UEGj7UbjcZtMjBVrgQ",
+   "handle": "@BehindwoodsTV",
+   "language": "Tamil",
+   "name": "Behindwoods TV",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UCBnxEdpoZwstJqC1yZpOjRA",
+   "handle": "@SunTV",
+   "language": "Tamil",
+   "name": "Sun TV",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCumtYpCY26F6Jr3satUgMvA",
+   "handle": "@NTVTelugu",
+   "language": "Telugu",
+   "name": "NTV Telugu",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCOsyDsO5tIt-VZ1iwjdQmew",
+   "handle": "@SpeedRecords",
+   "language": "Punjabi",
+   "name": "Speed Records",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCP0uG-mcMImgKnJz-VjJZmQ",
+   "handle": "@manoramanews",
+   "language": "Malayalam",
+   "name": "Manorama News",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UC8dnBi4WUErqYQHZ4PfsLTg",
+   "handle": "@TV9Kannada",
+   "language": "Kannada",
+   "name": "TV9 Kannada",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCdF5Q5QVbYstYrTfpgUl0ZA",
+   "handle": "@Zee24Ghanta",
+   "language": "Bengali",
+   "name": "Zee 24 Ghanta",
+   "region": "IN"
+  },
+  {
+   "category": "film",
+   "channelId": "UC0c2BU4IW_eulz3vVyO7goQ",
+   "handle": "@ColorsGujarati",
+   "language": "Gujarati",
+   "name": "Colors Gujarati",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UC22nIfOTM7KLIQuFGMKzQbg",
+   "handle": "@WaveMusicBhojpuri",
+   "language": "Bhojpuri",
+   "name": "Wave Music Bhojpuri",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCLNRe42ODg0ZsuhaMcYZbiw",
+   "handle": "@NewsLiveAssam",
+   "language": "Assamese",
+   "name": "News Live",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCUK49UvmYWYLiB7_bZFuFZQ",
+   "handle": "@News18Odia",
+   "language": "Odia",
+   "name": "News18 Odia",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UC33tp6m-j1pEmYnkYIzSdoQ",
+   "handle": "@ZeeOdishaNews",
+   "language": "Odia",
+   "name": "ZEE Odisha News",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+   "handle": "@MrBeast",
+   "name": "MrBeast",
+   "region": "US"
+  },
+  {
+   "category": "news",
+   "channelId": "UCttspZesZIDEwwpVIgoZtWQ",
+   "handle": "@indiatv",
+   "language": "Hindi",
+   "name": "IndiaTV",
+   "region": "IN"
+  },
+  {
+   "category": "news",
+   "channelId": "UCIvaYmXn910QMdemBG3v1pQ",
+   "handle": "@zeenews",
+   "language": "Hindi",
+   "name": "Zee News",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCaayLD9i5x4MmIoVZxXSv_g",
+   "handle": "@tseriesbhaktisagar",
+   "language": "Hindi",
+   "name": "T-Series Bhakti Sagar",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCcl4x-1l61b4mI3HnnmoxOg",
+   "handle": "@shreemanitripathi",
+   "name": "Shreemani Tripathi",
+   "region": "IN"
+  },
+  {
+   "category": "food",
+   "channelId": "UCgAq9LRKx0NUSZ0ZtB3DWIg",
+   "handle": "@loveneetvalecha",
+   "name": "Loveneet Valecha",
+   "region": "IN"
+  },
+  {
+   "category": "tech",
+   "channelId": "UCglXlpWjIi95auM3umWWLdw",
+   "handle": "@techmasterhq",
+   "name": "Tech Master",
+   "region": "IN"
+  },
+  {
+   "category": "travel",
+   "channelId": "UC_cecSRU92J2m-BrgbEyfSQ",
+   "handle": "@theroameramit",
+   "name": "The Roamer Amit",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UClyw32fdzLCsqbkfzhdrtXA",
+   "handle": "@keshavshashivlogs",
+   "name": "Keshav Shashi Vlogs",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCqRCo4NvpKh-v2ri0to0AJA",
+   "handle": "@themondalbrothers",
+   "name": "Kishore Mondal Official",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UC8frN_4oljcuSv-fF4mQsjg",
+   "handle": "@aaryankelvin",
+   "name": "Aaryan Kelvin",
+   "region": "IN"
+  },
+  {
+   "category": "sports",
+   "channelId": "UCLGHEUaREx_FtNrqfJ8gXIA",
+   "handle": "@boxofvengeance",
+   "name": "Box Of Vengeance",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UC6dtpTW2tn4ECuuYtLK4d7w",
+   "handle": "@harshpushptode5422",
+   "name": "Harsh Pushptode",
+   "region": "IN"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCPtPyb4VvaNqjkbL_tSVFVA",
+   "handle": "@thugesh",
+   "name": "Thugesh",
+   "region": "IN"
+  },
+  {
+   "category": "sports",
+   "channelId": "UCSRQXk5yErn4e14vN76upOw",
+   "handle": "@cricbuzz",
+   "name": "Cricbuzz",
+   "region": "IN"
+  },
+  {
+   "category": "sports",
+   "channelId": "UCmqfX0S3x0I3uwLkPdpX03w",
+   "handle": "@starsports",
+   "name": "Star Sports",
+   "region": "IN"
+  },
+  {
+   "category": "gaming",
+   "channelId": "UCuApqv2tNQ73S7gcfrfCSDw",
+   "handle": "@desigamers_",
+   "name": "Desi Gamers",
+   "region": "IN"
+  },
+  {
+   "category": "music",
+   "channelId": "UCNApqoVYJbYSrni4YsbXzyQ",
+   "handle": "@adityamusic",
+   "name": "Aditya Music",
+   "region": "IN",
+   "language": "Telugu"
+  },
+  {
+   "category": "music",
+   "channelId": "UCLbdVvreihwZRL6kwuEUYsA",
+   "handle": "@thinkmusicofficial",
+   "name": "Think Music India",
+   "region": "IN",
+   "language": "Tamil"
+  },
+  {
+   "category": "comedy",
+   "channelId": "UCueYcgdqos0_PzNOq81zAFg",
+   "handle": "@parithabangal",
+   "name": "Parithabangal",
+   "region": "IN",
+   "language": "Tamil"
+  }
+ ],
+ "comment": "Main Engine category channel seed. Original 16 verified 2026-12-20 from public channel pages/directories; expansion verified 2026-12-20 by resolving each public @handle to its channel id and confirming the channel name on its official RSS feed (youtube.com/feeds/videos.xml) — only channels whose RSS name matched were kept. These are public YouTube channels ingested via keyless RSS. They are the app team's curated trending sources, NOT the owner's personal subscriptions; the owner can add/remove sources via POST /v1/sources (owner only). Channel IDs are public identifiers. Metrics are never stored here — views/likes/dates come from each RSS fetch. 'language' marks regional-language channels and is stored on ingested items as regional evidence. 2026-12-22 reels-supply fix: MrBeast/IndiaTV/Zee News added after verifying each channel id against its official RSS author name; every channel source now also ingests its Shorts-only UUSH playlist feed. 2026-12-22: T-Series Bhakti Sagar added (devotional supply), channel id verified against official RSS author name."
+}
