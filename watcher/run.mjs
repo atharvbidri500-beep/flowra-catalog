@@ -19,6 +19,7 @@ const STATE = path.join(ROOT, 'watcher', 'state'); mkdirSync(STATE, { recursive:
 const args = process.argv.slice(2);
 const opt = (n, d=null) => { const i=args.indexOf(n); return i>=0 ? (args[i+1] ?? true) : d; };
 const DRY = args.includes('--dry-run'), OFFLINE = args.includes('--offline');
+const CONFIG = JSON.parse(readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)),'config.json'),'utf8'));
 
 // Daily quota budget (Pacific reset approx by UTC date): search <=90/day,
 // units <=9000/day — official free quota ke andar, kabhi over nahi.
@@ -70,7 +71,12 @@ async function runOnce() {
   const maxW = +(opt('--max-watchers', 500));
   // Rotation: har run agle watchers, taaki quota sab directions me bante.
   const start = (budget.s.rotation || 0) % directions.length;
-  const due = [...directions.slice(start), ...directions.slice(0,start)].slice(0, maxW);
+  const prio = (d) => { const k = d.kind==='meta-verify' ? `meta-verify-${d.platform}` : d.kind;
+    const i = CONFIG.priority.indexOf(k); return i<0 ? 99 : i; };
+  const due = [...directions.slice(start), ...directions.slice(0,start)].slice(0, maxW)
+    .sort((a,b) => prio(a)-prio(b)); // smart: sabse zyada trending-value wale pehle
+  const circuitFile = path.join(STATE,'circuit.json');
+  const circuit = loadJson(circuitFile, {}); // dirId -> {fails, until}
   budget.s.rotation = start + due.length;
 
   const consider = async (item) => {
@@ -103,9 +109,10 @@ async function runOnce() {
     if (!DRY) writeFileSync(inbox,'');
   }
 
-  for (const dir of due) {
-    if (OFFLINE) break;
-    report.watchersRun++; heartbeat(); // watchdog ko pata: zinda hai
+  const runWatcher = async (dir) => {
+    const cb = circuit[dir.id];
+    if (cb && cb.until > Date.now()) { report.errors.circuit_open=(report.errors.circuit_open||0)+1; return; }
+    report.watchersRun++; heartbeat();
     try {
       let items = [];
       if (dir.kind === 'yt-mostpopular') items = await withTimeout(yt.mostPopular(dir));
@@ -125,26 +132,41 @@ async function runOnce() {
           .map(([c])=>c).slice(0,50);
         if (codes.length && dir.platform==='youtube' && process.env.YOUTUBE_API_KEY)
           for (const s of await yt.stats(codes)) (snapshots[s.code] ||= []).push(s);
-        continue;
+        return;
       }
       else if (dir.kind === 'meta-verify' && dir.platform === 'instagram') {
         // Account-based trend check: @flowra.feed account se hashtag top_media.
-        if (!meta.configured) { report.errors.meta_account_not_configured=(report.errors.meta_account_not_configured||0)+1; continue; }
-        if (!hashtagAllowed(meta.hashtagFor(dir))) { report.errors.ig_hashtag_weekly_budget=(report.errors.ig_hashtag_weekly_budget||0)+1; continue; }
+        if (!meta.configured) { report.errors.meta_account_not_configured=(report.errors.meta_account_not_configured||0)+1; return; }
+        if (!hashtagAllowed(meta.hashtagFor(dir))) { report.errors.ig_hashtag_weekly_budget=(report.errors.ig_hashtag_weekly_budget||0)+1; return; }
         items = await withTimeout(meta.igHashtagTop(dir));
       }
-      else continue; // FB meta-verify: inbox upar process ho gaya (FB discovery API nahi hai)
+      else return; // FB meta-verify: inbox upar process ho gaya (FB discovery API nahi hai)
       for (const item of items) await consider(item);
+      delete circuit[dir.id]; // success: circuit reset
     } catch (e) {
       const k = String(e.message||e).slice(0,60); report.errors[k]=(report.errors[k]||0)+1;
-      if (k.includes('budget_exhausted')) { /* quota khatam: baaki free watchers chalte rahenge */ }
+      if (!k.includes('budget_exhausted') && !k.includes('not_configured')) {
+        const c = circuit[dir.id] = circuit[dir.id] || { fails:0, until:0 };
+        c.fails++;
+        if (c.fails >= CONFIG.circuitBreaker.failThreshold)
+          c.until = Date.now() + Math.min(CONFIG.circuitBreaker.baseBackoffMinutes*2**(c.fails-3),
+                                           CONFIG.circuitBreaker.maxBackoffMinutes)*60e3;
+      }
     }
+  };
+  // Max parallelism: 24 watchers ek saath (config), dedupe worker single-writer.
+  if (!OFFLINE) {
+    const queue = [...due];
+    const workers = Array.from({length: Math.min(CONFIG.concurrency, queue.length)}, async () => {
+      while (queue.length) await runWatcher(queue.shift());
+    });
+    await Promise.all(workers);
   }
 
   report.warehouse = dedupe.counts(); report.ytWarehouse = (dedupe.yt||[]).length;
   report.budget = budget.s;
   if (!DRY) {
-    dedupe.flush(); budget.save(); writeFileSync(metaBudgetFile, JSON.stringify(metaBudget));
+    dedupe.flush(); budget.save(); writeFileSync(metaBudgetFile, JSON.stringify(metaBudget)); writeFileSync(circuitFile, JSON.stringify(circuit));
     writeFileSync(path.join(STATE,'snapshots.json'), JSON.stringify(snapshots));
     if (dedupe.yt?.length) appendFileSync(path.join(STATE,'youtube_warehouse.jsonl'),
       dedupe.yt.map(x=>JSON.stringify(x)).join('\n')+'\n');
