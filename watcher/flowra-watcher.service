@@ -1,0 +1,19 @@
+# systemd: machine reboot par bhi khud chalu, crash par auto-restart.
+# Install: cp watcher/flowra-watcher.service /etc/systemd/system/
+#          systemctl daemon-reload && systemctl enable --now flowra-watcher
+[Unit]
+Description=Flowra Watcher (24/7, kabhi band nahi)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/path/to/usd-complete
+ExecStart=/usr/bin/node watcher/supervisor.mjs
+Environment=YOUTUBE_API_KEY=server-env-se-dalo
+Environment=WATCHER_PUSH=1
+Restart=always
+RestartSec=5
+StartLimitIntervalSec=0
+
+[Install]
+WantedBy=multi-user.target
