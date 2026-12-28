@@ -72,3 +72,18 @@ zyada. IG/FB discovery Meta App Review bina server-side official route se
 **zero** hai — woh watchers abhi verify/recheck karte hain, scrape/bypass
 nahi. 5,000/hour quality-verified is system se bhi nahi hoga; koi bhi
 standalone system official quota se upar nahi ja sakta.
+
+## LIVE STATUS 2026-12-28 (alag server)
+Watcher code flowra-catalog repo me live hai (`watcher/` + config.json):
+664 watchers, 24 parallel, priority order, circuit breaker, dedupe worker,
+account-based IG hashtag top_media (@flowra.feed, META_ACCESS_TOKEN +
+IG_USER_ID env), YT official API, 30-min schedule workflow ready
+(`watcher/github-actions.yml`).
+**Ek step bacha hai:** GitHub token me `workflow` scope nahi hai, isliye
+`.github/workflows/flowra-watcher.yml` API se nahi bana (404). Boss/parent
+ko GitHub UI me ek baar file banana hai (content = watcher/github-actions.yml)
+ya gh auth ko workflow scope dena hai. Uske baad schedule khud 24/7 chalega,
+catalog-only commit, app server pe zero load, Muse credits zero.
+Secrets chahie (repo Settings > Secrets): YOUTUBE_API_KEY (orkestr wala hi),
+META_ACCESS_TOKEN + IG_USER_ID (company account, Meta approval ke saath).
+Bina secrets run hoga par accepted ~0 (RSS metrics nahi deta) — honest.
