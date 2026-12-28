@@ -1,0 +1,5 @@
+# Standalone scheduler option B: apne server/VPS par cron (no Muse credits).
+# YOUTUBE_API_KEY server env me rakho, chat/code me kabhi nahi.
+# Har 30 min run: rotation se watchers bante hain, growth 15-30min recheck hota hai.
+7,37 * * * * cd /path/to/usd-complete && WATCHER_PUSH=1 /usr/bin/node watcher/run.mjs --once >> watcher/state/cron.log 2>&1
+# Option C: daemon — node watcher/run.mjs --daemon (systemd service me daalo)
