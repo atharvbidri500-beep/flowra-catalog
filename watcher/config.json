@@ -1,0 +1,12 @@
+{
+  "comment": "Flowra Watcher permanent config — standalone, zero Muse credits, kabhi band nahi",
+  "concurrency": 24,
+  "watcherTimeoutMs": 90000,
+  "maxWatchersPerRun": 664,
+  "runEveryMinutes": 30,
+  "priority": ["yt-mostpopular", "meta-verify-instagram", "yt-search", "yt-channel-rss", "growth-recheck", "meta-verify-facebook"],
+  "circuitBreaker": { "failThreshold": 3, "baseBackoffMinutes": 30, "maxBackoffMinutes": 360 },
+  "quota": { "ytSearchPerDay": 90, "ytUnitsPerDay": 9000, "igHashtagsPerWeek": 30 },
+  "quality": "quality.mjs GATE — Boss checklist, missing metrics null, news reels banned, ek observation se viral nahi",
+  "alerts": "watcher/state/status.json + alerts.jsonl + WATCHER_ALERT_WEBHOOK + GitHub Actions failure notification"
+}
