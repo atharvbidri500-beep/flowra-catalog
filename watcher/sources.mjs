@@ -6,7 +6,7 @@ const j = async (url, opts={}) => {
   let last;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const r = await fetch(url, { ...opts, signal: AbortSignal.timeout(20000),
+      const r = await fetch(url, { ...opts, signal: AbortSignal.timeout(8000),
         headers: { 'user-agent':'FlowraWatcher/1.0 (+https://flowra.nx.kg)', ...(opts.headers||{}) } });
       if (r.ok) return r;
       if (r.status !== 429 && r.status < 500) throw Object.assign(new Error(`HTTP ${r.status} ${String(url).split('?')[0]}`), { noRetry:true });
