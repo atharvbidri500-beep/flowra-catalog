@@ -1,7 +1,437 @@
 {
- "harvestedAt": "2026-12-29T08:29:17Z",
- "source": " | 2026-12-29 04:22 IST hourly +36 comedy/memes/dance/cricket/regional/fashion/food/animals/festivals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-25 (429 on some IG searches) + 2026-12-29 07:22 rotation | 2026-12-29 09:22 IST hourly +64 comedy/memes/dance/cricket/regional/fashion/food/animals/festivals/motivation/tech Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-26 + scrape-engine2 2026-12-29 | 2026-12-29 11:52 IST scrape-engine2 +6 | 2026-12-29 12:22 IST scrape-engine2 +2 | 2026-12-29 12:52 IST scrape-engine2 +3 | scrape-engine2 2026-12-29 13:52 IST +5",
+ "harvestedAt": "2026-12-29T08:56:00Z",
+ "source": " | 2026-12-29 04:22 IST hourly +36 comedy/memes/dance/cricket/regional/fashion/food/animals/festivals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-25 (429 on some IG searches) + 2026-12-29 07:22 rotation | 2026-12-29 09:22 IST hourly +64 comedy/memes/dance/cricket/regional/fashion/food/animals/festivals/motivation/tech Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-26 + scrape-engine2 2026-12-29 | 2026-12-29 11:52 IST scrape-engine2 +6 | 2026-12-29 12:22 IST scrape-engine2 +2 | 2026-12-29 12:52 IST scrape-engine2 +3 | scrape-engine2 2026-12-29 13:52 IST +5 | 2026-12-29 14:22 IST hourly +43 dance/food/regional/animals/tech/cricket/comedy/fashion/memes/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4",
  "reels": [
+  {
+   "url": "https://www.facebook.com/reel/1069541182849956/",
+   "code": "1069541182849956",
+   "category": "family",
+   "likes": 51000,
+   "comments": 1300,
+   "publishedAt": "2026-12-22T22:17:46Z",
+   "creatorName": "Witney Carson",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2188432538458225/",
+   "code": "2188432538458225",
+   "category": "family",
+   "likes": 33000,
+   "comments": 92,
+   "publishedAt": "2026-12-22T19:44:50Z",
+   "creatorName": "Jennifer Mukendi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2097732267550575/",
+   "code": "2097732267550575",
+   "category": "family",
+   "likes": 30000,
+   "comments": 230,
+   "publishedAt": "2026-12-23T18:55:20Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1511517881163991/",
+   "code": "1511517881163991",
+   "category": "comedy",
+   "likes": 23000,
+   "comments": 130,
+   "publishedAt": "2026-12-26T06:08:19Z",
+   "creatorName": "Falak Shahid",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1144793668545063/",
+   "code": "1144793668545063",
+   "category": "family",
+   "likes": 19000,
+   "comments": 520,
+   "publishedAt": "2026-12-23T01:03:45Z",
+   "creatorName": "KrysandKareem",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1720721596224432/",
+   "code": "1720721596224432",
+   "category": "family",
+   "likes": 15000,
+   "comments": 130,
+   "publishedAt": "2026-12-23T16:00:43Z",
+   "creatorName": "Nile Wilson",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1696182918918931/",
+   "code": "1696182918918931",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 87,
+   "publishedAt": "2026-12-23T06:45:59Z",
+   "creatorName": "sarifa212",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1029016566422399/",
+   "code": "1029016566422399",
+   "category": "fitness",
+   "likes": 13000,
+   "comments": 84,
+   "publishedAt": "2026-12-27T03:45:25Z",
+   "creatorName": "Jc Shanth",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1708452394119360/",
+   "code": "1708452394119360",
+   "category": "regional",
+   "likes": 12000,
+   "comments": 56,
+   "publishedAt": "2026-12-25T11:18:54Z",
+   "creatorName": "Swathi Audios and Videos",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1969682680665709/",
+   "code": "1969682680665709",
+   "category": "family",
+   "likes": 8900,
+   "comments": 78,
+   "publishedAt": "2026-12-28T21:03:18Z",
+   "creatorName": "TooDirty Dom",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1557250229800328/",
+   "code": "1557250229800328",
+   "category": "festivals",
+   "likes": 8600,
+   "comments": 220,
+   "publishedAt": "2026-12-28T00:32:58Z",
+   "creatorName": "Godi star n1",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4959954094226390/",
+   "code": "4959954094226390",
+   "category": "family",
+   "likes": 8000,
+   "comments": 380,
+   "publishedAt": "2026-12-24T01:00:59Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1184751217776479/",
+   "code": "1184751217776479",
+   "category": "dance",
+   "likes": 7500,
+   "comments": 78,
+   "publishedAt": "2026-12-26T11:57:25Z",
+   "creatorName": "Actors Vicky",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2252319195350247/",
+   "code": "2252319195350247",
+   "category": "family",
+   "likes": 6600,
+   "comments": 16,
+   "publishedAt": "2026-12-28T17:03:51Z",
+   "creatorName": "Achayan Army Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2241439433115823/",
+   "code": "2241439433115823",
+   "category": "dance",
+   "likes": 6500,
+   "comments": 50,
+   "publishedAt": "2026-12-27T06:32:12Z",
+   "creatorName": "Ravi Kumar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2160584014595609/",
+   "code": "2160584014595609",
+   "category": "festivals",
+   "likes": 6400,
+   "comments": 170,
+   "publishedAt": "2026-12-28T10:09:32Z",
+   "creatorName": "Murife Inajoma",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1657791486150136/",
+   "code": "1657791486150136",
+   "category": "food",
+   "likes": 6000,
+   "comments": 44,
+   "publishedAt": "2026-12-22T11:38:03Z",
+   "creatorName": "Spiceler",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2068841541169682/",
+   "code": "2068841541169682",
+   "category": "family",
+   "likes": 5600,
+   "comments": 98,
+   "publishedAt": "2026-12-24T07:08:31Z",
+   "creatorName": "Ami Desai",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1535094965190142/",
+   "code": "1535094965190142",
+   "category": "family",
+   "likes": 5400,
+   "comments": 42,
+   "publishedAt": "2026-12-22T07:50:34Z",
+   "creatorName": "Fun With Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1717920456414034/",
+   "code": "1717920456414034",
+   "category": "comedy",
+   "likes": 4900,
+   "comments": 64,
+   "publishedAt": "2026-12-23T14:00:53Z",
+   "creatorName": "Sheena Melwani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1683982200437122/",
+   "code": "1683982200437122",
+   "category": "comedy",
+   "likes": 4800,
+   "comments": 22,
+   "publishedAt": "2026-12-26T06:55:39Z",
+   "creatorName": "Ayyub Ahmad Ansari",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1678469443750621/",
+   "code": "1678469443750621",
+   "category": "dance",
+   "likes": 4700,
+   "comments": 33,
+   "publishedAt": "2026-12-23T02:47:23Z",
+   "creatorName": "Harjot Narang",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1936612667786083/",
+   "code": "1936612667786083",
+   "category": "dance",
+   "likes": 4500,
+   "comments": 35,
+   "publishedAt": "2026-12-23T02:05:10Z",
+   "creatorName": "Harjot Narang",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1719842179919909/",
+   "code": "1719842179919909",
+   "category": "dance",
+   "likes": 4300,
+   "comments": 33,
+   "publishedAt": "2026-12-23T15:36:25Z",
+   "creatorName": "Harjot Narang",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1899997037660045/",
+   "code": "1899997037660045",
+   "category": "fashion",
+   "likes": 4100,
+   "comments": 29,
+   "publishedAt": "2026-12-27T13:17:58Z",
+   "creatorName": "Neha pathak ki duniya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1853080725924333/",
+   "code": "1853080725924333",
+   "category": "fitness",
+   "likes": 4000,
+   "comments": 22,
+   "publishedAt": "2026-12-25T02:05:42Z",
+   "creatorName": "Phan Bảo Long Bye Béo",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1676029534301701/",
+   "code": "1676029534301701",
+   "category": "dance",
+   "likes": 3900,
+   "comments": 93,
+   "publishedAt": "2026-12-24T12:01:55Z",
+   "creatorName": "Starmanu",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1017018967731488/",
+   "code": "1017018967731488",
+   "category": "dance",
+   "likes": 3900,
+   "comments": 28,
+   "publishedAt": "2026-12-27T17:34:45Z",
+   "creatorName": "Rashi yadav",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/30548216044764121/",
+   "code": "30548216044764121",
+   "category": "animals",
+   "likes": 3600,
+   "comments": 61,
+   "publishedAt": "2026-12-24T15:01:06Z",
+   "creatorName": "Bordernerd",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1021303203909375/",
+   "code": "1021303203909375",
+   "category": "family",
+   "likes": 3500,
+   "comments": 84,
+   "publishedAt": "2026-12-22T23:28:17Z",
+   "creatorName": "Justin Taite",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1159160840305337/",
+   "code": "1159160840305337",
+   "category": "animals",
+   "likes": 3100,
+   "comments": 110,
+   "publishedAt": "2026-12-23T19:31:31Z",
+   "creatorName": "Jen Selter",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1515161523838444/",
+   "code": "1515161523838444",
+   "category": "motivation",
+   "likes": 2500,
+   "comments": 160,
+   "publishedAt": "2026-12-23T07:33:49Z",
+   "creatorName": "Manu Bhaker",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1536398299564136/",
+   "code": "1536398299564136",
+   "category": "family",
+   "likes": 2500,
+   "comments": 100,
+   "publishedAt": "2026-12-25T04:01:30Z",
+   "creatorName": "Susannah B. Lewis",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2404704423633678/",
+   "code": "2404704423633678",
+   "category": "fashion",
+   "likes": 2200,
+   "comments": 35,
+   "publishedAt": "2026-12-28T05:34:31Z",
+   "creatorName": "Madhudiwakar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1737624144816498/",
+   "code": "1737624144816498",
+   "category": "family",
+   "likes": 2200,
+   "comments": 16,
+   "publishedAt": "2026-12-24T10:01:20Z",
+   "creatorName": "Derek Lipp",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1542423047994280/",
+   "code": "1542423047994280",
+   "category": "fashion",
+   "likes": 2100,
+   "comments": 39,
+   "publishedAt": "2026-12-27T02:46:56Z",
+   "creatorName": "Kratika Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2061538094480694/",
+   "code": "2061538094480694",
+   "category": "comedy",
+   "likes": 2000,
+   "comments": 17,
+   "publishedAt": "2026-12-27T03:47:23Z",
+   "creatorName": "Mrr Soyab",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1539529508273782/",
+   "code": "1539529508273782",
+   "category": "animals",
+   "likes": 1600,
+   "comments": 33,
+   "publishedAt": "2026-12-24T16:24:30Z",
+   "creatorName": "Jaya rathod",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1445128440767416/",
+   "code": "1445128440767416",
+   "category": "regional",
+   "likes": 1600,
+   "comments": 4,
+   "publishedAt": "2026-12-28T04:13:52Z",
+   "creatorName": "சிரிப்பு அரசன்",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1725290022517494/",
+   "code": "1725290022517494",
+   "category": "dance",
+   "likes": 1600,
+   "comments": 66,
+   "publishedAt": "2026-12-29T05:33:17Z",
+   "creatorName": "Ziya Siddiqui Official",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1051772551308369/",
+   "code": "1051772551308369",
+   "category": "festivals",
+   "likes": 1600,
+   "comments": 190,
+   "publishedAt": "2026-12-26T14:25:37Z",
+   "creatorName": "Creative Sharmistha",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1155164520664105/",
+   "code": "1155164520664105",
+   "category": "regional",
+   "likes": 1500,
+   "comments": 31,
+   "publishedAt": "2026-12-24T04:31:45Z",
+   "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1002201945980468/",
+   "code": "1002201945980468",
+   "category": "animals",
+   "likes": 1500,
+   "comments": 29,
+   "publishedAt": "2026-12-22T13:12:54Z",
+   "creatorName": "Chris Pisano",
+   "username": null
+  },
   {
    "url": "https://www.facebook.com/reel/1723600329334582/",
    "code": "1723600329334582",
