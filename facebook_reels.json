@@ -1,5 +1,5 @@
 {
- "harvestedAt": "2026-12-29T13:35:37Z",
+ "harvestedAt": "2026-12-29T13:57:18Z",
  "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4",
  "reels": [
   {
@@ -41931,6 +41931,136 @@
    "publishedAt": "2026-12-04T10:54:23Z",
    "creatorName": "Jeff Hopeck - Hey Dad Can We",
    "username": "heydadcanwe"
+  },
+  {
+   "category": "dance",
+   "code": "3816319058531096",
+   "comments": 22,
+   "creatorName": "Myselfbebo",
+   "likes": 1500,
+   "publishedAt": "2026-12-28T17:43:04Z",
+   "url": "https://www.facebook.com/reel/3816319058531096/",
+   "username": null
+  },
+  {
+   "category": "dance",
+   "code": "2177128226501875",
+   "comments": 200,
+   "creatorName": "Mampi Sardar",
+   "likes": 3300,
+   "publishedAt": "2026-12-28T16:10:42Z",
+   "url": "https://www.facebook.com/reel/2177128226501875/",
+   "username": null
+  },
+  {
+   "category": "dance",
+   "code": "2096690294369139",
+   "comments": 61,
+   "creatorName": "Dance Gallery",
+   "likes": 2000,
+   "publishedAt": "2026-12-26T04:00:31Z",
+   "url": "https://www.facebook.com/reel/2096690294369139/",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2066050120727928/",
+   "code": "2066050120727928",
+   "category": "comedy",
+   "likes": 3100,
+   "comments": 100,
+   "publishedAt": "2026-12-29T07:24:16Z",
+   "creatorName": "Vidhya Sakthivel",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1130540836655594/",
+   "code": "1130540836655594",
+   "category": "comedy",
+   "likes": 8700,
+   "comments": 110,
+   "publishedAt": "2026-12-28T06:55:13Z",
+   "creatorName": "IamReal Sanu",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2628356310921027/",
+   "code": "2628356310921027",
+   "category": "regional",
+   "likes": 18000,
+   "comments": 130,
+   "publishedAt": "2026-12-25T15:10:33Z",
+   "creatorName": "The Bong Juti",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1698122615345750/",
+   "code": "1698122615345750",
+   "category": "comedy",
+   "likes": 16000,
+   "comments": 90,
+   "publishedAt": "2026-12-26T13:06:30Z",
+   "creatorName": "Payel Das",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1552636000301816/",
+   "code": "1552636000301816",
+   "category": "comedy",
+   "likes": 3700,
+   "comments": 17,
+   "publishedAt": "2026-12-28T09:30:26Z",
+   "creatorName": "Group Comedy Zone",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1714885303623995/",
+   "code": "1714885303623995",
+   "category": "comedy",
+   "likes": 43000,
+   "comments": 580,
+   "publishedAt": "2026-12-27T05:40:53Z",
+   "creatorName": "Sudip Sdp",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1183751064019398/",
+   "code": "1183751064019398",
+   "category": "dance",
+   "likes": 17000,
+   "comments": 130,
+   "publishedAt": "2026-12-28T13:58:01Z",
+   "creatorName": "Jithu",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/29590716790592322/",
+   "code": "29590716790592322",
+   "category": "dance",
+   "likes": 24000,
+   "comments": 190,
+   "publishedAt": "2026-12-25T05:57:25Z",
+   "creatorName": "Harshitha Raj",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2258056065058113/",
+   "code": "2258056065058113",
+   "category": "dance",
+   "likes": 11000,
+   "comments": 250,
+   "publishedAt": "2026-12-25T05:54:22Z",
+   "creatorName": "Manimuddu",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2385106992411181/",
+   "code": "2385106992411181",
+   "category": "dance",
+   "likes": 3500,
+   "comments": 230,
+   "publishedAt": "2026-12-26T11:45:52Z",
+   "creatorName": "Vinduponnu",
+   "username": null
   }
  ]
 }
