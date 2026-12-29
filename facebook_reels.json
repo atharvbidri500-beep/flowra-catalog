@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T13:57:18Z",
- "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4",
+ "harvestedAt": "2026-12-29T14:02:20Z",
+ "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:22 IST +515 ({'facebook': 80, 'instagram': 230, 'reddit': 72, 'tiktok': 14, 'snapchat': 14, 'linkedin': 22, 'youtube': 83}) gate likes>=1500 comments>=4",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1517824927148286/",
@@ -42061,6 +42061,806 @@
    "publishedAt": "2026-12-26T11:45:52Z",
    "creatorName": "Vinduponnu",
    "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/803565125558697/",
+   "code": "803565125558697",
+   "category": "comedy",
+   "likes": 1500000,
+   "comments": 17000,
+   "publishedAt": "2026-03-18T19:41:00Z",
+   "creatorName": "William Last KRM",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1041256365161970/",
+   "code": "1041256365161970",
+   "category": "family",
+   "likes": 670000,
+   "comments": 2100,
+   "publishedAt": "2026-07-27T11:01:02Z",
+   "creatorName": "Kristen Hanby",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1308042474660560/",
+   "code": "1308042474660560",
+   "category": "animals",
+   "likes": 570000,
+   "comments": 7100,
+   "publishedAt": "2025-07-15T16:40:03Z",
+   "creatorName": "Justin Taite",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4027669334144790/",
+   "code": "4027669334144790",
+   "category": "comedy",
+   "likes": 570000,
+   "comments": 7100,
+   "publishedAt": "2025-02-19T00:02:09Z",
+   "creatorName": "Matt Mathews",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1937342160209217/",
+   "code": "1937342160209217",
+   "category": "comedy",
+   "likes": 440000,
+   "comments": 2200,
+   "publishedAt": "2026-03-20T22:33:54Z",
+   "creatorName": "Ali Siddiq",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1539035347429640/",
+   "code": "1539035347429640",
+   "category": "animals",
+   "likes": 420000,
+   "comments": 4200,
+   "publishedAt": "2025-11-29T23:59:36Z",
+   "creatorName": "Evan Era",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1849273072401518/",
+   "code": "1849273072401518",
+   "category": "comedy",
+   "likes": 380000,
+   "comments": 4200,
+   "publishedAt": "2026-04-02T14:17:32Z",
+   "creatorName": "Ali Siddiq",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1672769673708940/",
+   "code": "1672769673708940",
+   "category": "dance",
+   "likes": 320000,
+   "comments": 9600,
+   "publishedAt": "2026-03-02T21:58:59Z",
+   "creatorName": "Chinenye Nnebe",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1286729686966741/",
+   "code": "1286729686966741",
+   "category": "dance",
+   "likes": 280000,
+   "comments": 1700,
+   "publishedAt": "2026-05-04T04:05:20Z",
+   "creatorName": "Forrest Frank",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1654645152797399/",
+   "code": "1654645152797399",
+   "category": "comedy",
+   "likes": 260000,
+   "comments": 4100,
+   "publishedAt": "2026-11-29T08:00:33Z",
+   "creatorName": "Broda Shaggi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1413933797018578/",
+   "code": "1413933797018578",
+   "category": "animals",
+   "likes": 220000,
+   "comments": 750,
+   "publishedAt": "2025-10-22T11:42:55Z",
+   "creatorName": "Roanne and Tina #RoTin",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1378918287518824/",
+   "code": "1378918287518824",
+   "category": "family",
+   "likes": 200000,
+   "comments": 1500,
+   "publishedAt": "2026-08-14T13:02:23Z",
+   "creatorName": "Derek Lipp",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1233027622279561/",
+   "code": "1233027622279561",
+   "category": "comedy",
+   "likes": 200000,
+   "comments": 1100,
+   "publishedAt": "2026-03-06T17:05:48Z",
+   "creatorName": "Jeff Arcuri",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1272457731283538/",
+   "code": "1272457731283538",
+   "category": "comedy",
+   "likes": 190000,
+   "comments": 420,
+   "publishedAt": "2025-08-10T19:36:57Z",
+   "creatorName": "Michael Blaustein",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1836192990591612/",
+   "code": "1836192990591612",
+   "category": "dance",
+   "likes": 180000,
+   "comments": 4300,
+   "publishedAt": "2025-11-05T22:01:18Z",
+   "creatorName": "The Kabs Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2331712707646408/",
+   "code": "2331712707646408",
+   "category": "comedy",
+   "likes": 180000,
+   "comments": 1400,
+   "publishedAt": "2026-09-29T07:21:50Z",
+   "creatorName": "Shilpa Khatwani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1182566793806716/",
+   "code": "1182566793806716",
+   "category": "comedy",
+   "likes": 170000,
+   "comments": 2000,
+   "publishedAt": "2026-03-23T18:06:20Z",
+   "creatorName": "AdamW",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1964058107643680/",
+   "code": "1964058107643680",
+   "category": "comedy",
+   "likes": 150000,
+   "comments": 2200,
+   "publishedAt": "2026-08-25T23:44:47Z",
+   "creatorName": "Gary Owen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1376178830993823/",
+   "code": "1376178830993823",
+   "category": "travel",
+   "likes": 140000,
+   "comments": 1100,
+   "publishedAt": "2026-05-31T17:50:14Z",
+   "creatorName": "Ruby Tawes",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1993682441469828/",
+   "code": "1993682441469828",
+   "category": "comedy",
+   "likes": 140000,
+   "comments": 1300,
+   "publishedAt": "2025-09-10T08:17:31Z",
+   "creatorName": "Max Amini",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1389954329244598/",
+   "code": "1389954329244598",
+   "category": "dance",
+   "likes": 120000,
+   "comments": 1200,
+   "publishedAt": "2025-12-24T00:43:52Z",
+   "creatorName": "Smac McCreanor",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1649125673289370/",
+   "code": "1649125673289370",
+   "category": "family",
+   "likes": 110000,
+   "comments": 500,
+   "publishedAt": "2026-10-23T12:18:40Z",
+   "creatorName": "Derek Lipp",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2172289816535578/",
+   "code": "2172289816535578",
+   "category": "family",
+   "likes": 100000,
+   "comments": 3100,
+   "publishedAt": "2025-05-22T15:34:58Z",
+   "creatorName": "Gp blaze",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1031379125947856/",
+   "code": "1031379125947856",
+   "category": "comedy",
+   "likes": 99000,
+   "comments": 5100,
+   "publishedAt": "2026-07-02T06:16:59Z",
+   "creatorName": "Hilarioussunnie",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3969734590000203/",
+   "code": "3969734590000203",
+   "category": "comedy",
+   "likes": 93000,
+   "comments": 460,
+   "publishedAt": "2026-07-30T16:00:30Z",
+   "creatorName": "Sheena Melwani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1570730481383551/",
+   "code": "1570730481383551",
+   "category": "comedy",
+   "likes": 88000,
+   "comments": 2400,
+   "publishedAt": "2026-07-25T16:14:02Z",
+   "creatorName": "JackFunny313",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1636208147629742/",
+   "code": "1636208147629742",
+   "category": "comedy",
+   "likes": 86000,
+   "comments": 470,
+   "publishedAt": "2026-03-30T15:03:28Z",
+   "creatorName": "Jeff Arcuri",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3862726707391322/",
+   "code": "3862726707391322",
+   "category": "dance",
+   "likes": 82000,
+   "comments": 3000,
+   "publishedAt": "2025-05-19T14:55:22Z",
+   "creatorName": "Korra Obidi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1580295476771050/",
+   "code": "1580295476771050",
+   "category": "family",
+   "likes": 73000,
+   "comments": 1400,
+   "publishedAt": "2026-08-08T20:13:00Z",
+   "creatorName": "Austin Miles Geter",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4414441202203459/",
+   "code": "4414441202203459",
+   "category": "family",
+   "likes": 71000,
+   "comments": 370,
+   "publishedAt": "2026-09-22T12:38:05Z",
+   "creatorName": "JoyGing Vlog",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/822568984239155/",
+   "code": "822568984239155",
+   "category": "dance",
+   "likes": 64000,
+   "comments": 1900,
+   "publishedAt": "2026-04-28T12:22:42Z",
+   "creatorName": "Eric Eruption Tai",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1069759895484146/",
+   "code": "1069759895484146",
+   "category": "family",
+   "likes": 63000,
+   "comments": 260,
+   "publishedAt": "2026-07-17T12:00:13Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1678778750086436/",
+   "code": "1678778750086436",
+   "category": "food",
+   "likes": 58000,
+   "comments": 670,
+   "publishedAt": "2026-08-05T23:10:40Z",
+   "creatorName": "Feel Good Foodie",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2192527384912822/",
+   "code": "2192527384912822",
+   "category": "animals",
+   "likes": 57000,
+   "comments": 720,
+   "publishedAt": "2026-06-12T00:59:58Z",
+   "creatorName": "Dontstopmeowing",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1246681270773408/",
+   "code": "1246681270773408",
+   "category": "family",
+   "likes": 55000,
+   "comments": 4300,
+   "publishedAt": "2026-03-11T04:07:35Z",
+   "creatorName": "Tokyoxvanity",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3043998662476449/",
+   "code": "3043998662476449",
+   "category": "food",
+   "likes": 55000,
+   "comments": 280,
+   "publishedAt": "2026-04-30T02:10:09Z",
+   "creatorName": "Nick DiGiovanni",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4171490649739656/",
+   "code": "4171490649739656",
+   "category": "family",
+   "likes": 54000,
+   "comments": 940,
+   "publishedAt": "2026-01-13T00:05:54Z",
+   "creatorName": "Tess Walker",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/728568133464119/",
+   "code": "728568133464119",
+   "category": "dance",
+   "likes": 53000,
+   "comments": 250,
+   "publishedAt": "2026-02-03T08:48:23Z",
+   "creatorName": "Vishal Pandey",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1379486700283003/",
+   "code": "1379486700283003",
+   "category": "dance",
+   "likes": 50000,
+   "comments": 510,
+   "publishedAt": "2025-12-07T17:10:15Z",
+   "creatorName": "Triplets Ghetto Kids",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/964334405968498/",
+   "code": "964334405968498",
+   "category": "family",
+   "likes": 48000,
+   "comments": 130,
+   "publishedAt": "2026-04-24T14:29:15Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1317616483771882/",
+   "code": "1317616483771882",
+   "category": "family",
+   "likes": 41000,
+   "comments": 660,
+   "publishedAt": "2026-06-14T21:00:21Z",
+   "creatorName": "KayandTayofficial",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1790385912318909/",
+   "code": "1790385912318909",
+   "category": "family",
+   "likes": 41000,
+   "comments": 910,
+   "publishedAt": "2026-07-01T00:00:31Z",
+   "creatorName": "Austin Miles Geter",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/759881163139500/",
+   "code": "759881163139500",
+   "category": "animals",
+   "likes": 41000,
+   "comments": 310,
+   "publishedAt": "2025-12-31T15:02:36Z",
+   "creatorName": "Johnny Valentine",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2085498332348698/",
+   "code": "2085498332348698",
+   "category": "family",
+   "likes": 38000,
+   "comments": 970,
+   "publishedAt": "2026-05-15T21:17:43Z",
+   "creatorName": "LadBaby",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1508033870425224/",
+   "code": "1508033870425224",
+   "category": "animals",
+   "likes": 38000,
+   "comments": 670,
+   "publishedAt": "2025-11-28T19:21:51Z",
+   "creatorName": "Charlie The Golden",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1255624900024286/",
+   "code": "1255624900024286",
+   "category": "dance",
+   "likes": 36000,
+   "comments": 210,
+   "publishedAt": "2026-03-25T15:10:09Z",
+   "creatorName": "ITZY",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1210237797109084/",
+   "code": "1210237797109084",
+   "category": "dance",
+   "likes": 29000,
+   "comments": 200,
+   "publishedAt": "2025-12-30T00:25:39Z",
+   "creatorName": "Emir Abdul Gani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1320618935719540/",
+   "code": "1320618935719540",
+   "category": "animals",
+   "likes": 27000,
+   "comments": 1100,
+   "publishedAt": "2025-10-17T18:44:04Z",
+   "creatorName": "Jack Vale",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/915547141382966/",
+   "code": "915547141382966",
+   "category": "dance",
+   "likes": 26000,
+   "comments": 260,
+   "publishedAt": "2026-09-27T18:40:04Z",
+   "creatorName": "Brotherofcolor",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/909459738731733/",
+   "code": "909459738731733",
+   "category": "animals",
+   "likes": 24000,
+   "comments": 820,
+   "publishedAt": "2026-03-09T21:30:39Z",
+   "creatorName": "Charlie The Golden",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1124511992947737/",
+   "code": "1124511992947737",
+   "category": "travel",
+   "likes": 24000,
+   "comments": 610,
+   "publishedAt": "2025-07-21T12:20:40Z",
+   "creatorName": "Sylvia Michel Photography",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1025218017051886/",
+   "code": "1025218017051886",
+   "category": "food",
+   "likes": 23000,
+   "comments": 190,
+   "publishedAt": "2026-07-22T18:30:18Z",
+   "creatorName": "Tasty",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1366431158121954/",
+   "code": "1366431158121954",
+   "category": "family",
+   "likes": 22000,
+   "comments": 630,
+   "publishedAt": "2026-01-15T21:40:49Z",
+   "creatorName": "Dr. Betsy Grunch - Ladyspinedoc",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/917917847818155/",
+   "code": "917917847818155",
+   "category": "food",
+   "likes": 22000,
+   "comments": 38,
+   "publishedAt": "2026-03-17T06:00:55Z",
+   "creatorName": "Zeefood vibes",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2065914110485116/",
+   "code": "2065914110485116",
+   "category": "dance",
+   "likes": 21000,
+   "comments": 1500,
+   "publishedAt": "2025-08-08T20:39:19Z",
+   "creatorName": "Matt Steffanina",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1048323509991981/",
+   "code": "1048323509991981",
+   "category": "family",
+   "likes": 16000,
+   "comments": 120,
+   "publishedAt": "2025-05-29T11:01:42Z",
+   "creatorName": "ErinDaniel",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2035651414006324/",
+   "code": "2035651414006324",
+   "category": "food",
+   "likes": 14000,
+   "comments": 260,
+   "publishedAt": "2026-06-14T17:03:19Z",
+   "creatorName": "Whatsmomcookin",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/721970277454745/",
+   "code": "721970277454745",
+   "category": "travel",
+   "likes": 14000,
+   "comments": 300,
+   "publishedAt": "2025-06-24T12:49:10Z",
+   "creatorName": "Arshiethromycin - Arshie Larga",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/988406680521852/",
+   "code": "988406680521852",
+   "category": "animals",
+   "likes": 11000,
+   "comments": 190,
+   "publishedAt": "2026-11-18T11:45:50Z",
+   "creatorName": "Studio Danielle",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/5054674364759320/",
+   "code": "5054674364759320",
+   "category": "travel",
+   "likes": 11000,
+   "comments": 100,
+   "publishedAt": "2026-06-03T02:41:05Z",
+   "creatorName": "Wandered Soul",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1510189050220312/",
+   "code": "1510189050220312",
+   "category": "travel",
+   "likes": 10000,
+   "comments": 800,
+   "publishedAt": "2025-11-04T13:10:11Z",
+   "creatorName": "Oli Pettigrew",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1456202455969187/",
+   "code": "1456202455969187",
+   "category": "travel",
+   "likes": 10000,
+   "comments": 210,
+   "publishedAt": "2026-04-01T00:49:07Z",
+   "creatorName": "lisarosaa",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1815053229404577/",
+   "code": "1815053229404577",
+   "category": "family",
+   "likes": 9100,
+   "comments": 390,
+   "publishedAt": "2025-10-15T08:24:54Z",
+   "creatorName": "Jimmy Rees",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1634631137977499/",
+   "code": "1634631137977499",
+   "category": "food",
+   "likes": 9100,
+   "comments": 64,
+   "publishedAt": "2026-02-11T05:08:44Z",
+   "creatorName": "Childbyheart11",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2435276853653702/",
+   "code": "2435276853653702",
+   "category": "travel",
+   "likes": 8200,
+   "comments": 220,
+   "publishedAt": "2026-05-01T00:28:23Z",
+   "creatorName": "This World of Adventure",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1828051438557548/",
+   "code": "1828051438557548",
+   "category": "animals",
+   "likes": 6400,
+   "comments": 240,
+   "publishedAt": "2026-08-19T17:00:12Z",
+   "creatorName": "Villager Jim",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1336244258623260/",
+   "code": "1336244258623260",
+   "category": "animals",
+   "likes": 6200,
+   "comments": 400,
+   "publishedAt": "2026-07-05T22:53:44Z",
+   "creatorName": "The Oreo Cat",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1044043278568344/",
+   "code": "1044043278568344",
+   "category": "animals",
+   "likes": 4600,
+   "comments": 100,
+   "publishedAt": "2026-07-04T18:26:52Z",
+   "creatorName": "Dontstopmeowing",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/871694442273515/",
+   "code": "871694442273515",
+   "category": "food",
+   "likes": 4200,
+   "comments": 9,
+   "publishedAt": "2026-01-07T03:40:10Z",
+   "creatorName": "Foodie Vai",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4518918371718945/",
+   "code": "4518918371718945",
+   "category": "animals",
+   "likes": 4000,
+   "comments": 120,
+   "publishedAt": "2026-07-10T17:00:12Z",
+   "creatorName": "Villager Jim",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1595110398328698/",
+   "code": "1595110398328698",
+   "category": "food",
+   "likes": 3300,
+   "comments": 66,
+   "publishedAt": "2025-12-20T00:14:11Z",
+   "creatorName": "Guga Foods",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1214677627238870/",
+   "code": "1214677627238870",
+   "category": "food",
+   "likes": 2900,
+   "comments": 9,
+   "publishedAt": "2025-12-20T13:00:02Z",
+   "creatorName": "Street Food Show",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1633743261335818/",
+   "code": "1633743261335818",
+   "category": "food",
+   "likes": 2300,
+   "comments": 4,
+   "publishedAt": "2025-12-25T13:48:28Z",
+   "creatorName": "Street food x",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1914803832725688/",
+   "code": "1914803832725688",
+   "category": "food",
+   "likes": 1800,
+   "comments": 6,
+   "publishedAt": "2026-01-03T07:03:33Z",
+   "creatorName": "SH Food Diaries",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1879409656114213/",
+   "code": "1879409656114213",
+   "category": "food",
+   "likes": 1800,
+   "comments": 6,
+   "publishedAt": "2026-02-24T09:48:20Z",
+   "creatorName": "SH Food Diaries",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1123982313619065/",
+   "code": "1123982313619065",
+   "category": "animals",
+   "likes": 54735,
+   "comments": 1214,
+   "publishedAt": "2026-10-01T10:22:16",
+   "creatorName": "eric.and.joey",
+   "username": "joey.and.eric"
+  },
+  {
+   "url": "https://www.facebook.com/reel/1141856518523065/",
+   "code": "1141856518523065",
+   "category": "travel",
+   "likes": 330087,
+   "comments": 1652,
+   "publishedAt": "2026-10-15T14:25:31",
+   "creatorName": "Ruby Tawes",
+   "username": "rubyjtawes"
+  },
+  {
+   "url": "https://www.facebook.com/reel/2197722191158550/",
+   "code": "2197722191158550",
+   "category": "travel",
+   "likes": 223924,
+   "comments": 1878,
+   "publishedAt": "2026-10-17T05:01:00",
+   "creatorName": "Florida Travel Guide",
+   "username": "TheFloridaTravelGuide"
+  },
+  {
+   "url": "https://www.facebook.com/reel/1164236929475733/",
+   "code": "1164236929475733",
+   "category": "travel",
+   "likes": 12893,
+   "comments": 95,
+   "publishedAt": "2026-12-09T09:42:09",
+   "creatorName": "Cesar Conde",
+   "username": "Cesarconde85"
+  },
+  {
+   "url": "https://www.facebook.com/reel/941574185242004/",
+   "code": "941574185242004",
+   "category": "comedy",
+   "likes": 11983,
+   "comments": 106,
+   "publishedAt": "2026-04-03T12:38:21",
+   "creatorName": "ZoltanComedy",
+   "username": "zoltancomedy"
   }
  ]
 }
