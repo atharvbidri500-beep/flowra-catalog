@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T14:02:20Z",
- "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:22 IST +515 ({'facebook': 80, 'instagram': 230, 'reddit': 72, 'tiktok': 14, 'snapchat': 14, 'linkedin': 22, 'youtube': 83}) gate likes>=1500 comments>=4",
+ "harvestedAt": "2026-12-29T14:27:22Z",
+ "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:22 IST +515 ({'facebook': 80, 'instagram': 230, 'reddit': 72, 'tiktok': 14, 'snapchat': 14, 'linkedin': 22, 'youtube': 83}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:52 IST +495 ({'facebook': 28, 'instagram': 337, 'reddit': 55, 'x': 3, 'tiktok': 9, 'snapchat': 14, 'linkedin': 14, 'youtube': 35}) gate likes>=1500 comments>=4",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1517824927148286/",
@@ -42861,6 +42861,286 @@
    "publishedAt": "2026-04-03T12:38:21",
    "creatorName": "ZoltanComedy",
    "username": "zoltancomedy"
+  },
+  {
+   "url": "https://www.facebook.com/reel/4617735578467634/",
+   "code": "4617735578467634",
+   "category": "food",
+   "likes": 3373,
+   "comments": 39,
+   "publishedAt": "2026-11-08",
+   "creatorName": "Jack Munn",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1503022625226475/",
+   "code": "1503022625226475",
+   "category": "crafts",
+   "likes": 22406,
+   "comments": 229,
+   "publishedAt": "2026-12-12",
+   "creatorName": "Cricarium",
+   "username": "Cricarium"
+  },
+  {
+   "url": "https://www.facebook.com/reel/1107081655665674/",
+   "code": "1107081655665674",
+   "category": "comedy",
+   "likes": 65000,
+   "comments": 1200,
+   "publishedAt": "2026-12-05T03:38:11Z",
+   "creatorName": "RJ Praveen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1267808785424610/",
+   "code": "1267808785424610",
+   "category": "comedy",
+   "likes": 420000,
+   "comments": 2500,
+   "publishedAt": "2026-05-29T06:06:19Z",
+   "creatorName": "Shilpa Khatwani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2844346355927526/",
+   "code": "2844346355927526",
+   "category": "comedy",
+   "likes": 3400,
+   "comments": 74,
+   "publishedAt": "2026-05-28T11:17:17Z",
+   "creatorName": "Aalok Shaw",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1419435933631779/",
+   "code": "1419435933631779",
+   "category": "family",
+   "likes": 13000,
+   "comments": 120,
+   "publishedAt": "2026-09-28T12:05:54Z",
+   "creatorName": "Vlogger Lalit",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1752517752474014/",
+   "code": "1752517752474014",
+   "category": "family",
+   "likes": 22000,
+   "comments": 120,
+   "publishedAt": "2026-10-24T14:55:19Z",
+   "creatorName": "Tiwarifamilycomedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1623841599231037/",
+   "code": "1623841599231037",
+   "category": "dance",
+   "likes": 14000,
+   "comments": 80,
+   "publishedAt": "2026-10-22T14:18:15Z",
+   "creatorName": "Team Hisar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1093608399841437/",
+   "code": "1093608399841437",
+   "category": "family",
+   "likes": 35000,
+   "comments": 140,
+   "publishedAt": "2026-09-08T13:50:16Z",
+   "creatorName": "Pooja Nirwan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1827718928208693/",
+   "code": "1827718928208693",
+   "category": "comedy",
+   "likes": 2300,
+   "comments": 100,
+   "publishedAt": "2026-07-19T14:00:56Z",
+   "creatorName": "Upasana Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3976477909159392/",
+   "code": "3976477909159392",
+   "category": "family",
+   "likes": 7500,
+   "comments": 190,
+   "publishedAt": "2026-09-13T04:30:30Z",
+   "creatorName": "Neetu Bisht",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1820053605354607/",
+   "code": "1820053605354607",
+   "category": "family",
+   "likes": 8000,
+   "comments": 41,
+   "publishedAt": "2026-03-06T08:45:14Z",
+   "creatorName": "Sonika Ki Duniya04",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1688498059456464/",
+   "code": "1688498059456464",
+   "category": "comedy",
+   "likes": 7800,
+   "comments": 85,
+   "publishedAt": "2026-11-04T07:01:30Z",
+   "creatorName": "Nagesh Rekha Yadav",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2070725090301947/",
+   "code": "2070725090301947",
+   "category": "family",
+   "likes": 4400,
+   "comments": 62,
+   "publishedAt": "2026-12-20T18:12:04Z",
+   "creatorName": "feelmuneeb",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2571168056703552/",
+   "code": "2571168056703552",
+   "category": "comedy",
+   "likes": 5300,
+   "comments": 8,
+   "publishedAt": "2026-12-14T14:29:30Z",
+   "creatorName": "Kunalmemes111",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1062272892861699/",
+   "code": "1062272892861699",
+   "category": "regional",
+   "likes": 54000,
+   "comments": 840,
+   "publishedAt": "2026-08-19T15:28:34Z",
+   "creatorName": "Rahil Azam",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1143944398370008/",
+   "code": "1143944398370008",
+   "category": "regional",
+   "likes": 2500,
+   "comments": 20,
+   "publishedAt": "2026-11-14T12:19:19Z",
+   "creatorName": "Shrinidhhii Patil",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2021521245059553/",
+   "code": "2021521245059553",
+   "category": "regional",
+   "likes": 12000,
+   "comments": 32,
+   "publishedAt": "2025-12-26T05:46:22Z",
+   "creatorName": "Rushikesh gadekar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1105237795788767/",
+   "code": "1105237795788767",
+   "category": "comedy",
+   "likes": 98000,
+   "comments": 1200,
+   "publishedAt": "2026-09-22T13:00:13Z",
+   "creatorName": "Vidya Balan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3051980431831641/",
+   "code": "3051980431831641",
+   "category": "comedy",
+   "likes": 5800,
+   "comments": 61,
+   "publishedAt": "2026-11-21T04:34:33Z",
+   "creatorName": "Pari18",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1816906812981127/",
+   "code": "1816906812981127",
+   "category": "regional",
+   "likes": 4200,
+   "comments": 100,
+   "publishedAt": "2026-11-18T10:44:02Z",
+   "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1611334836703302/",
+   "code": "1611334836703302",
+   "category": "regional",
+   "likes": 6000,
+   "comments": 14,
+   "publishedAt": "2026-01-12T05:07:02Z",
+   "creatorName": "વેલજીભા નો વટ",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/629537233587677/",
+   "code": "629537233587677",
+   "category": "regional",
+   "likes": 3700,
+   "comments": 11,
+   "publishedAt": "2026-02-28T15:44:42Z",
+   "creatorName": "Ajit Waghmare",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/748785764963061/",
+   "code": "748785764963061",
+   "category": "regional",
+   "likes": 1700,
+   "comments": 41,
+   "publishedAt": "2026-06-05T16:39:39Z",
+   "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1525828699579518/",
+   "code": "1525828699579518",
+   "category": "regional",
+   "likes": 2700,
+   "comments": 76,
+   "publishedAt": "2026-09-30T04:05:32Z",
+   "creatorName": "𝑱𝒂𝒊 𝑴𝒂𝒉𝒂𝒓𝒂𝒔𝒕𝒓𝒂",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/800220479470710/",
+   "code": "800220479470710",
+   "category": "regional",
+   "likes": 9700,
+   "comments": 75,
+   "publishedAt": "2025-11-03T08:28:09Z",
+   "creatorName": "Jaya rathod",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/964295746343263/",
+   "code": "964295746343263",
+   "category": "comedy",
+   "likes": 110000,
+   "comments": 530,
+   "publishedAt": "2026-03-11T07:17:35Z",
+   "creatorName": "Jamie Lever",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/920198560530284/",
+   "code": "920198560530284",
+   "category": "cricket",
+   "likes": 52000,
+   "comments": 76,
+   "publishedAt": "2026-02-07T20:52:05Z",
+   "creatorName": "Akash Das",
+   "username": null
   }
  ]
 }
