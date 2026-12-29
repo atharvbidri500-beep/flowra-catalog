@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T18:28:50Z",
- "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23",
+ "harvestedAt": "2026-12-29T18:39:24Z",
+ "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1517824927148286/",
@@ -51910,6 +51910,356 @@
    "comments": 240,
    "publishedAt": "2026-09-30T13:30:11Z",
    "creatorName": "Hamaar Bhojpuri",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1199073075812035/",
+   "code": "1199073075812035",
+   "category": "comedy",
+   "likes": 77000,
+   "comments": 440,
+   "publishedAt": "2026-12-16T12:26:42Z",
+   "creatorName": "theasstag",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1036415495580185/",
+   "code": "1036415495580185",
+   "category": "comedy",
+   "likes": 37000,
+   "comments": 190,
+   "publishedAt": "2026-06-28T06:17:21Z",
+   "creatorName": "राज कुमार",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1729156278404142/",
+   "code": "1729156278404142",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 64,
+   "publishedAt": "2026-07-23T16:38:07Z",
+   "creatorName": "भोजपुरिया रंगबाज",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1940084903631519/",
+   "code": "1940084903631519",
+   "category": "comedy",
+   "likes": 43000,
+   "comments": 420,
+   "publishedAt": "2026-11-12T02:37:54Z",
+   "creatorName": "guddu_chaurasyia01",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2699007883900973/",
+   "code": "2699007883900973",
+   "category": "comedy",
+   "likes": 14000,
+   "comments": 25,
+   "publishedAt": "2026-12-14T15:09:00Z",
+   "creatorName": "𝗥𝗼𝗺𝗶𝘆𝗼. 𝗧𝗮𝘃𝗿𝗲𝗷.𝗦𝗸",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1115572058006089/",
+   "code": "1115572058006089",
+   "category": "comedy",
+   "likes": 49000,
+   "comments": 210,
+   "publishedAt": "2026-11-04T14:41:36Z",
+   "creatorName": "Amit Kumar UP 82",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3104986953026301/",
+   "code": "3104986953026301",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 100,
+   "publishedAt": "2026-04-27T09:25:38Z",
+   "creatorName": "Neha Chauhan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1627726782397026/",
+   "code": "1627726782397026",
+   "category": "comedy",
+   "likes": 14000,
+   "comments": 140,
+   "publishedAt": "2026-10-03T16:46:39Z",
+   "creatorName": "Funny boys 71",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/28457981733809851/",
+   "code": "28457981733809851",
+   "category": "comedy",
+   "likes": 46000,
+   "comments": 250,
+   "publishedAt": "2026-07-10T03:41:42Z",
+   "creatorName": "RJ Praveen",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2271305153405548/",
+   "code": "2271305153405548",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 230,
+   "publishedAt": "2026-06-27T06:03:34Z",
+   "creatorName": "Anjali Tatrari",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1023257600497915/",
+   "code": "1023257600497915",
+   "category": "comedy",
+   "likes": 60000,
+   "comments": 2900,
+   "publishedAt": "2026-08-01T13:04:30Z",
+   "creatorName": "Neha Rana",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/910657418155212/",
+   "code": "910657418155212",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 56,
+   "publishedAt": "2026-01-29T07:45:31Z",
+   "creatorName": "The Modern Singhs",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1276791451018323/",
+   "code": "1276791451018323",
+   "category": "comedy",
+   "likes": 24000,
+   "comments": 260,
+   "publishedAt": "2026-03-17T06:39:56Z",
+   "creatorName": "Saanand Verma",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1478573723684404/",
+   "code": "1478573723684404",
+   "category": "comedy",
+   "likes": 110000,
+   "comments": 100,
+   "publishedAt": "2026-03-06T13:25:15Z",
+   "creatorName": "Bhavesh Manglani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/984702434475305/",
+   "code": "984702434475305",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 310,
+   "publishedAt": "2026-06-18T17:36:12Z",
+   "creatorName": "Adarsh Anand",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2159810571451124/",
+   "code": "2159810571451124",
+   "category": "comedy",
+   "likes": 26000,
+   "comments": 48,
+   "publishedAt": "2026-05-30T18:57:14Z",
+   "creatorName": "Shilpa Khatwani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/996069119786184/",
+   "code": "996069119786184",
+   "category": "punjabi",
+   "likes": 27000,
+   "comments": 98,
+   "publishedAt": "2026-05-14T15:15:59Z",
+   "creatorName": "Mrbrand776",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1798079248113461/",
+   "code": "1798079248113461",
+   "category": "punjabi",
+   "likes": 58000,
+   "comments": 150,
+   "publishedAt": "2026-11-14T12:00:13Z",
+   "creatorName": "Doctors Goga",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1911211303075359/",
+   "code": "1911211303075359",
+   "category": "punjabi",
+   "likes": 31000,
+   "comments": 160,
+   "publishedAt": "2025-11-01T12:39:16Z",
+   "creatorName": "Raguvir Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/958079956798229/",
+   "code": "958079956798229",
+   "category": "punjabi",
+   "likes": 28000,
+   "comments": 47,
+   "publishedAt": "2026-10-06T01:50:50Z",
+   "creatorName": "The Comedy King",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2215061225970947/",
+   "code": "2215061225970947",
+   "category": "punjabi",
+   "likes": 110000,
+   "comments": 460,
+   "publishedAt": "2026-05-14T00:15:17Z",
+   "creatorName": "R Nait",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/695862336791973/",
+   "code": "695862336791973",
+   "category": "punjabi",
+   "likes": 15000,
+   "comments": 140,
+   "publishedAt": "2025-12-30T15:21:09Z",
+   "creatorName": "ThisCouple",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1212957331030842/",
+   "code": "1212957331030842",
+   "category": "punjabi",
+   "likes": 12000,
+   "comments": 60,
+   "publishedAt": "2026-02-14T06:38:55Z",
+   "creatorName": "Sandeep Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1922932721985542/",
+   "code": "1922932721985542",
+   "category": "punjabi",
+   "likes": 17000,
+   "comments": 50,
+   "publishedAt": "2026-01-09T02:29:25Z",
+   "creatorName": "Speed Records",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1320769643245622/",
+   "code": "1320769643245622",
+   "category": "punjabi",
+   "likes": 22000,
+   "comments": 64,
+   "publishedAt": "2026-03-16T13:01:57Z",
+   "creatorName": "PTC Punjabi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1820593308620055/",
+   "code": "1820593308620055",
+   "category": "punjabi",
+   "likes": 11000,
+   "comments": 21,
+   "publishedAt": "2026-04-08T10:33:20Z",
+   "creatorName": "White Hill Music",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1285185270087365/",
+   "code": "1285185270087365",
+   "category": "punjabi",
+   "likes": 44000,
+   "comments": 88,
+   "publishedAt": "2026-01-28T15:06:59Z",
+   "creatorName": "Pranjal Dahiya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/918227210764093/",
+   "code": "918227210764093",
+   "category": "punjabi",
+   "likes": 34000,
+   "comments": 29,
+   "publishedAt": "2026-01-15T14:37:07Z",
+   "creatorName": "Mohit Saini",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/837603829051933/",
+   "code": "837603829051933",
+   "category": "haryanvi-dance",
+   "likes": 14000,
+   "comments": 190,
+   "publishedAt": "2025-11-23T14:59:38Z",
+   "creatorName": "Tanurawat33",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2093833791164024/",
+   "code": "2093833791164024",
+   "category": "haryanvi-dance",
+   "likes": 89000,
+   "comments": 780,
+   "publishedAt": "2026-07-28T11:54:22Z",
+   "creatorName": "Perfomervinay Dancer",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1614764843270721/",
+   "code": "1614764843270721",
+   "category": "haryanvi-dance",
+   "likes": 41000,
+   "comments": 810,
+   "publishedAt": "2026-01-04T14:54:04Z",
+   "creatorName": "Aparajita ki Duniya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1954486431818753/",
+   "code": "1954486431818753",
+   "category": "haryanvi-dance",
+   "likes": 12000,
+   "comments": 170,
+   "publishedAt": "2026-02-27T04:01:00Z",
+   "creatorName": "Hitesha Verma",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1380496110439442/",
+   "code": "1380496110439442",
+   "category": "haryanvi-dance",
+   "likes": 13000,
+   "comments": 97,
+   "publishedAt": "2026-01-01T14:20:28Z",
+   "creatorName": "Ananya sinha",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1456187676337436/",
+   "code": "1456187676337436",
+   "category": "haryanvi-dance",
+   "likes": 15000,
+   "comments": 31,
+   "publishedAt": "2026-09-01T06:51:51Z",
+   "creatorName": "Top Viral Reels",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4443594369220987/",
+   "code": "4443594369220987",
+   "category": "haryanvi-dance",
+   "likes": 12000,
+   "comments": 78,
+   "publishedAt": "2026-04-24T05:52:33Z",
+   "creatorName": "Gulzaar Chhaniwala",
    "username": null
   }
  ]
