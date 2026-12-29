@@ -1,7 +1,357 @@
 {
- "harvestedAt": "2026-12-29T13:28:38Z",
- "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB",
+ "harvestedAt": "2026-12-29T13:35:37Z",
+ "source": " comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +30 | 2026-12-29 15:22 IST scrape-engine2 +2 | 2026-12-29 15:47 IST hourly +27 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +1 | scrape-engine 2026-12-29 17:22 IST +20 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4",
  "reels": [
+  {
+   "url": "https://www.facebook.com/reel/1517824927148286/",
+   "code": "1517824927148286",
+   "category": "family",
+   "likes": 13000,
+   "comments": 56,
+   "publishedAt": "2026-12-22T00:57:58Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1536275822897642/",
+   "code": "1536275822897642",
+   "category": "family",
+   "likes": 9400,
+   "comments": 68,
+   "publishedAt": "2026-12-25T00:36:22Z",
+   "creatorName": "Team2Moms",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1475912917852406/",
+   "code": "1475912917852406",
+   "category": "family",
+   "likes": 3200,
+   "comments": 160,
+   "publishedAt": "2026-12-28T20:59:49Z",
+   "creatorName": "Austin Miles Geter",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1163377436336087/",
+   "code": "1163377436336087",
+   "category": "family",
+   "likes": 25000,
+   "comments": 830,
+   "publishedAt": "2026-12-24T23:02:52Z",
+   "creatorName": "Grannysoffherrocker",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1509703944420646/",
+   "code": "1509703944420646",
+   "category": "family",
+   "likes": 3300,
+   "comments": 31,
+   "publishedAt": "2026-12-28T15:57:15Z",
+   "creatorName": "Notdankfrank",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4157875814347793/",
+   "code": "4157875814347793",
+   "category": "family",
+   "likes": 1700,
+   "comments": 90,
+   "publishedAt": "2026-12-27T10:00:14Z",
+   "creatorName": "Lolo Ajan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/976561282077382/",
+   "code": "976561282077382",
+   "category": "family",
+   "likes": 3500,
+   "comments": 160,
+   "publishedAt": "2026-12-26T07:22:28Z",
+   "creatorName": "That Chick Angel",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1629712085509096/",
+   "code": "1629712085509096",
+   "category": "family",
+   "likes": 7300,
+   "comments": 240,
+   "publishedAt": "2026-12-27T20:22:11Z",
+   "creatorName": "Peter Mutabazi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1138054265763844/",
+   "code": "1138054265763844",
+   "category": "family",
+   "likes": 3800,
+   "comments": 55,
+   "publishedAt": "2026-12-23T14:25:15Z",
+   "creatorName": "Big Daddy's Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/29707982532166153/",
+   "code": "29707982532166153",
+   "category": "animals",
+   "likes": 12000,
+   "comments": 96,
+   "publishedAt": "2026-12-24T09:28:28Z",
+   "creatorName": "Thầy Beo U40",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1119199874465869/",
+   "code": "1119199874465869",
+   "category": "animals",
+   "likes": 1500,
+   "comments": 26,
+   "publishedAt": "2026-12-29T12:20:59Z",
+   "creatorName": "Simon's Cat",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/29864583216507021/",
+   "code": "29864583216507021",
+   "category": "animals",
+   "likes": 2900,
+   "comments": 64,
+   "publishedAt": "2026-12-22T00:09:24Z",
+   "creatorName": "Dontstopmeowing",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2099429117437200/",
+   "code": "2099429117437200",
+   "category": "animals",
+   "likes": 8400,
+   "comments": 56,
+   "publishedAt": "2026-12-25T20:24:32Z",
+   "creatorName": "Talk with Taco",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1157326440548911/",
+   "code": "1157326440548911",
+   "category": "animals",
+   "likes": 1500,
+   "comments": 59,
+   "publishedAt": "2026-12-27T18:21:52Z",
+   "creatorName": "Savagemomlife",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1688257213080106/",
+   "code": "1688257213080106",
+   "category": "animals",
+   "likes": 3900,
+   "comments": 95,
+   "publishedAt": "2026-12-22T17:13:10Z",
+   "creatorName": "Talking parrot",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1485085620445939/",
+   "code": "1485085620445939",
+   "category": "motivation",
+   "likes": 1600,
+   "comments": 140,
+   "publishedAt": "2026-12-23T21:38:30Z",
+   "creatorName": "Brooke Baldwin",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1922756155572380/",
+   "code": "1922756155572380",
+   "category": "motivation",
+   "likes": 5400,
+   "comments": 320,
+   "publishedAt": "2026-12-23T21:45:37Z",
+   "creatorName": "Malcolm \"MJ\" Harris",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1173956934995489/",
+   "code": "1173956934995489",
+   "category": "motivation",
+   "likes": 1600,
+   "comments": 28,
+   "publishedAt": "2026-12-26T19:01:39Z",
+   "creatorName": "Gary Vaynerchuk",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1915101992832598/",
+   "code": "1915101992832598",
+   "category": "comedy",
+   "likes": 8000,
+   "comments": 750,
+   "publishedAt": "2026-12-24T18:00:19Z",
+   "creatorName": "Comedian Shuler King",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1736730794739200/",
+   "code": "1736730794739200",
+   "category": "motivation",
+   "likes": 1800,
+   "comments": 23,
+   "publishedAt": "2026-12-28T10:32:43Z",
+   "creatorName": "Decode with Taniya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3009267106120326/",
+   "code": "3009267106120326",
+   "category": "comedy",
+   "likes": 2300,
+   "comments": 34,
+   "publishedAt": "2026-12-28T11:02:30Z",
+   "creatorName": "Global Funnytics",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1976182156691512/",
+   "code": "1976182156691512",
+   "category": "comedy",
+   "likes": 5000,
+   "comments": 48,
+   "publishedAt": "2026-12-23T15:55:01Z",
+   "creatorName": "AdamW",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1902498367419505/",
+   "code": "1902498367419505",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 60,
+   "publishedAt": "2026-12-27T14:46:24Z",
+   "creatorName": "Karwadadarbarstatus",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1035331862974333/",
+   "code": "1035331862974333",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 160,
+   "publishedAt": "2026-12-23T15:00:41Z",
+   "creatorName": "Olima Omega",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1823757222259031/",
+   "code": "1823757222259031",
+   "category": "comedy",
+   "likes": 40000,
+   "comments": 210,
+   "publishedAt": "2026-12-24T09:36:39Z",
+   "creatorName": "Ed People",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1204316158725047/",
+   "code": "1204316158725047",
+   "category": "comedy",
+   "likes": 38000,
+   "comments": 660,
+   "publishedAt": "2026-12-26T22:31:43Z",
+   "creatorName": "Brotherofcolor",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2237065300522616/",
+   "code": "2237065300522616",
+   "category": "comedy",
+   "likes": 28000,
+   "comments": 140,
+   "publishedAt": "2026-12-26T11:38:25Z",
+   "creatorName": "Kim Kianna Dy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1799893327740734/",
+   "code": "1799893327740734",
+   "category": "comedy",
+   "likes": 53000,
+   "comments": 510,
+   "publishedAt": "2026-12-25T10:34:29Z",
+   "creatorName": "Kuya Isaac Sabaw",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2241759536729885/",
+   "code": "2241759536729885",
+   "category": "comedy",
+   "likes": 8200,
+   "comments": 50,
+   "publishedAt": "2026-12-23T06:23:23Z",
+   "creatorName": "Sandhyashwani vlogs",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2268962340721484/",
+   "code": "2268962340721484",
+   "category": "comedy",
+   "likes": 5400,
+   "comments": 55,
+   "publishedAt": "2026-12-27T22:02:04Z",
+   "creatorName": "Swati Vatsa",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1047617897745644/",
+   "code": "1047617897745644",
+   "category": "comedy",
+   "likes": 1600,
+   "comments": 32,
+   "publishedAt": "2026-12-29T03:54:30Z",
+   "creatorName": "Tanu Daksh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1488955433359323/",
+   "code": "1488955433359323",
+   "category": "comedy",
+   "likes": 1700,
+   "comments": 25,
+   "publishedAt": "2026-12-28T13:00:09Z",
+   "creatorName": "Mangesh Desai",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4726008050976492/",
+   "code": "4726008050976492",
+   "category": "family",
+   "likes": 1600,
+   "comments": 36,
+   "publishedAt": "2026-12-25T06:21:05Z",
+   "creatorName": "Deep Ki Duniya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1809362846812466/",
+   "code": "1809362846812466",
+   "category": "comedy",
+   "likes": 1600,
+   "comments": 20,
+   "publishedAt": "2026-12-28T13:59:53Z",
+   "creatorName": "Damansurbhi funny couple",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2644070896071478/",
+   "code": "2644070896071478",
+   "category": "family",
+   "likes": 1500,
+   "comments": 48,
+   "publishedAt": "2026-12-27T15:03:34Z",
+   "creatorName": "Vibe teri meri mildi aa",
+   "username": null
+  },
   {
    "url": "https://www.facebook.com/reel/1069541182849956/",
    "code": "1069541182849956",
