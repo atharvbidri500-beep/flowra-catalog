@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T14:02:20Z",
- "source": "ment since 2026-12-22 gate likes>=1500 comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +54 | 2026-12-29 15:47 IST hourly +117 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +111 | scrape-engine 2026-12-29 17:22 IST +58 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:22 IST +515 ({'facebook': 80, 'instagram': 230, 'reddit': 72, 'tiktok': 14, 'snapchat': 14, 'linkedin': 22, 'youtube': 83}) gate likes>=1500 comments>=4",
+ "harvestedAt": "2026-12-29T14:27:22Z",
+ "source": "ment since 2026-12-22 gate likes>=1500 comments>=4 | 2026-12-29 14:22 IST scrape-engine2 +15 | 2026-12-29 14:52 IST scrape-engine2 +7 | 2026-12-29 15:22 IST hourly +54 | 2026-12-29 15:47 IST hourly +117 comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search engagement since 2026-12-22 gate likes>=1500 comments>=4 (some 429) | 2026-12-29 16:22 IST scrape-engine2 +162IG/+51FB | scrape-engine 2026-12-29 16:52 IST +111 | scrape-engine 2026-12-29 17:22 IST +58 | 2026-12-29 17:22 IST hourly +40IG/+30FB/+29social comedy/memes/dance/cricket/regional/fashion/food/animals/tech/motivation/festivals Hindi/Marathi/Punjabi/Tamil/Telugu/Bengali/global social.search+browser gate likes>=1500 comments>=4 viraloutliers+0 (429 some lanes) | scrape-engine 2026-12-29 17:52 IST +69IG/+84FB | scrape-engine 2026-12-29 18:52 IST +332 ({'facebook': 35, 'instagram': 144, 'reddit': 53, 'x': 3, 'tiktok': 22, 'snapchat': 15, 'linkedin': 10, 'youtube': 50}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:22 IST +515 ({'facebook': 80, 'instagram': 230, 'reddit': 72, 'tiktok': 14, 'snapchat': 14, 'linkedin': 22, 'youtube': 83}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 19:52 IST +495 ({'facebook': 28, 'instagram': 337, 'reddit': 55, 'x': 3, 'tiktok': 9, 'snapchat': 14, 'linkedin': 14, 'youtube': 35}) gate likes>=1500 comments>=4",
  "reels": [
   {
    "url": "https://www.instagram.com/reel/DhVcUo2goKW/",
@@ -117914,6 +117914,3376 @@
    "publishedAt": "2025-06-04T11:42:21Z",
    "creatorName": "Dhanaraj Vineeth",
    "username": "i_dhanarajvineeth"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg_McWaMzrz/",
+   "code": "Dg_McWaMzrz",
+   "category": "memes",
+   "likes": 12000,
+   "comments": 250,
+   "publishedAt": "2026-12-15T23:20:55Z",
+   "creatorName": "𝒌𝒂𝒏𝒆 🇨🇴",
+   "username": "kanetrujillo"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg7Y2PDAkZW/",
+   "code": "Dg7Y2PDAkZW",
+   "category": "memes",
+   "likes": 120000,
+   "comments": 9800,
+   "publishedAt": "2026-12-14T11:52:05Z",
+   "creatorName": "Paul Olima",
+   "username": "olima_omega"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgiUJRBNrjM/",
+   "code": "DgiUJRBNrjM",
+   "category": "memes",
+   "likes": 220000,
+   "comments": 920,
+   "publishedAt": "2026-12-04T18:10:37Z",
+   "creatorName": "Cherdleys",
+   "username": "cherdleys"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgvHJDDRdKs/",
+   "code": "DgvHJDDRdKs",
+   "category": "memes",
+   "likes": 56000,
+   "comments": 570,
+   "publishedAt": "2026-12-09T17:26:43Z",
+   "creatorName": "Shaz Mohamed",
+   "username": "callmeshazzam"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-lqqVxnyP/",
+   "code": "Dg-lqqVxnyP",
+   "category": "memes",
+   "likes": 40000,
+   "comments": 940,
+   "publishedAt": "2026-12-15T17:42:04Z",
+   "creatorName": "COULDA BEEN RECORDS",
+   "username": "couldabeenrecords"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-lKPnKPxz/",
+   "code": "Dg-lKPnKPxz",
+   "category": "memes",
+   "likes": 120000,
+   "comments": 720,
+   "publishedAt": "2026-12-15T17:38:16Z",
+   "creatorName": "Jesus Sepulveda",
+   "username": "jesusthecomedian"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg3_32BOmVA/",
+   "code": "Dg3_32BOmVA",
+   "category": "memes",
+   "likes": 47000,
+   "comments": 120,
+   "publishedAt": "2026-12-13T04:16:24Z",
+   "creatorName": "Trevor Wallace",
+   "username": "trevorwallace"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhNQ2RZIpF0/",
+   "code": "DhNQ2RZIpF0",
+   "category": "memes",
+   "likes": 22000,
+   "comments": 220,
+   "publishedAt": "2026-12-21T10:29:36Z",
+   "creatorName": "Henry Rowley",
+   "username": "henryrowleyy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgtdQSXIJqR/",
+   "code": "DgtdQSXIJqR",
+   "category": "memes",
+   "likes": 29000,
+   "comments": 630,
+   "publishedAt": "2026-12-09T02:01:30Z",
+   "creatorName": "Steven He",
+   "username": "thestevenhe"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhBXnIGzlxy/",
+   "code": "DhBXnIGzlxy",
+   "category": "memes",
+   "likes": 60000,
+   "comments": 140,
+   "publishedAt": "2026-12-16T19:37:07Z",
+   "creatorName": "Lala",
+   "username": "lala_sadii"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dga5yOQiIdu/",
+   "code": "Dga5yOQiIdu",
+   "category": "memes",
+   "likes": 130000,
+   "comments": 1600,
+   "publishedAt": "2026-12-01T21:05:27Z",
+   "creatorName": "Mokel",
+   "username": "davidmokel"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgijpuWS1oV/",
+   "code": "DgijpuWS1oV",
+   "category": "memes",
+   "likes": 74000,
+   "comments": 790,
+   "publishedAt": "2026-12-04T20:27:35Z",
+   "creatorName": "Bryan Johnson",
+   "username": "bryanjohnson_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg__cnxytzq/",
+   "code": "Dg__cnxytzq",
+   "category": "memes",
+   "likes": 510000,
+   "comments": 940,
+   "publishedAt": "2026-12-16T06:46:45Z",
+   "creatorName": "James",
+   "username": "james_bade"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg1ZeTCRpdu/",
+   "code": "Dg1ZeTCRpdu",
+   "category": "memes",
+   "likes": 14000,
+   "comments": 200,
+   "publishedAt": "2026-12-12T04:02:31Z",
+   "creatorName": "Lenarr Young",
+   "username": "lenarr___"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhN5nUCoPC0/",
+   "code": "DhN5nUCoPC0",
+   "category": "memes",
+   "likes": 1900000,
+   "comments": 5500,
+   "publishedAt": "2026-12-21T16:25:15Z",
+   "creatorName": "Anthony Chidiebere",
+   "username": "anthonumeh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhaoLx2N18k/",
+   "code": "DhaoLx2N18k",
+   "category": "memes",
+   "likes": 740000,
+   "comments": 5000,
+   "publishedAt": "2026-12-26T15:04:20Z",
+   "creatorName": "Andrew Breen",
+   "username": "breencomedy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhDRghIB0qx/",
+   "code": "DhDRghIB0qx",
+   "category": "memes",
+   "likes": 6600,
+   "comments": 58,
+   "publishedAt": "2026-12-17T13:22:35Z",
+   "creatorName": "SATHWIK GOWDA",
+   "username": "sathwikzzz"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg5WJHuJcP4/",
+   "code": "Dg5WJHuJcP4",
+   "category": "memes",
+   "likes": 28000,
+   "comments": 190,
+   "publishedAt": "2026-12-13T16:51:07Z",
+   "creatorName": "Victor Macaulley",
+   "username": "victor_macaulleyy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhSnntViemI/",
+   "code": "DhSnntViemI",
+   "category": "memes",
+   "likes": 15000,
+   "comments": 420,
+   "publishedAt": "2026-12-23T12:23:45Z",
+   "creatorName": "Andrei",
+   "username": "sleenty.1"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhDpY4sD6jG/",
+   "code": "DhDpY4sD6jG",
+   "category": "memes",
+   "likes": 1100000,
+   "comments": 3700,
+   "publishedAt": "2026-12-17T16:50:33Z",
+   "creatorName": "samham",
+   "username": "samham"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhKmQoahJGN/",
+   "code": "DhKmQoahJGN",
+   "category": "animals",
+   "likes": 1900,
+   "comments": 44,
+   "publishedAt": "2026-12-20T09:44:00Z",
+   "creatorName": "Dogu Husky Shibu",
+   "username": "doguhusky1994"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgz8p6GT3K1/",
+   "code": "Dgz8p6GT3K1",
+   "category": "animals",
+   "likes": 40000,
+   "comments": 650,
+   "publishedAt": "2026-12-11T14:30:06Z",
+   "creatorName": "RxCKSTxR",
+   "username": "therxckstxr"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhK_8u2SlOt/",
+   "code": "DhK_8u2SlOt",
+   "category": "animals",
+   "likes": 71000,
+   "comments": 470,
+   "publishedAt": "2026-12-20T13:29:26Z",
+   "creatorName": "BEJIRAM GOND",
+   "username": "bejiramgond1998"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhGPZgbFQhK/",
+   "code": "DhGPZgbFQhK",
+   "category": "animals",
+   "likes": 4900,
+   "comments": 69,
+   "publishedAt": "2026-12-18T17:01:03Z",
+   "creatorName": "Evan Era",
+   "username": "evanrosenman"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-lvsTxSLm/",
+   "code": "Dg-lvsTxSLm",
+   "category": "animals",
+   "likes": 97000,
+   "comments": 140,
+   "publishedAt": "2026-12-15T17:46:44Z",
+   "creatorName": "Dino & Ruby",
+   "username": "dino.and.ruby"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgdmkH-R7iK/",
+   "code": "DgdmkH-R7iK",
+   "category": "sports",
+   "likes": 880000,
+   "comments": 4200,
+   "publishedAt": "2026-12-02T22:20:45Z",
+   "creatorName": "433",
+   "username": "433"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhO6wbWsLZl/",
+   "code": "DhO6wbWsLZl",
+   "category": "sports",
+   "likes": 79000,
+   "comments": 510,
+   "publishedAt": "2026-12-22T01:54:47Z",
+   "creatorName": "Dockery",
+   "username": "realdockery"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhf0Xl7zJ-_/",
+   "code": "Dhf0Xl7zJ-_",
+   "category": "gaming",
+   "likes": 6700,
+   "comments": 190,
+   "publishedAt": "2026-12-28T15:25:07Z",
+   "creatorName": "Shizu_Gaming",
+   "username": "shizuuu_gaming"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgwL9e_hXO9/",
+   "code": "DgwL9e_hXO9",
+   "category": "gaming",
+   "likes": 14000,
+   "comments": 40,
+   "publishedAt": "2026-12-10T03:29:14Z",
+   "creatorName": "Lui",
+   "username": "luicalibre"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhTpuGGFGQ0/",
+   "code": "DhTpuGGFGQ0",
+   "category": "gaming",
+   "likes": 11000,
+   "comments": 73,
+   "publishedAt": "2026-12-23T22:01:11Z",
+   "creatorName": "Clash Royale",
+   "username": "clashroyale"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhCVENmTjDM/",
+   "code": "DhCVENmTjDM",
+   "category": "gaming",
+   "likes": 120000,
+   "comments": 120,
+   "publishedAt": "2026-12-17T04:34:24Z",
+   "creatorName": "Mews",
+   "username": "mewsttv"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhAGFg1hPES/",
+   "code": "DhAGFg1hPES",
+   "category": "gaming",
+   "likes": 24000,
+   "comments": 95,
+   "publishedAt": "2026-12-16T07:44:21Z",
+   "creatorName": "Yiliang \"Doublelift\" Peng",
+   "username": "yiliangpeng"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhEpSAPh9EE/",
+   "code": "DhEpSAPh9EE",
+   "category": "gaming",
+   "likes": 58000,
+   "comments": 300,
+   "publishedAt": "2026-12-18T02:10:31Z",
+   "creatorName": "Ross",
+   "username": "creationsross"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhgBsnLh6IM/",
+   "code": "DhgBsnLh6IM",
+   "category": "gaming",
+   "likes": 4300,
+   "comments": 36,
+   "publishedAt": "2026-12-28T17:21:55Z",
+   "creatorName": "Overwatch",
+   "username": "playoverwatch"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhalIWAuppp/",
+   "code": "DhalIWAuppp",
+   "category": "gaming",
+   "likes": 15000,
+   "comments": 130,
+   "publishedAt": "2026-12-26T14:35:38Z",
+   "creatorName": "War Thunder",
+   "username": "warthunder"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgeKEj8uasU/",
+   "code": "DgeKEj8uasU",
+   "category": "gaming",
+   "likes": 2900,
+   "comments": 18,
+   "publishedAt": "2026-12-03T03:25:10Z",
+   "creatorName": "VALORANT",
+   "username": "valorantvn"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhf4eMhxJVC/",
+   "code": "Dhf4eMhxJVC",
+   "category": "gaming",
+   "likes": 3900,
+   "comments": 13,
+   "publishedAt": "2026-12-28T16:00:05Z",
+   "creatorName": "World of Warcraft",
+   "username": "warcraft"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhHGR-iBkBN/",
+   "code": "DhHGR-iBkBN",
+   "category": "gaming",
+   "likes": 2400,
+   "comments": 32,
+   "publishedAt": "2026-12-19T01:00:05Z",
+   "creatorName": "Kitsunee『キツネ』🦊",
+   "username": "kitsunee.___"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dd903lGiLPQ/",
+   "code": "Dd903lGiLPQ",
+   "category": "satisfying",
+   "likes": 259263,
+   "comments": 1655,
+   "publishedAt": "2026-10-01T14:01:15Z",
+   "creatorName": "mindbody fix",
+   "username": "mindbody_fix"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DH2Y1RmPo9x/",
+   "code": "DH2Y1RmPo9x",
+   "category": "cricket",
+   "likes": 15000,
+   "comments": 150,
+   "publishedAt": "2025-03-31T05:11:56Z",
+   "creatorName": "Shizuka",
+   "username": "sujatafauzdarofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DblsXPJSNv6/",
+   "code": "DblsXPJSNv6",
+   "category": "cricket",
+   "likes": 230000,
+   "comments": 200,
+   "publishedAt": "2026-08-03T19:04:17Z",
+   "creatorName": "Rohan Raj",
+   "username": "rohanraj5059"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIiVFrXNjkW/",
+   "code": "DIiVFrXNjkW",
+   "category": "cricket",
+   "likes": 25000,
+   "comments": 14000,
+   "publishedAt": "2025-04-17T05:45:01Z",
+   "creatorName": "Sujal Sharma",
+   "username": "destroyer_allrounder"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLgm9O0T8KR/",
+   "code": "DLgm9O0T8KR",
+   "category": "cricket",
+   "likes": 22000,
+   "comments": 24,
+   "publishedAt": "2025-06-30T03:17:18Z",
+   "creatorName": "Shantanu Shukla",
+   "username": "reels_cricket__shimpu"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLenu3Rhz9F/",
+   "code": "DLenu3Rhz9F",
+   "category": "cricket",
+   "likes": 40000,
+   "comments": 120,
+   "publishedAt": "2025-06-29T08:47:49Z",
+   "creatorName": "Deepak Dhankhar",
+   "username": "_deepak_dhankhar_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMIX-3lyz6C/",
+   "code": "DMIX-3lyz6C",
+   "category": "cricket",
+   "likes": 90000,
+   "comments": 310,
+   "publishedAt": "2025-07-15T13:57:56Z",
+   "creatorName": "Shubham ambawata",
+   "username": "shubham_ambawata"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DEPmaOdNvqg/",
+   "code": "DEPmaOdNvqg",
+   "category": "cricket",
+   "likes": 2500,
+   "comments": 22,
+   "publishedAt": "2024-12-31T13:06:33Z",
+   "creatorName": "\"Mohit Jha | Cricket Content Creator\"",
+   "username": "mohit_jha_mj"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHPn2CqBYLy/",
+   "code": "DHPn2CqBYLy",
+   "category": "cricket",
+   "likes": 23000,
+   "comments": 140,
+   "publishedAt": "2025-03-16T02:53:33Z",
+   "creatorName": "NareshOfficial",
+   "username": "nareshlodhi374"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DW7QIBpk7Dt/",
+   "code": "DW7QIBpk7Dt",
+   "category": "cricket",
+   "likes": 200000,
+   "comments": 110,
+   "publishedAt": "2026-04-09T21:23:12Z",
+   "creatorName": "Rohan Raj",
+   "username": "rohanraj5058"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DV953bUjZEn/",
+   "code": "DV953bUjZEn",
+   "category": "cricket",
+   "likes": 290000,
+   "comments": 440,
+   "publishedAt": "2026-03-17T01:36:10Z",
+   "creatorName": "Fᴀᴄᴛs ᴏꜰ Cʀɪᴄᴋᴇᴛ 🇮🇳",
+   "username": "criczoansh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFcahW7KWBK/",
+   "code": "DFcahW7KWBK",
+   "category": "cricket",
+   "likes": 52000,
+   "comments": 32,
+   "publishedAt": "2025-01-30T09:02:55Z",
+   "creatorName": "Saqib Sports Karachi",
+   "username": "saqib_sports_karachi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJWO7YNPD-4/",
+   "code": "DJWO7YNPD-4",
+   "category": "cricket",
+   "likes": 2700,
+   "comments": 5,
+   "publishedAt": "2025-05-07T09:30:33Z",
+   "creatorName": "Pawan Swings",
+   "username": "pawanswings"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DEokmV0tUx8/",
+   "code": "DEokmV0tUx8",
+   "category": "cricket",
+   "likes": 3300,
+   "comments": 13,
+   "publishedAt": "2025-01-10T05:51:08Z",
+   "creatorName": "Abhi Yadav ॥ Cricket Content Creator 🏏",
+   "username": "iabhiyadav7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGyQyx-yk_U/",
+   "code": "DGyQyx-yk_U",
+   "category": "cricket",
+   "likes": 98000,
+   "comments": 360,
+   "publishedAt": "2025-03-04T17:13:22Z",
+   "creatorName": "Yuvraj Dua",
+   "username": "yuvraj.dua"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRUj3q-k3jk/",
+   "code": "DRUj3q-k3jk",
+   "category": "cricket",
+   "likes": 44000,
+   "comments": 100,
+   "publishedAt": "2025-11-21T14:07:50Z",
+   "creatorName": "badal kumar",
+   "username": "badalcricketar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DPAx-qxjLPU/",
+   "code": "DPAx-qxjLPU",
+   "category": "cricket",
+   "likes": 13000,
+   "comments": 24,
+   "publishedAt": "2025-09-25T04:45:05Z",
+   "creatorName": "Vishal Choudhary 🇮🇳",
+   "username": "cricketwithvishal"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DOLIhQIAizM/",
+   "code": "DOLIhQIAizM",
+   "category": "cricket",
+   "likes": 3500,
+   "comments": 18,
+   "publishedAt": "2025-09-04T08:43:56Z",
+   "creatorName": "AMAN MALIK",
+   "username": "knightssportspanipat"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVJJlUEEkSc/",
+   "code": "DVJJlUEEkSc",
+   "category": "gaming",
+   "likes": 12000,
+   "comments": 110,
+   "publishedAt": "2026-02-24T13:51:04Z",
+   "creatorName": "Mohammed Owais Lakhani",
+   "username": "owais_op"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbRIwlHB7cQ/",
+   "code": "DbRIwlHB7cQ",
+   "category": "gaming",
+   "likes": 160000,
+   "comments": 1600,
+   "publishedAt": "2026-07-26T19:26:33Z",
+   "creatorName": "Abdussami",
+   "username": "samiislive_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaHOR0Kq4J8/",
+   "code": "DaHOR0Kq4J8",
+   "category": "gaming",
+   "likes": 5100,
+   "comments": 45,
+   "publishedAt": "2026-06-28T02:30:21Z",
+   "creatorName": "Love Soni",
+   "username": "frostyhuu"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DN5hk8mkfD_/",
+   "code": "DN5hk8mkfD_",
+   "category": "gaming",
+   "likes": 13000,
+   "comments": 110,
+   "publishedAt": "2025-08-28T12:33:56Z",
+   "creatorName": "BGMI_LOVER_AJUU🎮🫶📈",
+   "username": "ajuu_gj20_gaming"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGm-bRuCyOd/",
+   "code": "DGm-bRuCyOd",
+   "category": "gaming",
+   "likes": 210000,
+   "comments": 2000,
+   "publishedAt": "2025-02-28T08:05:24Z",
+   "creatorName": "Gulrez Khan",
+   "username": "jokerkihaveli"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DG19lnQK-Zd/",
+   "code": "DG19lnQK-Zd",
+   "category": "gaming",
+   "likes": 1700,
+   "comments": 11,
+   "publishedAt": "2025-03-06T03:42:21Z",
+   "creatorName": "Latest PlayzZ",
+   "username": "latest_playzz.1"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJtxi_3y8fy/",
+   "code": "DJtxi_3y8fy",
+   "category": "gaming",
+   "likes": 1700,
+   "comments": 10,
+   "publishedAt": "2025-05-16T12:57:41Z",
+   "creatorName": "Amit Gautam",
+   "username": "raysss.official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXWrKrRS_N3/",
+   "code": "DXWrKrRS_N3",
+   "category": "gaming",
+   "likes": 120000,
+   "comments": 6300,
+   "publishedAt": "2026-04-20T12:58:15Z",
+   "creatorName": "Yash Kagda 🧿",
+   "username": "yashu_kagda"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DT_7g-tDNep/",
+   "code": "DT_7g-tDNep",
+   "category": "gaming",
+   "likes": 28000,
+   "comments": 1300,
+   "publishedAt": "2026-01-27T03:24:18Z",
+   "creatorName": "乂ＤｅａｐＮｅｃｈ乂",
+   "username": "deapnech07"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLSfnHuNytX/",
+   "code": "DLSfnHuNytX",
+   "category": "gaming",
+   "likes": 6900,
+   "comments": 50,
+   "publishedAt": "2025-06-24T15:43:48Z",
+   "creatorName": "ETRxZEUS",
+   "username": "eternals_zeus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaiKsidgdUG/",
+   "code": "DaiKsidgdUG",
+   "category": "gaming",
+   "likes": 4800,
+   "comments": 13,
+   "publishedAt": "2026-07-08T13:40:07Z",
+   "creatorName": "Ꮶ...",
+   "username": "7x.fpss"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKy9-EyzgQX/",
+   "code": "DKy9-EyzgQX",
+   "category": "gaming",
+   "likes": 23000,
+   "comments": 32,
+   "publishedAt": "2025-06-12T09:52:30Z",
+   "creatorName": "Reign Gaming",
+   "username": "reign_gaming77"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHbbEdIyj1k/",
+   "code": "DHbbEdIyj1k",
+   "category": "gaming",
+   "likes": 2100,
+   "comments": 29,
+   "publishedAt": "2025-03-20T17:12:09Z",
+   "creatorName": "𝐢𝐓𝐚𝐜𝐡𝐢𝐏𝐥𝐚𝐲𝐬✇ | 𝐆𝐚𝐦𝐢𝐧𝐠 𝐂𝐫𝐞𝐚𝐭𝐨𝐫",
+   "username": "itachiplays_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXekrWkEakD/",
+   "code": "DXekrWkEakD",
+   "category": "tech",
+   "likes": 100000,
+   "comments": 790,
+   "publishedAt": "2026-04-23T14:44:01Z",
+   "creatorName": "TechBurner",
+   "username": "techburner"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaMaQ-QK0xq/",
+   "code": "DaMaQ-QK0xq",
+   "category": "tech",
+   "likes": 55000,
+   "comments": 420,
+   "publishedAt": "2026-06-30T02:52:38Z",
+   "creatorName": "Gadget Gyan",
+   "username": "gadgetgyan07"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHa8yzLyeHc/",
+   "code": "DHa8yzLyeHc",
+   "category": "tech",
+   "likes": 29000,
+   "comments": 150,
+   "publishedAt": "2025-03-20T12:36:11Z",
+   "creatorName": "Technology Gyan",
+   "username": "manojsaru"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRzrYXvEqFl/",
+   "code": "DRzrYXvEqFl",
+   "category": "tech",
+   "likes": 36000,
+   "comments": 190,
+   "publishedAt": "2025-12-03T16:10:42Z",
+   "creatorName": "☘︎𝗧𝗘☾𝗛•𝗙𝗟𝗜☾𝗞☘︎",
+   "username": "tech_flick_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DH_FtAryML6/",
+   "code": "DH_FtAryML6",
+   "category": "tech",
+   "likes": 4000,
+   "comments": 290,
+   "publishedAt": "2025-04-03T13:20:10Z",
+   "creatorName": "Shubham Kushwaha",
+   "username": "techxstreet"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Danp1FByrt9/",
+   "code": "Danp1FByrt9",
+   "category": "tech",
+   "likes": 13000,
+   "comments": 75,
+   "publishedAt": "2026-07-10T16:47:44Z",
+   "creatorName": "sahil rana | As Gaming",
+   "username": "sahilrana"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMfZ9zxx5ah/",
+   "code": "DMfZ9zxx5ah",
+   "category": "tech",
+   "likes": 20000,
+   "comments": 86,
+   "publishedAt": "2025-07-24T12:37:09Z",
+   "creatorName": "Jeet Techy",
+   "username": "jeettechy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNeqZ5PzNMT/",
+   "code": "DNeqZ5PzNMT",
+   "category": "tech",
+   "likes": 15000,
+   "comments": 5,
+   "publishedAt": "2025-08-18T02:10:00Z",
+   "creatorName": "Gadget With Ayush",
+   "username": "gadgetwithayush"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKUlXHkvqCv/",
+   "code": "DKUlXHkvqCv",
+   "category": "tech",
+   "likes": 27000,
+   "comments": 60,
+   "publishedAt": "2025-05-31T14:42:29Z",
+   "creatorName": "TechBurner",
+   "username": "techburner"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHTTMinS9Dw/",
+   "code": "DHTTMinS9Dw",
+   "category": "tech",
+   "likes": 70000,
+   "comments": 340,
+   "publishedAt": "2025-03-17T13:09:51Z",
+   "creatorName": "Technology Gyan",
+   "username": "manojsaru"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKtxvwUIrme/",
+   "code": "DKtxvwUIrme",
+   "category": "tech",
+   "likes": 140000,
+   "comments": 39000,
+   "publishedAt": "2025-06-10T09:31:29Z",
+   "creatorName": "Shivam Mishra",
+   "username": "microotech007"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DQRL2HOiVUu/",
+   "code": "DQRL2HOiVUu",
+   "category": "tech",
+   "likes": 3800,
+   "comments": 320,
+   "publishedAt": "2025-10-26T10:09:03Z",
+   "creatorName": "Manu Bajaj aka HOT",
+   "username": "houseoftechy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKMy2whtm3K/",
+   "code": "DKMy2whtm3K",
+   "category": "tech",
+   "likes": 86000,
+   "comments": 320,
+   "publishedAt": "2025-05-28T14:07:33Z",
+   "creatorName": "Naman Deshmukh",
+   "username": "techplusgadgets"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHBqv4xhdEn/",
+   "code": "DHBqv4xhdEn",
+   "category": "tech",
+   "likes": 70000,
+   "comments": 190,
+   "publishedAt": "2025-03-10T16:47:51Z",
+   "creatorName": "sarfaraz khan",
+   "username": "tech_gyaan_01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNpeePCt0Gy/",
+   "code": "DNpeePCt0Gy",
+   "category": "tech",
+   "likes": 130000,
+   "comments": 400,
+   "publishedAt": "2025-08-22T06:58:42Z",
+   "creatorName": "Shivam malik",
+   "username": "shivammalik09"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYCO9K6J2v4/",
+   "code": "DYCO9K6J2v4",
+   "category": "tech",
+   "likes": 2300,
+   "comments": 87,
+   "publishedAt": "2026-05-07T10:59:38Z",
+   "creatorName": "Prince Garg",
+   "username": "ai.byprince"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZxUq83tHpl/",
+   "code": "DZxUq83tHpl",
+   "category": "motivation",
+   "likes": 130000,
+   "comments": 5100,
+   "publishedAt": "2026-06-19T14:23:41Z",
+   "creatorName": "Manoj Dey",
+   "username": "manojdey23"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYTRiIthV-q/",
+   "code": "DYTRiIthV-q",
+   "category": "motivation",
+   "likes": 73000,
+   "comments": 110,
+   "publishedAt": "2026-05-14T01:49:55Z",
+   "creatorName": "꧁❤•༆ karan (• •) Rajbhar༆•❤꧂",
+   "username": "karan_rajbharji_10k"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXzGKjmBvIv/",
+   "code": "DXzGKjmBvIv",
+   "category": "motivation",
+   "likes": 32000,
+   "comments": 94,
+   "publishedAt": "2026-05-01T13:52:45Z",
+   "creatorName": "Kriti Pandey",
+   "username": "kritipandeyofficial_24"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYrtPc2K-gI/",
+   "code": "DYrtPc2K-gI",
+   "category": "motivation",
+   "likes": 34000,
+   "comments": 630,
+   "publishedAt": "2026-05-23T13:30:14Z",
+   "creatorName": "Bhagwat Prasad Pandey",
+   "username": "bhagwat_prasad_pandey"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Da9s4zwsvsv/",
+   "code": "Da9s4zwsvsv",
+   "category": "motivation",
+   "likes": 670000,
+   "comments": 1900,
+   "publishedAt": "2026-07-19T06:17:35Z",
+   "creatorName": "Ankit Bhatia",
+   "username": "ankitbhatiafilms"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Daaq9vxtUec/",
+   "code": "Daaq9vxtUec",
+   "category": "motivation",
+   "likes": 12000,
+   "comments": 140,
+   "publishedAt": "2026-07-05T15:47:20Z",
+   "creatorName": "niraj kumar shaw",
+   "username": "niraj_shaw12345"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcfIhpGPue0/",
+   "code": "DcfIhpGPue0",
+   "category": "motivation",
+   "likes": 58000,
+   "comments": 150,
+   "publishedAt": "2026-08-26T02:25:57Z",
+   "creatorName": "Mr_Tauseer07",
+   "username": "student_life.0786"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZDglXpzVkE/",
+   "code": "DZDglXpzVkE",
+   "category": "motivation",
+   "likes": 2200,
+   "comments": 72,
+   "publishedAt": "2026-06-01T19:23:02Z",
+   "creatorName": "Anirudha Singh",
+   "username": "cop_anirudha"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJwQoahvAfg/",
+   "code": "DJwQoahvAfg",
+   "category": "motivation",
+   "likes": 140000,
+   "comments": 350,
+   "publishedAt": "2025-05-17T12:10:09Z",
+   "creatorName": "Vinayak Sharma",
+   "username": "_vampiii_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZK-iiySO6r/",
+   "code": "DZK-iiySO6r",
+   "category": "motivation",
+   "likes": 2800,
+   "comments": 20,
+   "publishedAt": "2026-06-04T17:00:17Z",
+   "creatorName": "Dhirja Baisa",
+   "username": "dhirja70"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWq_MS2hRDk/",
+   "code": "DWq_MS2hRDk",
+   "category": "motivation",
+   "likes": 4000,
+   "comments": 27,
+   "publishedAt": "2026-04-03T13:45:35Z",
+   "creatorName": "𝐒𝐮𝐫𝐚𝐣 𝐊𝐮𝐦𝐚𝐫 𝐆𝐨𝐬𝐡𝐰𝐚𝐦𝐢",
+   "username": "shayarboy_suraj"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdN1BuWJQIh/",
+   "code": "DdN1BuWJQIh",
+   "category": "motivation",
+   "likes": 56000,
+   "comments": 120,
+   "publishedAt": "2026-09-13T05:39:38Z",
+   "creatorName": "Avadh Ojha Official",
+   "username": "ray.avadhojha"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbkKaDHTyjk/",
+   "code": "DbkKaDHTyjk",
+   "category": "motivation",
+   "likes": 53000,
+   "comments": 160,
+   "publishedAt": "2026-08-03T04:48:38Z",
+   "creatorName": "Aᴋᴀsʜ Kᴜᴍᴀʀ ⟡",
+   "username": "akash_952896"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DadFT8tgX6R/",
+   "code": "DadFT8tgX6R",
+   "category": "motivation",
+   "likes": 10000,
+   "comments": 12,
+   "publishedAt": "2026-07-06T14:17:30Z",
+   "creatorName": "Manjeet Malik",
+   "username": "manjeet_malik_251"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaamWsvzYZb/",
+   "code": "DaamWsvzYZb",
+   "category": "motivation",
+   "likes": 17000,
+   "comments": 36,
+   "publishedAt": "2026-07-05T15:06:56Z",
+   "creatorName": "Mr. Vishu🔥",
+   "username": "vishu._.804"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZsIE77xfrx/",
+   "code": "DZsIE77xfrx",
+   "category": "motivation",
+   "likes": 48000,
+   "comments": 1200,
+   "publishedAt": "2026-06-17T13:59:19Z",
+   "creatorName": "Aanchal Agrawal",
+   "username": "awwwnchal"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZPaYW2yO7H/",
+   "code": "DZPaYW2yO7H",
+   "category": "motivation",
+   "likes": 71000,
+   "comments": 60,
+   "publishedAt": "2026-06-06T10:21:11Z",
+   "creatorName": "Akash Yadav",
+   "username": "az_akash11"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYWTJgASG2J/",
+   "code": "DYWTJgASG2J",
+   "category": "motivation",
+   "likes": 220000,
+   "comments": 210,
+   "publishedAt": "2026-05-15T06:00:07Z",
+   "creatorName": "Abhijeet",
+   "username": "abhijeet_ry"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DY_Jzw8TK2_/",
+   "code": "DY_Jzw8TK2_",
+   "category": "motivation",
+   "likes": 1600,
+   "comments": 5,
+   "publishedAt": "2026-05-31T02:47:10Z",
+   "creatorName": "KM Bhartee",
+   "username": "km_bhartee_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcbDTvBB0hF/",
+   "code": "DcbDTvBB0hF",
+   "category": "food",
+   "likes": 450000,
+   "comments": 2000,
+   "publishedAt": "2026-08-24T12:25:33Z",
+   "creatorName": "Khushaal",
+   "username": "khushaal_pawaar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVixrvSDPic/",
+   "code": "DVixrvSDPic",
+   "category": "food",
+   "likes": 150000,
+   "comments": 640,
+   "publishedAt": "2026-03-06T12:42:40Z",
+   "creatorName": "Rhythm",
+   "username": "rhythm__bafna"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgPJboXsg_j/",
+   "code": "DgPJboXsg_j",
+   "category": "food",
+   "likes": 63000,
+   "comments": 700,
+   "publishedAt": "2026-11-27T07:30:37Z",
+   "creatorName": "India Food Walks",
+   "username": "india.food.walks"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXw0DCiPsQW/",
+   "code": "DXw0DCiPsQW",
+   "category": "food",
+   "likes": 12000,
+   "comments": 75,
+   "publishedAt": "2026-04-30T16:47:04Z",
+   "creatorName": "Retwik🧿",
+   "username": "explorewithviishu"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DakxUFgkWAq/",
+   "code": "DakxUFgkWAq",
+   "category": "food",
+   "likes": 25000,
+   "comments": 44,
+   "publishedAt": "2026-07-09T13:54:58Z",
+   "creatorName": "vishal sharma",
+   "username": "foodyvishal"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNUqSMzvIhP/",
+   "code": "DNUqSMzvIhP",
+   "category": "food",
+   "likes": 21000,
+   "comments": 210,
+   "publishedAt": "2025-08-14T05:01:23Z",
+   "creatorName": "Karan Dua",
+   "username": "dilsefoodie"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKpAT4HPvHF/",
+   "code": "DKpAT4HPvHF",
+   "category": "food",
+   "likes": 190000,
+   "comments": 370,
+   "publishedAt": "2025-06-08T13:00:00Z",
+   "creatorName": "RAJNEESH GYANI",
+   "username": "are_you_hungry007"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMlNPGiNB-p/",
+   "code": "DMlNPGiNB-p",
+   "category": "food",
+   "likes": 1900000,
+   "comments": 2000,
+   "publishedAt": "2025-07-26T18:40:21Z",
+   "creatorName": "Abraz I khan",
+   "username": "abraz.khan_91"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYxCpL4S8BD/",
+   "code": "DYxCpL4S8BD",
+   "category": "food",
+   "likes": 2500,
+   "comments": 1200,
+   "publishedAt": "2026-05-25T15:14:49Z",
+   "creatorName": "Gaurav Wasan",
+   "username": "youtubeswadofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DP_gsaAk_6D/",
+   "code": "DP_gsaAk_6D",
+   "category": "food",
+   "likes": 10000,
+   "comments": 17,
+   "publishedAt": "2025-10-19T13:23:59Z",
+   "creatorName": "Rajan",
+   "username": "aapkabhai_foody"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc9_AcOIe0x/",
+   "code": "Dc9_AcOIe0x",
+   "category": "food",
+   "likes": 6500,
+   "comments": 44,
+   "publishedAt": "2026-09-07T02:00:08Z",
+   "creatorName": "Radhe Chhat Wale",
+   "username": "radhe_chhat_wale"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVlYzG_jedm/",
+   "code": "DVlYzG_jedm",
+   "category": "food",
+   "likes": 150000,
+   "comments": 2800,
+   "publishedAt": "2026-03-07T13:05:17Z",
+   "creatorName": "mohin khan",
+   "username": "m0h1n_x"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DOyGlL3khFr/",
+   "code": "DOyGlL3khFr",
+   "category": "food",
+   "likes": 1100000,
+   "comments": 10000,
+   "publishedAt": "2025-09-19T11:54:16Z",
+   "creatorName": "Harsh Rajput",
+   "username": "harshrajputin"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DEUXXqUPSuc/",
+   "code": "DEUXXqUPSuc",
+   "category": "food",
+   "likes": 1000000,
+   "comments": 6000,
+   "publishedAt": "2025-01-02T09:32:46Z",
+   "creatorName": "Ravi Gupta",
+   "username": "shudhdesicomic"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcLSweiyh9Z/",
+   "code": "DcLSweiyh9Z",
+   "category": "food",
+   "likes": 1200000,
+   "comments": 2600,
+   "publishedAt": "2026-08-18T09:31:21Z",
+   "creatorName": "Dibya | Recipes| Food Reviews | Food Finds",
+   "username": "thefoodjournal_dibya"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGcPB6EItvU/",
+   "code": "DGcPB6EItvU",
+   "category": "food",
+   "likes": 150000,
+   "comments": 690,
+   "publishedAt": "2025-02-24T03:53:38Z",
+   "creatorName": "Amar Sirohi",
+   "username": "foodie_incarnate"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHo7FguCb-a/",
+   "code": "DHo7FguCb-a",
+   "category": "food",
+   "likes": 1600,
+   "comments": 29,
+   "publishedAt": "2025-03-25T22:41:39Z",
+   "creatorName": "Khan Sultan",
+   "username": "khan_sultan_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHFlt6MyOPp/",
+   "code": "DHFlt6MyOPp",
+   "category": "food",
+   "likes": 18000,
+   "comments": 1000,
+   "publishedAt": "2025-03-12T05:22:45Z",
+   "creatorName": "Amar Sirohi",
+   "username": "foodie_incarnate"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNrMLAvUKMH/",
+   "code": "DNrMLAvUKMH",
+   "category": "food",
+   "likes": 78000,
+   "comments": 65,
+   "publishedAt": "2025-08-22T22:56:51Z",
+   "creatorName": "Rakshit Wahi",
+   "username": "rakshit_wahi_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJlF197v_63/",
+   "code": "DJlF197v_63",
+   "category": "food",
+   "likes": 7400,
+   "comments": 14,
+   "publishedAt": "2025-05-13T04:00:54Z",
+   "creatorName": "SABIR KHAN",
+   "username": "mr_viral_vlogs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Db6_3XEyZ-F/",
+   "code": "Db6_3XEyZ-F",
+   "category": "food",
+   "likes": 34000,
+   "comments": 590,
+   "publishedAt": "2026-08-12T01:37:02Z",
+   "creatorName": "Ghar_ Ka_ Zayka",
+   "username": "foodiekriti"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdBG9ppTnSN/",
+   "code": "DdBG9ppTnSN",
+   "category": "comedy",
+   "likes": 67000,
+   "comments": 200,
+   "publishedAt": "2026-09-08T07:06:29Z",
+   "creatorName": "Tharesha H R",
+   "username": "myview.7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Db4a3XhzSy7/",
+   "code": "Db4a3XhzSy7",
+   "category": "comedy",
+   "likes": 14000,
+   "comments": 150,
+   "publishedAt": "2026-08-11T01:35:41Z",
+   "creatorName": "Swathi",
+   "username": "swathiactress_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DW6AtWHj2uR/",
+   "code": "DW6AtWHj2uR",
+   "category": "family",
+   "likes": 130000,
+   "comments": 890,
+   "publishedAt": "2026-04-09T09:49:19Z",
+   "creatorName": "Sudeep_miniLife",
+   "username": "sudeep_speaks_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHQpWdAC-zf/",
+   "code": "DHQpWdAC-zf",
+   "category": "family",
+   "likes": 11000,
+   "comments": 25,
+   "publishedAt": "2025-03-16T12:24:18Z",
+   "creatorName": "U J Creation",
+   "username": "ujcreationka"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dc5qjdjhsJ6/",
+   "code": "Dc5qjdjhsJ6",
+   "category": "comedy",
+   "likes": 15000,
+   "comments": 150,
+   "publishedAt": "2026-09-05T09:43:53Z",
+   "creatorName": "♥︎☆𝔾𝕦𝕓𝕓𝕚☆♥︎",
+   "username": "shweta_bujji"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbfYmq6BDi3/",
+   "code": "DbfYmq6BDi3",
+   "category": "family",
+   "likes": 65000,
+   "comments": 200,
+   "publishedAt": "2026-08-01T08:14:40Z",
+   "creatorName": "VJ Manoj Official",
+   "username": "vj_manoj"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DclbFuDJ1oR/",
+   "code": "DclbFuDJ1oR",
+   "category": "comedy",
+   "likes": 31000,
+   "comments": 120,
+   "publishedAt": "2026-08-28T13:03:10Z",
+   "creatorName": "ದೇವು ಪಾಟೀಲ್🎭⛓️",
+   "username": "devu_patil_07_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHKzTzYz_o9/",
+   "code": "DHKzTzYz_o9",
+   "category": "comedy",
+   "likes": 220000,
+   "comments": 130,
+   "publishedAt": "2025-03-14T05:57:40Z",
+   "creatorName": "Shaik Sameer",
+   "username": "shaik.sam05"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DUKky95DJWc/",
+   "code": "DUKky95DJWc",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 200,
+   "publishedAt": "2026-01-31T06:37:27Z",
+   "creatorName": "Thilaka🕶️",
+   "username": "i_am_duryodhana_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWVxYJViQlF/",
+   "code": "DWVxYJViQlF",
+   "category": "comedy",
+   "likes": 34000,
+   "comments": 970,
+   "publishedAt": "2026-03-26T08:00:59Z",
+   "creatorName": "Noushu Maniyil",
+   "username": "noushu_ctk"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbYIa3WTK_7/",
+   "code": "DbYIa3WTK_7",
+   "category": "family",
+   "likes": 28000,
+   "comments": 180,
+   "publishedAt": "2026-07-29T12:39:29Z",
+   "creatorName": "steffy sunny",
+   "username": "steffy_sunny_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DW1faiPk24n/",
+   "code": "DW1faiPk24n",
+   "category": "family",
+   "likes": 450000,
+   "comments": 3800,
+   "publishedAt": "2026-04-07T15:41:30Z",
+   "creatorName": "Prasanth | Family Comedy",
+   "username": "prasanth5002"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYw3eLoNx7D/",
+   "code": "DYw3eLoNx7D",
+   "category": "family",
+   "likes": 46000,
+   "comments": 1200,
+   "publishedAt": "2026-05-25T13:39:40Z",
+   "creatorName": "Thattinpuram media",
+   "username": "thattinpuram.media"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdY0MLeAyeG/",
+   "code": "DdY0MLeAyeG",
+   "category": "family",
+   "likes": 1800,
+   "comments": 290,
+   "publishedAt": "2026-09-17T12:57:07Z",
+   "creatorName": "Sarath Dss",
+   "username": "sarathdss"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZSmu9-yIXC/",
+   "code": "DZSmu9-yIXC",
+   "category": "family",
+   "likes": 41000,
+   "comments": 410,
+   "publishedAt": "2026-06-07T16:12:47Z",
+   "creatorName": "Ziyansuju",
+   "username": "ziyansuju"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRgTU2JD9uu/",
+   "code": "DRgTU2JD9uu",
+   "category": "comedy",
+   "likes": 48000,
+   "comments": 1500,
+   "publishedAt": "2025-11-26T03:35:17Z",
+   "creatorName": "PALLI",
+   "username": "team__palli_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRYp0MukqKs/",
+   "code": "DRYp0MukqKs",
+   "category": "comedy",
+   "likes": 160000,
+   "comments": 440,
+   "publishedAt": "2025-11-23T04:15:54Z",
+   "creatorName": "AKHIL NRD",
+   "username": "akhil_nrd"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdbVL04TttH/",
+   "code": "DdbVL04TttH",
+   "category": "family",
+   "likes": 120000,
+   "comments": 720,
+   "publishedAt": "2026-09-18T11:34:57Z",
+   "creatorName": "sreekanth vettiyar",
+   "username": "sreekanth_vettiyar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJFLFhgSek5/",
+   "code": "DJFLFhgSek5",
+   "category": "comedy",
+   "likes": 35000,
+   "comments": 130,
+   "publishedAt": "2025-04-30T18:32:16Z",
+   "creatorName": "karikku",
+   "username": "karikku_fresh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGsDHLjBwU4/",
+   "code": "DGsDHLjBwU4",
+   "category": "comedy",
+   "likes": 210000,
+   "comments": 1600,
+   "publishedAt": "2025-03-02T07:25:15Z",
+   "creatorName": "Poli Sarath",
+   "username": "poli_sarathhhh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df_xCYyvnoA/",
+   "code": "Df_xCYyvnoA",
+   "category": "comedy",
+   "likes": 40000,
+   "comments": 300,
+   "publishedAt": "2026-11-21T08:13:34Z",
+   "creatorName": "Vishal Parekh",
+   "username": "vishal_d_o_p"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZMBiTyiuKJ/",
+   "code": "DZMBiTyiuKJ",
+   "category": "food",
+   "likes": 48000,
+   "comments": 180,
+   "publishedAt": "2026-06-05T02:46:05Z",
+   "creatorName": "Mukesh Barot",
+   "username": "mukesh_barot209"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWxecoSAip2/",
+   "code": "DWxecoSAip2",
+   "category": "comedy",
+   "likes": 19000,
+   "comments": 120,
+   "publishedAt": "2026-04-06T02:15:19Z",
+   "creatorName": "Bhathyo🧿",
+   "username": "bhathyo_20"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfmbFEVoBcH/",
+   "code": "DfmbFEVoBcH",
+   "category": "family",
+   "likes": 51000,
+   "comments": 450,
+   "publishedAt": "2026-11-11T12:03:02Z",
+   "creatorName": "✨❤️ Pooja 🩵❤️",
+   "username": "miss___pooja__1996"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dcq5h4cqeR5/",
+   "code": "Dcq5h4cqeR5",
+   "category": "comedy",
+   "likes": 15000,
+   "comments": 170,
+   "publishedAt": "2026-08-30T16:05:48Z",
+   "creatorName": "રૂબરૂ મુલાકાત કરો🦅👑💸",
+   "username": "jayuu_0777"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgWVh7PB2Ni/",
+   "code": "DgWVh7PB2Ni",
+   "category": "family",
+   "likes": 60000,
+   "comments": 7000,
+   "publishedAt": "2026-11-30T02:30:07Z",
+   "creatorName": "Parmar akshay",
+   "username": "hindi_gujrati_mix_vlogs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfwyX45xyTr/",
+   "code": "DfwyX45xyTr",
+   "category": "family",
+   "likes": 19000,
+   "comments": 45,
+   "publishedAt": "2026-11-15T12:34:20Z",
+   "creatorName": "Chanduu…!!👿🫵🏼",
+   "username": "ck__rajaa__920"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcbSjSSBgUz/",
+   "code": "DcbSjSSBgUz",
+   "category": "food",
+   "likes": 85000,
+   "comments": 1100,
+   "publishedAt": "2026-08-24T14:43:33Z",
+   "creatorName": "RJ Princy Parikh",
+   "username": "princyparriikh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZ9ZW3ehWNw/",
+   "code": "DZ9ZW3ehWNw",
+   "category": "comedy",
+   "likes": 26000,
+   "comments": 190,
+   "publishedAt": "2026-06-24T06:56:05Z",
+   "creatorName": "Ravi Bhai",
+   "username": "ravi_bhai_1449"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVm7rqHj6FY/",
+   "code": "DVm7rqHj6FY",
+   "category": "food",
+   "likes": 26000,
+   "comments": 110,
+   "publishedAt": "2026-03-08T03:28:29Z",
+   "creatorName": "Rajal Mangukiya",
+   "username": "rajaldarshanvlogs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdMVyxTT_wC/",
+   "code": "DdMVyxTT_wC",
+   "category": "family",
+   "likes": 2000,
+   "comments": 22,
+   "publishedAt": "2026-09-12T17:31:43Z",
+   "creatorName": "ખોડા ભરવાડ ચાંદરોડી",
+   "username": "khoda_bharavad_46"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMZXyHtI1tB/",
+   "code": "DMZXyHtI1tB",
+   "category": "comedy",
+   "likes": 45000,
+   "comments": 200,
+   "publishedAt": "2025-07-22T04:20:00Z",
+   "creatorName": "Prakash mandora",
+   "username": "prakash_mandora_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGF8DXfNZAq/",
+   "code": "DGF8DXfNZAq",
+   "category": "food",
+   "likes": 32000,
+   "comments": 400,
+   "publishedAt": "2025-02-15T12:08:02Z",
+   "creatorName": "Panchami Krishna",
+   "username": "panchami.krishna"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRZAPezEvsj/",
+   "code": "DRZAPezEvsj",
+   "category": "food",
+   "likes": 48000,
+   "comments": 130,
+   "publishedAt": "2025-11-23T07:34:27Z",
+   "creatorName": "ಫೂಡಿಮಾಂಕ್ || 𝗙𝗼𝗼𝗱𝘆𝗠𝗼𝗻𝗸",
+   "username": "foody.monk"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DG-qlCnp1AN/",
+   "code": "DG-qlCnp1AN",
+   "category": "food",
+   "likes": 31000,
+   "comments": 42,
+   "publishedAt": "2025-03-09T12:49:49Z",
+   "creatorName": "Bhagya..",
+   "username": "mykitchenview1"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIx-7-CvbpS/",
+   "code": "DIx-7-CvbpS",
+   "category": "food",
+   "likes": 9400,
+   "comments": 17,
+   "publishedAt": "2025-04-23T07:39:35Z",
+   "creatorName": "ತಾಜ ಸ್ಟ್ರೀಟ್ ಫುಡ್- Thaja Street Food",
+   "username": "thajastreetfood"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHs-aWTsHZQ/",
+   "code": "DHs-aWTsHZQ",
+   "category": "food",
+   "likes": 3400,
+   "comments": 25,
+   "publishedAt": "2025-03-27T12:29:46Z",
+   "creatorName": "Rahul R.M.",
+   "username": "rahulrmv3"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLH0qOpvEQF/",
+   "code": "DLH0qOpvEQF",
+   "category": "food",
+   "likes": 21000,
+   "comments": 49,
+   "publishedAt": "2025-06-20T12:15:26Z",
+   "creatorName": "ಕನ್ನಡ ಫುಡ್ ಚಾನೆಲ್ - Kannada Food Channel",
+   "username": "kannada_food_channel"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGiSqoLB-Bk/",
+   "code": "DGiSqoLB-Bk",
+   "category": "food",
+   "likes": 6400,
+   "comments": 21,
+   "publishedAt": "2025-02-26T12:25:08Z",
+   "creatorName": "ಬಿಜಾಪುರ ಫುಡ್ ವಾಕ್ಸ",
+   "username": "bijapurfoodwalks"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRrDW0Aj8RC/",
+   "code": "DRrDW0Aj8RC",
+   "category": "food",
+   "likes": 7000,
+   "comments": 19,
+   "publishedAt": "2025-11-30T07:50:25Z",
+   "creatorName": "Kaviraj K H",
+   "username": "ootada_mane_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLUxXN4vUAf/",
+   "code": "DLUxXN4vUAf",
+   "category": "regional",
+   "likes": 6800,
+   "comments": 41,
+   "publishedAt": "2025-06-25T13:01:03Z",
+   "creatorName": "Shamanth_brogowda",
+   "username": "brogowda_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGSflmZvdzx/",
+   "code": "DGSflmZvdzx",
+   "category": "food",
+   "likes": 6400,
+   "comments": 24,
+   "publishedAt": "2025-02-20T09:06:23Z",
+   "creatorName": "Prasanna | Kannada food blogger",
+   "username": "psviewsindia"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGs94Qvz4IS/",
+   "code": "DGs94Qvz4IS",
+   "category": "travel",
+   "likes": 8700,
+   "comments": 66,
+   "publishedAt": "2025-03-02T15:52:33Z",
+   "creatorName": "F _BLOCK 🤓",
+   "username": "f_block_14"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIBjkhBPiA-/",
+   "code": "DIBjkhBPiA-",
+   "category": "food",
+   "likes": 7300,
+   "comments": 8,
+   "publishedAt": "2025-04-04T12:15:00Z",
+   "creatorName": "ಕನ್ನಡ ಫುಡ್ ಚಾನೆಲ್ - Kannada Food Channel",
+   "username": "kannada_food_channel"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGaA_TlKoDH/",
+   "code": "DGaA_TlKoDH",
+   "category": "travel",
+   "likes": 35000,
+   "comments": 230,
+   "publishedAt": "2025-02-23T07:14:23Z",
+   "creatorName": "Apoorva Rao",
+   "username": "apytravelstories"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRlbgtZkTcS/",
+   "code": "DRlbgtZkTcS",
+   "category": "travel",
+   "likes": 2300,
+   "comments": 53,
+   "publishedAt": "2025-11-28T03:24:28Z",
+   "creatorName": "India on a Motorcycle",
+   "username": "candidalouis"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRZZdUbgRML/",
+   "code": "DRZZdUbgRML",
+   "category": "food",
+   "likes": 2900,
+   "comments": 110,
+   "publishedAt": "2025-11-23T11:18:43Z",
+   "creatorName": "Travel Foodie",
+   "username": "travel_fooodie"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIAelLDSwlf/",
+   "code": "DIAelLDSwlf",
+   "category": "food",
+   "likes": 44000,
+   "comments": 120,
+   "publishedAt": "2025-04-04T02:14:40Z",
+   "creatorName": "Tharesha H R",
+   "username": "myview.7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhR6syHAe0z/",
+   "code": "DhR6syHAe0z",
+   "category": "comedy",
+   "likes": 13000,
+   "comments": 500,
+   "publishedAt": "2026-12-23T05:57:42Z",
+   "creatorName": "shital_cutness girl",
+   "username": "gavthi_mulgi_4"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhS-MReIJs3/",
+   "code": "DhS-MReIJs3",
+   "category": "comedy",
+   "likes": 2700,
+   "comments": 36,
+   "publishedAt": "2026-12-23T15:41:05Z",
+   "creatorName": "Adit",
+   "username": "aditdgf"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg9fF-iyvnS/",
+   "code": "Dg9fF-iyvnS",
+   "category": "comedy",
+   "likes": 13000,
+   "comments": 250,
+   "publishedAt": "2026-12-15T07:26:41Z",
+   "creatorName": "sᴜsʜᴀɴᴛ ᴜᴍᴀᴊɪ ʙᴀɢᴀᴠ ⚜️",
+   "username": "itsrushya201"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhExVDnNIPc/",
+   "code": "DhExVDnNIPc",
+   "category": "comedy",
+   "likes": 13000,
+   "comments": 95,
+   "publishedAt": "2026-12-18T03:20:08Z",
+   "creatorName": "gavthi.gang",
+   "username": "gavthi.gang"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg9sWfKP4MS/",
+   "code": "Dg9sWfKP4MS",
+   "category": "comedy",
+   "likes": 27000,
+   "comments": 480,
+   "publishedAt": "2026-12-15T09:23:17Z",
+   "creatorName": "As_rd_creators",
+   "username": "as_rd_creators"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhhdTOFR2N3/",
+   "code": "DhhdTOFR2N3",
+   "category": "comedy",
+   "likes": 3500,
+   "comments": 26,
+   "publishedAt": "2026-12-29T06:43:12Z",
+   "creatorName": " Rushlkesh tikhile ",
+   "username": "mr_bunty_tikhile"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhb-DqrBJxx/",
+   "code": "Dhb-DqrBJxx",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 37,
+   "publishedAt": "2026-12-27T03:40:52Z",
+   "creatorName": "Vishal Thombare",
+   "username": "vishal_thombare15"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhPZT1cu-at/",
+   "code": "DhPZT1cu-at",
+   "category": "comedy",
+   "likes": 34000,
+   "comments": 2700,
+   "publishedAt": "2026-12-22T06:30:31Z",
+   "creatorName": "🕸️",
+   "username": "karunaaa.o4"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg9xfndhZ-w/",
+   "code": "Dg9xfndhZ-w",
+   "category": "comedy",
+   "likes": 1700,
+   "comments": 19,
+   "publishedAt": "2026-12-15T10:06:37Z",
+   "creatorName": "Parthamesh Koli",
+   "username": "sankya___22"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhPEG67NHNl/",
+   "code": "DhPEG67NHNl",
+   "category": "comedy",
+   "likes": 2500,
+   "comments": 240,
+   "publishedAt": "2026-12-22T03:15:48Z",
+   "creatorName": "Rajesh Mahadik",
+   "username": "_raajyaa__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZx-l-sg21/",
+   "code": "DhZx-l-sg21",
+   "category": "comedy",
+   "likes": 1600,
+   "comments": 18,
+   "publishedAt": "2026-12-26T07:13:15Z",
+   "creatorName": "𝑴𝒂𝒏𝒐𝒋 𝑨𝒓𝒔𝒖𝒍 ㅤ",
+   "username": "manoj_comedywala"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhDdGgVRYE1/",
+   "code": "DhDdGgVRYE1",
+   "category": "comedy",
+   "likes": 64000,
+   "comments": 2400,
+   "publishedAt": "2026-12-17T15:04:02Z",
+   "creatorName": "स्वत:-𝐒𝐤_♨️",
+   "username": "sk__0090__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhaWxqMOfyu/",
+   "code": "DhaWxqMOfyu",
+   "category": "comedy",
+   "likes": 3000,
+   "comments": 6,
+   "publishedAt": "2026-12-26T12:41:21Z",
+   "creatorName": "गावठी पोट्टे 🤣🤪",
+   "username": "ronaksidam_16"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZSI6qBj75/",
+   "code": "DhZSI6qBj75",
+   "category": "comedy",
+   "likes": 8100,
+   "comments": 170,
+   "publishedAt": "2026-12-26T02:30:05Z",
+   "creatorName": "Akash Mohabbat🇮🇳",
+   "username": "akash_mohabbat_107"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhc4BECucqv/",
+   "code": "Dhc4BECucqv",
+   "category": "comedy",
+   "likes": 23000,
+   "comments": 45,
+   "publishedAt": "2026-12-27T11:59:19Z",
+   "creatorName": "Mini Marathi | मराठी कॉमेडी",
+   "username": "minimarathi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhXp2UnR7A4/",
+   "code": "DhXp2UnR7A4",
+   "category": "comedy",
+   "likes": 5900,
+   "comments": 140,
+   "publishedAt": "2026-12-25T11:22:13Z",
+   "creatorName": "Madhukar Edake",
+   "username": "madhukar_edake"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhM7xGFIZky/",
+   "code": "DhM7xGFIZky",
+   "category": "comedy",
+   "likes": 6500,
+   "comments": 46,
+   "publishedAt": "2026-12-21T07:25:53Z",
+   "creatorName": "Mnii0",
+   "username": "monali_sahare_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhac-8HA23v/",
+   "code": "Dhac-8HA23v",
+   "category": "comedy",
+   "likes": 2400,
+   "comments": 20,
+   "publishedAt": "2026-12-26T13:25:14Z",
+   "creatorName": "ROHAN RAMGUDE VLOGS",
+   "username": "rohan_ramgude_vlogs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhH-nf5xe_k/",
+   "code": "DhH-nf5xe_k",
+   "category": "comedy",
+   "likes": 3500,
+   "comments": 260,
+   "publishedAt": "2026-12-19T09:23:38Z",
+   "creatorName": "kapatz....",
+   "username": "suniltukaram98"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZbcugun86/",
+   "code": "DhZbcugun86",
+   "category": "comedy",
+   "likes": 5100,
+   "comments": 86,
+   "publishedAt": "2026-12-26T03:54:08Z",
+   "creatorName": "Sangharsh Bansode ♨️👑",
+   "username": "gavthi_pattern_2.0"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhPwnchhTeU/",
+   "code": "DhPwnchhTeU",
+   "category": "comedy",
+   "likes": 2400,
+   "comments": 84,
+   "publishedAt": "2026-12-22T09:44:55Z",
+   "creatorName": "SURAJ GODASE",
+   "username": "surajgodase_18"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhb3Ah9xeXL/",
+   "code": "Dhb3Ah9xeXL",
+   "category": "dance",
+   "likes": 84000,
+   "comments": 220,
+   "publishedAt": "2026-12-27T02:30:05Z",
+   "creatorName": "Seema Shinde",
+   "username": "shinde_madam_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhJiN6GSX8u/",
+   "code": "DhJiN6GSX8u",
+   "category": "dance",
+   "likes": 10000,
+   "comments": 150,
+   "publishedAt": "2026-12-19T23:43:27Z",
+   "creatorName": "Pooja Dhanegaonkar",
+   "username": "pooja.dhanegaonkar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhe3QrjRDZz/",
+   "code": "Dhe3QrjRDZz",
+   "category": "dance",
+   "likes": 46000,
+   "comments": 96,
+   "publishedAt": "2026-12-28T06:37:53Z",
+   "creatorName": "Tvisha Parul Chhabra",
+   "username": "tvishabharti"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhh7145oLuT/",
+   "code": "Dhh7145oLuT",
+   "category": "dance",
+   "likes": 5400,
+   "comments": 25,
+   "publishedAt": "2026-12-29T11:16:20Z",
+   "creatorName": "Ritika Shrotri",
+   "username": "shrotriritikaofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhNzcllhdeg/",
+   "code": "DhNzcllhdeg",
+   "category": "dance",
+   "likes": 2800,
+   "comments": 25,
+   "publishedAt": "2026-12-21T15:30:07Z",
+   "creatorName": "nikkii_14_",
+   "username": "nikkii_14_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhK29pNBTCB/",
+   "code": "DhK29pNBTCB",
+   "category": "dance",
+   "likes": 15000,
+   "comments": 120,
+   "publishedAt": "2026-12-20T12:04:20Z",
+   "creatorName": "Gautami Patil",
+   "username": "official_gautami941__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhYNFa4TFIE/",
+   "code": "DhYNFa4TFIE",
+   "category": "dance",
+   "likes": 11000,
+   "comments": 280,
+   "publishedAt": "2026-12-25T16:31:45Z",
+   "creatorName": "रॉकी महाकाळे 🖤",
+   "username": "lyrical_rocky_0415"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhSBZ2mR7dD/",
+   "code": "DhSBZ2mR7dD",
+   "category": "dance",
+   "likes": 25000,
+   "comments": 170,
+   "publishedAt": "2026-12-23T06:50:08Z",
+   "creatorName": "It’s Sadhana And Rohit",
+   "username": "itssadhanaandrohit"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhIVJvFCnX_/",
+   "code": "DhIVJvFCnX_",
+   "category": "dance",
+   "likes": 14000,
+   "comments": 220,
+   "publishedAt": "2026-12-19T12:31:19Z",
+   "creatorName": "MEGHA VITHAL GHADGE",
+   "username": "meghaghadge_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhJzxNjyDVG/",
+   "code": "DhJzxNjyDVG",
+   "category": "dance",
+   "likes": 2000,
+   "comments": 100,
+   "publishedAt": "2026-12-20T02:17:26Z",
+   "creatorName": "Trambak Chaure",
+   "username": "trambak_chaure"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhelC6IxjYs/",
+   "code": "DhelC6IxjYs",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 27,
+   "publishedAt": "2026-12-28T03:53:37Z",
+   "creatorName": "~ माझ्या नवऱ्याची बायको 👻🥀😚",
+   "username": "harshu_shinde_1618"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZ5UbluuZD/",
+   "code": "DhZ5UbluuZD",
+   "category": "wedding",
+   "likes": 14000,
+   "comments": 60,
+   "publishedAt": "2026-12-26T08:35:39Z",
+   "creatorName": "Samruddhi Mhatre",
+   "username": "sam_ruddhi_mhatre_930"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhb8y3VRIpR/",
+   "code": "Dhb8y3VRIpR",
+   "category": "wedding",
+   "likes": 3600,
+   "comments": 39,
+   "publishedAt": "2026-12-27T03:21:48Z",
+   "creatorName": "꧁▪ Ꭰ ɪ ᴘ Y ᴀ ࿐🥀💟",
+   "username": "__deejaydipya"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhdwSjDx9J2/",
+   "code": "DhdwSjDx9J2",
+   "category": "wedding",
+   "likes": 7200,
+   "comments": 16,
+   "publishedAt": "2026-12-27T20:17:38Z",
+   "creatorName": "Akshay❤️Pratiksha",
+   "username": "akshika_2904"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhURfZRA2Y1/",
+   "code": "DhURfZRA2Y1",
+   "category": "wedding",
+   "likes": 8200,
+   "comments": 31,
+   "publishedAt": "2026-12-24T03:54:31Z",
+   "creatorName": "J A Y A N I L D U D H A N E",
+   "username": "jaydudhaneofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhX8wxVto45/",
+   "code": "DhX8wxVto45",
+   "category": "wedding",
+   "likes": 7700,
+   "comments": 18,
+   "publishedAt": "2026-12-25T14:09:35Z",
+   "creatorName": "Vasu Patil",
+   "username": "vasupatil_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg_kLP_R4Y-/",
+   "code": "Dg_kLP_R4Y-",
+   "category": "wedding",
+   "likes": 3100,
+   "comments": 15,
+   "publishedAt": "2026-12-16T02:48:55Z",
+   "creatorName": "Abhijeet Patil",
+   "username": "_abhijeetpatil_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhAPpa3T7Lp/",
+   "code": "DhAPpa3T7Lp",
+   "category": "wedding",
+   "likes": 4000,
+   "comments": 27,
+   "publishedAt": "2026-12-16T09:18:22Z",
+   "creatorName": "Swarup Hajare kasar",
+   "username": "sk_multitalented"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhCVYnWxb6H/",
+   "code": "DhCVYnWxb6H",
+   "category": "wedding",
+   "likes": 2600,
+   "comments": 2100,
+   "publishedAt": "2026-12-17T04:36:50Z",
+   "creatorName": "निपाणीचा/ 𝗖𝗜𝗡𝗘𝗠𝗔𝗧𝗜𝗖.𝗩𝗜𝗗𝗘𝗢𝗚𝗥𝗔𝗣𝗛𝗘𝗥 🎥",
+   "username": "royaxcinematicc"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-a0G1xfOx/",
+   "code": "Dg-a0G1xfOx",
+   "category": "wedding",
+   "likes": 140000,
+   "comments": 110,
+   "publishedAt": "2026-12-15T16:15:07Z",
+   "creatorName": "Divya Pugaonkar",
+   "username": "divyasubhashpugaonkar_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhA1l-kxeKK/",
+   "code": "DhA1l-kxeKK",
+   "category": "wedding",
+   "likes": 2900,
+   "comments": 110,
+   "publishedAt": "2026-12-16T14:41:10Z",
+   "creatorName": "Vishal Pinjani",
+   "username": "vishal_pinjani_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-X1ajIcuk/",
+   "code": "Dg-X1ajIcuk",
+   "category": "wedding",
+   "likes": 2600,
+   "comments": 7,
+   "publishedAt": "2026-12-15T15:55:06Z",
+   "creatorName": "Marathi Mumbaikar",
+   "username": "marathi_mumbaikar_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhDZSPZt-Nz/",
+   "code": "DhDZSPZt-Nz",
+   "category": "wedding",
+   "likes": 5700,
+   "comments": 110,
+   "publishedAt": "2026-12-17T14:29:49Z",
+   "creatorName": "Marathi Status (1M)",
+   "username": "marathi_status_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-T4RMxZod/",
+   "code": "Dg-T4RMxZod",
+   "category": "wedding",
+   "likes": 8300,
+   "comments": 15,
+   "publishedAt": "2026-12-15T15:07:49Z",
+   "creatorName": "||_M͜͡r๛Kittu_||",
+   "username": "ayussh_waaykar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhC2_L6tyfn/",
+   "code": "DhC2_L6tyfn",
+   "category": "travel",
+   "likes": 13000,
+   "comments": 25,
+   "publishedAt": "2026-12-17T09:42:25Z",
+   "creatorName": "Avinash Mohite",
+   "username": "avinashmohite89"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhecEZyAEWz/",
+   "code": "DhecEZyAEWz",
+   "category": "travel",
+   "likes": 2800,
+   "comments": 7,
+   "publishedAt": "2026-12-28T02:35:22Z",
+   "creatorName": "Ashish Vasave 🇮🇳",
+   "username": "ashish.mkv"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhVoEJcAaj5/",
+   "code": "DhVoEJcAaj5",
+   "category": "travel",
+   "likes": 6200,
+   "comments": 44,
+   "publishedAt": "2026-12-24T16:30:55Z",
+   "creatorName": "vicky chavan | Reel creator 🌴🎥",
+   "username": "vicky__c23"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhP-HC6IIK1/",
+   "code": "DhP-HC6IIK1",
+   "category": "travel",
+   "likes": 7100,
+   "comments": 41,
+   "publishedAt": "2026-12-22T11:44:21Z",
+   "creatorName": "Sangli City",
+   "username": "itz_sangli"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhP-Q-qRzXl/",
+   "code": "DhP-Q-qRzXl",
+   "category": "travel",
+   "likes": 2200,
+   "comments": 600,
+   "publishedAt": "2026-12-22T11:44:29Z",
+   "creatorName": "Unfiltered Manus | Forts / Kokan Explore 🏔️",
+   "username": "unfiltered_manus19"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhUVtpzMJEh/",
+   "code": "DhUVtpzMJEh",
+   "category": "travel",
+   "likes": 18000,
+   "comments": 25,
+   "publishedAt": "2026-12-24T04:29:30Z",
+   "creatorName": "Avinash Mohite",
+   "username": "avinashmohite89"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg-I1U_IY23/",
+   "code": "Dg-I1U_IY23",
+   "category": "travel",
+   "likes": 2200,
+   "comments": 13,
+   "publishedAt": "2026-12-15T13:33:36Z",
+   "creatorName": "𝐑𝐃 𝐂𝐈𝐍𝐄𝐌𝐀𝐓𝐈𝐂",
+   "username": "rohan_durgoli_29"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhZqo84OvMQ/",
+   "code": "DhZqo84OvMQ",
+   "category": "travel",
+   "likes": 8600,
+   "comments": 29,
+   "publishedAt": "2026-12-26T06:08:29Z",
+   "creatorName": "Rushikesh Jadhav",
+   "username": "kandalgaonkar_hrishi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhPB4zdtM3V/",
+   "code": "DhPB4zdtM3V",
+   "category": "travel",
+   "likes": 6200,
+   "comments": 50,
+   "publishedAt": "2026-12-22T03:09:39Z",
+   "creatorName": "Kokan_page__",
+   "username": "kokan_page_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhD-CIyx45o/",
+   "code": "DhD-CIyx45o",
+   "category": "travel",
+   "likes": 33000,
+   "comments": 25,
+   "publishedAt": "2026-12-17T19:54:07Z",
+   "creatorName": "Aryan Mhatre",
+   "username": "am_creation_5445"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhS0k2VB1pI/",
+   "code": "DhS0k2VB1pI",
+   "category": "travel",
+   "likes": 1900,
+   "comments": 4,
+   "publishedAt": "2026-12-23T14:17:14Z",
+   "creatorName": "pankajj patil 🇮🇳",
+   "username": "pankajjpatil_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhacA2xAdyf/",
+   "code": "DhacA2xAdyf",
+   "category": "travel",
+   "likes": 1600,
+   "comments": 21,
+   "publishedAt": "2026-12-26T13:17:29Z",
+   "creatorName": "Amol Sawant",
+   "username": "amol__sawant_11"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DheUhbmqooQ/",
+   "code": "DheUhbmqooQ",
+   "category": "travel",
+   "likes": 9700,
+   "comments": 130,
+   "publishedAt": "2026-12-28T01:29:27Z",
+   "creatorName": "Samual Ajgolkar",
+   "username": "bhatkya_saurabh_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhRtK5FIXou/",
+   "code": "DhRtK5FIXou",
+   "category": "travel",
+   "likes": 5400,
+   "comments": 15,
+   "publishedAt": "2026-12-23T03:59:58Z",
+   "creatorName": "हर्ष माळवदे",
+   "username": "__harshmalavde__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhQKgEaODhW/",
+   "code": "DhQKgEaODhW",
+   "category": "travel",
+   "likes": 5100,
+   "comments": 15,
+   "publishedAt": "2026-12-22T13:31:54Z",
+   "creatorName": "AMOL NERKAR",
+   "username": "__.amol.__96k_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhNxWEWIrv8/",
+   "code": "DhNxWEWIrv8",
+   "category": "travel",
+   "likes": 30000,
+   "comments": 87,
+   "publishedAt": "2026-12-21T15:14:43Z",
+   "creatorName": "Ajay Parit",
+   "username": "oye_camerawale"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhao_CwtWaE/",
+   "code": "Dhao_CwtWaE",
+   "category": "travel",
+   "likes": 16000,
+   "comments": 53,
+   "publishedAt": "2026-12-26T15:32:44Z",
+   "creatorName": "Avinash Mohite",
+   "username": "avinashmohite89"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhJ_GWRpqPd/",
+   "code": "DhJ_GWRpqPd",
+   "category": "travel",
+   "likes": 7800,
+   "comments": 26,
+   "publishedAt": "2026-12-20T03:55:06Z",
+   "creatorName": "Chayaa_chitrakaarrrr",
+   "username": "chaya_chitrakarrrr"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dhc-srvAqFj/",
+   "code": "Dhc-srvAqFj",
+   "category": "travel",
+   "likes": 51000,
+   "comments": 330,
+   "publishedAt": "2026-12-27T13:01:11Z",
+   "creatorName": "Samir Mayekar",
+   "username": "samirmayekar85"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhhEhwHgI7c/",
+   "code": "DhhEhwHgI7c",
+   "category": "travel",
+   "likes": 31000,
+   "comments": 1100,
+   "publishedAt": "2026-12-29T03:07:03Z",
+   "creatorName": "Nitin Vitthal padwal",
+   "username": "padwal.tourism_pune"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXilUVPk-OZ/",
+   "code": "DXilUVPk-OZ",
+   "category": "wedding",
+   "likes": 21000,
+   "comments": 160,
+   "publishedAt": "2026-04-25T03:58:42Z",
+   "creatorName": "Noor Zora",
+   "username": "noorzora"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DedbbpsKXJa/",
+   "code": "DedbbpsKXJa",
+   "category": "music",
+   "likes": 47000,
+   "comments": 150,
+   "publishedAt": "2026-10-14T03:43:41Z",
+   "creatorName": "Ravinder Grewal",
+   "username": "ravindergrewalofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYrnN9oz1za/",
+   "code": "DYrnN9oz1za",
+   "category": "dance",
+   "likes": 34000,
+   "comments": 490,
+   "publishedAt": "2026-05-23T12:39:24Z",
+   "creatorName": "MAAHI SHARMA",
+   "username": "itsmahisharma"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVm_YDvkpX8/",
+   "code": "DVm_YDvkpX8",
+   "category": "dance",
+   "likes": 27000,
+   "comments": 280,
+   "publishedAt": "2026-03-08T04:00:47Z",
+   "creatorName": "Downtown Bhangra",
+   "username": "downtown.bhangra"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Ddyblm2uJ8W/",
+   "code": "Ddyblm2uJ8W",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 100,
+   "publishedAt": "2026-09-27T10:52:55Z",
+   "creatorName": "sunny singh ੴ",
+   "username": "mesunnysingh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Db-3T8-Tyd1/",
+   "code": "Db-3T8-Tyd1",
+   "category": "dance",
+   "likes": 4800,
+   "comments": 110,
+   "publishedAt": "2026-08-13T13:39:21Z",
+   "creatorName": "Prabhjot Singh🦅",
+   "username": "rounak_singh13g"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZJ-geaBUiI/",
+   "code": "DZJ-geaBUiI",
+   "category": "dance",
+   "likes": 27000,
+   "comments": 810,
+   "publishedAt": "2026-06-04T07:42:49Z",
+   "creatorName": "Hardeep Singh",
+   "username": "hardeepsingh24"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLjiWPOPOLZ/",
+   "code": "DLjiWPOPOLZ",
+   "category": "dance",
+   "likes": 46000,
+   "comments": 1200,
+   "publishedAt": "2025-07-01T06:34:17Z",
+   "creatorName": "Siddharth Nigam",
+   "username": "thesiddharthnigam"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXEqJ4Jj1iG/",
+   "code": "DXEqJ4Jj1iG",
+   "category": "dance",
+   "likes": 5000,
+   "comments": 370,
+   "publishedAt": "2026-04-13T13:03:18Z",
+   "creatorName": "Baljinder ballu",
+   "username": "ballu_ramghria"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DUamqHUj5nl/",
+   "code": "DUamqHUj5nl",
+   "category": "dance",
+   "likes": 28000,
+   "comments": 220,
+   "publishedAt": "2026-02-06T12:00:24Z",
+   "creatorName": "Ed People",
+   "username": "ed.people"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJrdV9rzXR_/",
+   "code": "DJrdV9rzXR_",
+   "category": "dance",
+   "likes": 65000,
+   "comments": 650,
+   "publishedAt": "2025-05-15T15:24:09Z",
+   "creatorName": "Rohit “Joda” Jaura",
+   "username": "jodapunjab"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNNNqElz_Mt/",
+   "code": "DNNNqElz_Mt",
+   "category": "comedy",
+   "likes": 11000,
+   "comments": 190,
+   "publishedAt": "2025-08-11T07:33:53Z",
+   "creatorName": "Funboys DaNcA",
+   "username": "fun_boys21"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGK8xD1SCia/",
+   "code": "DGK8xD1SCia",
+   "category": "dance",
+   "likes": 53000,
+   "comments": 200,
+   "publishedAt": "2025-02-17T10:47:07Z",
+   "creatorName": "Bhangra zone",
+   "username": "bhangrazone7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLARg9LTDJS/",
+   "code": "DLARg9LTDJS",
+   "category": "dance",
+   "likes": 16000,
+   "comments": 510,
+   "publishedAt": "2025-06-17T13:54:09Z",
+   "creatorName": "Akshay Kumar",
+   "username": "akshay_kumar__0786"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMwucuKx9Y_/",
+   "code": "DMwucuKx9Y_",
+   "category": "dance",
+   "likes": 20000,
+   "comments": 630,
+   "publishedAt": "2025-07-31T06:01:46Z",
+   "creatorName": "Folking Desi - Bhangra Crew",
+   "username": "folkingdesi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DR7XB09E9eG/",
+   "code": "DR7XB09E9eG",
+   "category": "dance",
+   "likes": 11000,
+   "comments": 240,
+   "publishedAt": "2025-12-06T15:46:58Z",
+   "creatorName": "Varun Mehra",
+   "username": "varun_mehra21"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJwVnDPs2UH/",
+   "code": "DJwVnDPs2UH",
+   "category": "comedy",
+   "likes": 29000,
+   "comments": 440,
+   "publishedAt": "2025-05-17T12:50:15Z",
+   "creatorName": "Gur rehmat Singh | Punjabi comedy creator",
+   "username": "iamgurrehmatsingh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFcQ714BjPA/",
+   "code": "DFcQ714BjPA",
+   "category": "dance",
+   "likes": 18000,
+   "comments": 120,
+   "publishedAt": "2025-01-30T07:42:41Z",
+   "creatorName": "Madhuresh",
+   "username": "samkhiiwani"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMK9GyIyKW6/",
+   "code": "DMK9GyIyKW6",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 210,
+   "publishedAt": "2025-07-16T14:01:11Z",
+   "creatorName": "Nimrat Partap Singh",
+   "username": "nimrat_partap"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFhLDy-Tlc6/",
+   "code": "DFhLDy-Tlc6",
+   "category": "dance",
+   "likes": 32000,
+   "comments": 240,
+   "publishedAt": "2025-02-01T05:24:31Z",
+   "creatorName": "ਜਸਪ੍ਰੀਤ ਗੁਰਜੋਤ ਸਿੰਘ",
+   "username": "gurjot_bhangra__official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHyZRahT3ig/",
+   "code": "DHyZRahT3ig",
+   "category": "dance",
+   "likes": 68000,
+   "comments": 220,
+   "publishedAt": "2025-03-29T14:58:01Z",
+   "creatorName": "Honey ਭੰਗੜਚੀ✨",
+   "username": "honeyybbhangrachii"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DE2ZkxKTxSm/",
+   "code": "DE2ZkxKTxSm",
+   "category": "dance",
+   "likes": 11000,
+   "comments": 22,
+   "publishedAt": "2025-01-15T14:43:07Z",
+   "creatorName": "Harwinder Singh",
+   "username": "panjabisongs.co"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLowp-iugB2/",
+   "code": "DLowp-iugB2",
+   "category": "dance",
+   "likes": 5300,
+   "comments": 140,
+   "publishedAt": "2025-07-03T07:17:03Z",
+   "creatorName": "Ansh Kukreja",
+   "username": "anshkukreja_01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdlnI3wR2R-/",
+   "code": "DdlnI3wR2R-",
+   "category": "dance",
+   "likes": 18000,
+   "comments": 210,
+   "publishedAt": "2026-09-22T11:24:55Z",
+   "creatorName": "Miss Pooja",
+   "username": "misspooja"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DR1c0O8ifJi/",
+   "code": "DR1c0O8ifJi",
+   "category": "dance",
+   "likes": 2100,
+   "comments": 44,
+   "publishedAt": "2025-12-04T08:41:36Z",
+   "creatorName": "Sonu Garanpuria",
+   "username": "sonugaranpuria18"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgseafNx4hP/",
+   "code": "DgseafNx4hP",
+   "category": "dance",
+   "likes": 3600,
+   "comments": 33,
+   "publishedAt": "2026-12-08T16:54:32Z",
+   "creatorName": "Simran Choudhary",
+   "username": "thisissimran_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhKBsyPIXSh/",
+   "code": "DhKBsyPIXSh",
+   "category": "music",
+   "likes": 79000,
+   "comments": 170,
+   "publishedAt": "2026-12-20T04:20:47Z",
+   "creatorName": "BLACK AND WHITE",
+   "username": "wazir.patar"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcckYWWTi-Y/",
+   "code": "DcckYWWTi-Y",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 95,
+   "publishedAt": "2026-08-25T02:30:07Z",
+   "creatorName": "𝐀𝐲𝐞𝐬𝐡𝐚 𝐁𝐡𝐚𝐭𝐭𝐚𝐜𝐡𝐚𝐫𝐲𝐚 🧿",
+   "username": "ayesha_thesmileygirl"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYR3sHeqDAl/",
+   "code": "DYR3sHeqDAl",
+   "category": "comedy",
+   "likes": 15000,
+   "comments": 130,
+   "publishedAt": "2026-05-13T12:43:55Z",
+   "creatorName": "Sandy Saha",
+   "username": "sandysahaofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dcp4h0SxHNe/",
+   "code": "Dcp4h0SxHNe",
+   "category": "comedy",
+   "likes": 13000,
+   "comments": 310,
+   "publishedAt": "2026-08-30T06:39:47Z",
+   "creatorName": "Chandranath Dey",
+   "username": "creator_chandro"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZtwa-iR4nx/",
+   "code": "DZtwa-iR4nx",
+   "category": "comedy",
+   "likes": 22000,
+   "comments": 270,
+   "publishedAt": "2026-06-18T05:13:17Z",
+   "creatorName": "mampiidas",
+   "username": "mampidas5_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DV-QvkXEkGU/",
+   "code": "DV-QvkXEkGU",
+   "category": "family",
+   "likes": 32000,
+   "comments": 490,
+   "publishedAt": "2026-03-17T04:54:22Z",
+   "creatorName": "CrazyBengaliFamily",
+   "username": "crazybengalifamily"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWjLqVhxamJ/",
+   "code": "DWjLqVhxamJ",
+   "category": "comedy",
+   "likes": 140000,
+   "comments": 1200,
+   "publishedAt": "2026-03-31T13:12:01Z",
+   "creatorName": "Mausumi Aktar Hussain",
+   "username": "injamau"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZ4n0l1p0Io/",
+   "code": "DZ4n0l1p0Io",
+   "category": "comedy",
+   "likes": 38000,
+   "comments": 800,
+   "publishedAt": "2026-06-22T10:28:00Z",
+   "creatorName": "Soumya🙋🏻‍♂️~Comedian🎭",
+   "username": "soumyadutta2_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZCOyZRJTwM/",
+   "code": "DZCOyZRJTwM",
+   "category": "comedy",
+   "likes": 17000,
+   "comments": 200,
+   "publishedAt": "2026-06-01T07:28:53Z",
+   "creatorName": "Santu Das",
+   "username": "santudas_210"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXuBXfPjbSg/",
+   "code": "DXuBXfPjbSg",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 140,
+   "publishedAt": "2026-04-29T14:35:33Z",
+   "creatorName": "Sneha Sarkar",
+   "username": "yoursneha033"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcRL1htiCAY/",
+   "code": "DcRL1htiCAY",
+   "category": "family",
+   "likes": 26000,
+   "comments": 240,
+   "publishedAt": "2026-08-20T16:25:39Z",
+   "creatorName": "Tushar’s Family",
+   "username": "happyfamily2721"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJ8cwRyvlYs/",
+   "code": "DJ8cwRyvlYs",
+   "category": "family",
+   "likes": 42000,
+   "comments": 910,
+   "publishedAt": "2025-05-22T05:45:14Z",
+   "creatorName": "Sukanta Kundu",
+   "username": "letsbeconfused"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIB9I7MvlsB/",
+   "code": "DIB9I7MvlsB",
+   "category": "comedy",
+   "likes": 120000,
+   "comments": 700,
+   "publishedAt": "2025-04-04T16:00:39Z",
+   "creatorName": "Mistu Das",
+   "username": "mistu_das_01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DcqPS4LhNpT/",
+   "code": "DcqPS4LhNpT",
+   "category": "comedy",
+   "likes": 3100,
+   "comments": 100,
+   "publishedAt": "2026-08-30T09:55:06Z",
+   "creatorName": "Jakirul Islam",
+   "username": "funny_jakir_000"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJhAXWbzjKp/",
+   "code": "DJhAXWbzjKp",
+   "category": "family",
+   "likes": 280000,
+   "comments": 3300,
+   "publishedAt": "2025-05-11T14:01:01Z",
+   "creatorName": "Mʀ᭄BΐkᏒaϻ roy😎࿐✰",
+   "username": "royz_b_i_k_r_a_m"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbgQ51BzN5X/",
+   "code": "DbgQ51BzN5X",
+   "category": "comedy",
+   "likes": 9000,
+   "comments": 220,
+   "publishedAt": "2026-08-01T16:26:59Z",
+   "creatorName": "Robin Hossain",
+   "username": "robin__inst"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DF9vjnfvBO1/",
+   "code": "DF9vjnfvBO1",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 480,
+   "publishedAt": "2025-02-12T07:40:24Z",
+   "creatorName": "Faltu Comedy",
+   "username": "faltu__comedy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZoU0Owz_L4/",
+   "code": "DZoU0Owz_L4",
+   "category": "comedy",
+   "likes": 150000,
+   "comments": 950,
+   "publishedAt": "2026-06-16T02:30:21Z",
+   "creatorName": "𝐀𝐲𝐞𝐬𝐡𝐚 𝐁𝐡𝐚𝐭𝐭𝐚𝐜𝐡𝐚𝐫𝐲𝐚 🧿",
+   "username": "ayesha_thesmileygirl"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DY3zPvXJxLd/",
+   "code": "DY3zPvXJxLd",
+   "category": "comedy",
+   "likes": 28000,
+   "comments": 340,
+   "publishedAt": "2026-05-28T06:16:23Z",
+   "creatorName": "Santu Das",
+   "username": "santudas_210"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLUcm3EyfIs/",
+   "code": "DLUcm3EyfIs",
+   "category": "comedy",
+   "likes": 11000,
+   "comments": 280,
+   "publishedAt": "2025-06-25T09:57:47Z",
+   "creatorName": "Keshab Dey",
+   "username": "imkeshabdey"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJs0yPRBzuo/",
+   "code": "DJs0yPRBzuo",
+   "category": "comedy",
+   "likes": 98000,
+   "comments": 750,
+   "publishedAt": "2025-05-16T04:35:01Z",
+   "creatorName": "Alokananda Guha",
+   "username": "alokananda_guha_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhBAOVmgXjU/",
+   "code": "DhBAOVmgXjU",
+   "category": "music",
+   "likes": 3600,
+   "comments": 67,
+   "publishedAt": "2026-12-16T16:15:38Z",
+   "creatorName": "Poushali Kar",
+   "username": "pousha.li"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZU2BLjz5PV/",
+   "code": "DZU2BLjz5PV",
+   "category": "dance",
+   "likes": 150000,
+   "comments": 1100,
+   "publishedAt": "2026-06-08T12:58:49Z",
+   "creatorName": "Manoj Moses",
+   "username": "manoj__moses"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJnnTe7TNa2/",
+   "code": "DJnnTe7TNa2",
+   "category": "dance",
+   "likes": 23000,
+   "comments": 140,
+   "publishedAt": "2025-05-14T04:01:17Z",
+   "creatorName": "Manichandra",
+   "username": "manichandra_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DdG2Y4wTJat/",
+   "code": "DdG2Y4wTJat",
+   "category": "dance",
+   "likes": 26000,
+   "comments": 210,
+   "publishedAt": "2026-09-10T12:37:26Z",
+   "creatorName": "ATTACK SATHISH",
+   "username": "mr_attack_s"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZub1ROPcef/",
+   "code": "DZub1ROPcef",
+   "category": "dance",
+   "likes": 290000,
+   "comments": 340,
+   "publishedAt": "2026-06-18T11:30:07Z",
+   "creatorName": "Roshan A",
+   "username": "roshan_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKwnCWHzViF/",
+   "code": "DKwnCWHzViF",
+   "category": "dance",
+   "likes": 52000,
+   "comments": 160,
+   "publishedAt": "2025-06-11T11:54:01Z",
+   "creatorName": "Haripriya Isai",
+   "username": "haripriyaa_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DYPU-JPhbu0/",
+   "code": "DYPU-JPhbu0",
+   "category": "wedding",
+   "likes": 200000,
+   "comments": 510,
+   "publishedAt": "2026-05-12T13:00:00Z",
+   "creatorName": "Karthik Deva | Wedding Dance & DJ",
+   "username": "karthik_abcd"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIllByrS9Fb/",
+   "code": "DIllByrS9Fb",
+   "category": "tamil-dance",
+   "likes": 38000,
+   "comments": 160,
+   "publishedAt": "2025-04-18T12:05:05Z",
+   "creatorName": "krishnashilpa.k",
+   "username": "___chippu___chippy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKzBMs-p1MS/",
+   "code": "DKzBMs-p1MS",
+   "category": "dance",
+   "likes": 16000,
+   "comments": 260,
+   "publishedAt": "2025-06-12T10:22:19Z",
+   "creatorName": "SURESH MAYA",
+   "username": "sureshmaya484"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHPw1WfS9NI/",
+   "code": "DHPw1WfS9NI",
+   "category": "tamil-dance",
+   "likes": 29000,
+   "comments": 35,
+   "publishedAt": "2025-03-16T04:11:23Z",
+   "creatorName": "Deva creations",
+   "username": "deva._.beatz_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMXsJuWsrvW/",
+   "code": "DMXsJuWsrvW",
+   "category": "dance",
+   "likes": 65000,
+   "comments": 280,
+   "publishedAt": "2025-07-21T12:41:37Z",
+   "creatorName": "Ranjithkumar",
+   "username": "ranjithjanu1"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLM8uoYSkZa/",
+   "code": "DLM8uoYSkZa",
+   "category": "dance",
+   "likes": 33000,
+   "comments": 110,
+   "publishedAt": "2025-06-22T12:03:22Z",
+   "creatorName": "VICKY @ VIGNESHWAR",
+   "username": "the_vky_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dcn9LmwM1U2/",
+   "code": "Dcn9LmwM1U2",
+   "category": "tamil-dance",
+   "likes": 4900,
+   "comments": 150,
+   "publishedAt": "2026-08-29T12:40:57Z",
+   "creatorName": "sumiya ma",
+   "username": "mr_jollu_official__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DX1eIsKoW0U/",
+   "code": "DX1eIsKoW0U",
+   "category": "telugu-dance",
+   "likes": 15000,
+   "comments": 110,
+   "publishedAt": "2026-05-02T12:06:59Z",
+   "creatorName": "Shivani Gosula",
+   "username": "shivanigiggles"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGk8ywTvZFt/",
+   "code": "DGk8ywTvZFt",
+   "category": "telugu-dance",
+   "likes": 56000,
+   "comments": 290,
+   "publishedAt": "2025-02-27T13:10:27Z",
+   "creatorName": "Pavan pk",
+   "username": "demon_pavan"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DL7cUl1p_ll/",
+   "code": "DL7cUl1p_ll",
+   "category": "telugu-dance",
+   "likes": 140000,
+   "comments": 780,
+   "publishedAt": "2025-07-10T13:24:27Z",
+   "creatorName": "Alekhya Harika",
+   "username": "alekhyaharika_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKqb6_dz1Pz/",
+   "code": "DKqb6_dz1Pz",
+   "category": "telugu-dance",
+   "likes": 43000,
+   "comments": 220,
+   "publishedAt": "2025-06-09T02:22:23Z",
+   "creatorName": "Meera Parida",
+   "username": "meeraparida"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVoG1bIgQhz/",
+   "code": "DVoG1bIgQhz",
+   "category": "wedding",
+   "likes": 24000,
+   "comments": 17,
+   "publishedAt": "2026-03-08T14:29:36Z",
+   "creatorName": "Tejarani Simharaju",
+   "username": "tejaranisimharaju"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaDHmMnTT4K/",
+   "code": "DaDHmMnTT4K",
+   "category": "telugu-dance",
+   "likes": 10000,
+   "comments": 240,
+   "publishedAt": "2026-06-26T12:16:18Z",
+   "creatorName": "narsy Adhurs (ntr_fan)",
+   "username": "narsyadhurs_ntr_fan"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DItiUDRSlj8/",
+   "code": "DItiUDRSlj8",
+   "category": "telugu-dance",
+   "likes": 27000,
+   "comments": 62,
+   "publishedAt": "2025-04-21T14:11:59Z",
+   "creatorName": "Sweety AS",
+   "username": "kokila_sisters_99"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGdMiNoJ2-x/",
+   "code": "DGdMiNoJ2-x",
+   "category": "telugu-dance",
+   "likes": 32000,
+   "comments": 120,
+   "publishedAt": "2025-02-24T12:52:18Z",
+   "creatorName": "Srujana reddy",
+   "username": "srujana_reddy_18_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLScUBfSobb/",
+   "code": "DLScUBfSobb",
+   "category": "telugu-dance",
+   "likes": 24000,
+   "comments": 460,
+   "publishedAt": "2025-06-24T15:14:05Z",
+   "creatorName": "Teju",
+   "username": "tejasri._.prasad"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DL9tTuzvOdK/",
+   "code": "DL9tTuzvOdK",
+   "category": "telugu-dance",
+   "likes": 75000,
+   "comments": 140,
+   "publishedAt": "2025-07-11T10:35:53Z",
+   "creatorName": "Mehaboob Dil Se",
+   "username": "mehaboobdilse"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DF0JF5VSdjf/",
+   "code": "DF0JF5VSdjf",
+   "category": "telugu-dance",
+   "likes": 54000,
+   "comments": 930,
+   "publishedAt": "2025-02-08T14:18:32Z",
+   "creatorName": "Mani Muddu",
+   "username": "manimuddu_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJ-vBHFIChd/",
+   "code": "DJ-vBHFIChd",
+   "category": "telugu-dance",
+   "likes": 42000,
+   "comments": 200,
+   "publishedAt": "2025-05-23T03:01:55Z",
+   "creatorName": "boran_anuko_betey",
+   "username": "boran_anuko_betey"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DI2mZAfS8ys/",
+   "code": "DI2mZAfS8ys",
+   "category": "dance",
+   "likes": 81000,
+   "comments": 88,
+   "publishedAt": "2025-04-25T02:40:00Z",
+   "creatorName": "Madhuri Rathod",
+   "username": "madhuri_rathod8"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFK97oPzMze/",
+   "code": "DFK97oPzMze",
+   "category": "telugu-dance",
+   "likes": 43000,
+   "comments": 250,
+   "publishedAt": "2025-01-23T14:25:45Z",
+   "creatorName": "Geetika",
+   "username": "geetikaaitis"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMFaSyjpGY2/",
+   "code": "DMFaSyjpGY2",
+   "category": "telugu-dance",
+   "likes": 140000,
+   "comments": 260,
+   "publishedAt": "2025-07-14T10:18:49Z",
+   "creatorName": "Rithu_chowdary",
+   "username": "rithu_chowdhary"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJwQRUEzWSU/",
+   "code": "DJwQRUEzWSU",
+   "category": "telugu-dance",
+   "likes": 13000,
+   "comments": 200,
+   "publishedAt": "2025-05-17T12:04:39Z",
+   "creatorName": "MISS_SMITA321",
+   "username": "miss_smita321"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMntwh0SjAu/",
+   "code": "DMntwh0SjAu",
+   "category": "telugu-dance",
+   "likes": 71000,
+   "comments": 160,
+   "publishedAt": "2025-07-27T18:02:21Z",
+   "creatorName": "~Rams~",
+   "username": "ramya_.rayn"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKELGwcO_oQ/",
+   "code": "DKELGwcO_oQ",
+   "category": "dance",
+   "likes": 21000,
+   "comments": 52,
+   "publishedAt": "2025-05-25T05:51:17Z",
+   "creatorName": "Pooja Sri",
+   "username": "poojasri_adhambakam"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DX4eNCLT9uS/",
+   "code": "DX4eNCLT9uS",
+   "category": "telugu-dance",
+   "likes": 37000,
+   "comments": 130,
+   "publishedAt": "2026-05-03T15:58:42Z",
+   "creatorName": "Urmila",
+   "username": "___urmila____netha___"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJT4H5fJYYJ/",
+   "code": "DJT4H5fJYYJ",
+   "category": "telugu-dance",
+   "likes": 21000,
+   "comments": 290,
+   "publishedAt": "2025-05-06T11:33:53Z",
+   "creatorName": "Ammu Kethavath",
+   "username": "amulya_kethavath"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DL2L5KRB89e/",
+   "code": "DL2L5KRB89e",
+   "category": "telugu-dance",
+   "likes": 130000,
+   "comments": 720,
+   "publishedAt": "2025-07-08T12:23:35Z",
+   "creatorName": "Vishnu Priyaa Bhimeneni",
+   "username": "vishnupriyabhimeneni"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DK-yomSCoaW/",
+   "code": "DK-yomSCoaW",
+   "category": "telugu-dance",
+   "likes": 7500,
+   "comments": 100,
+   "publishedAt": "2025-06-17T00:06:36Z",
+   "creatorName": "Adhi Savara",
+   "username": "aadhisavara333"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGEkUFrziII/",
+   "code": "DGEkUFrziII",
+   "category": "wedding",
+   "likes": 64000,
+   "comments": 870,
+   "publishedAt": "2025-02-14T23:17:52Z",
+   "creatorName": "Shekar lovely boy",
+   "username": "shekar__lovely__boy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dcn0R_8Sy_h/",
+   "code": "Dcn0R_8Sy_h",
+   "category": "wedding",
+   "likes": 1200000,
+   "comments": 2900,
+   "publishedAt": "2026-08-29T11:25:46Z",
+   "creatorName": "Rishitha Perepally",
+   "username": "rishitha_goud99"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSCOb7KkaSN/",
+   "code": "DSCOb7KkaSN",
+   "category": "wedding",
+   "likes": 13000,
+   "comments": 100,
+   "publishedAt": "2025-12-09T07:45:46Z",
+   "creatorName": "Rohini",
+   "username": "actressrohini"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSVIlptk09R/",
+   "code": "DSVIlptk09R",
+   "category": "telugu-dance",
+   "likes": 25000,
+   "comments": 300,
+   "publishedAt": "2025-12-16T16:12:38Z",
+   "creatorName": "Pooja Meaw",
+   "username": "poojameaw__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNQNP1cSG6v/",
+   "code": "DNQNP1cSG6v",
+   "category": "dance",
+   "likes": 8000,
+   "comments": 220,
+   "publishedAt": "2025-08-12T11:29:15Z",
+   "creatorName": "Selva.t",
+   "username": "selvadancer.official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DGe4_LZzpbf/",
+   "code": "DGe4_LZzpbf",
+   "category": "tamil-dance",
+   "likes": 6000,
+   "comments": 32,
+   "publishedAt": "2025-02-25T04:50:13Z",
+   "creatorName": "Vinoth Viswam",
+   "username": "vnoth_00"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DP6QTKuklMI/",
+   "code": "DP6QTKuklMI",
+   "category": "dance",
+   "likes": 230000,
+   "comments": 3000,
+   "publishedAt": "2025-10-17T12:29:12Z",
+   "creatorName": "Amrithambika G L",
+   "username": "passionatedancer22"
+  },
+  {
+   "url": "https://www.instagram.com/reel/De4Zl1ZvrU2/",
+   "code": "De4Zl1ZvrU2",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 260,
+   "publishedAt": "2026-10-24T15:02:36Z",
+   "creatorName": "Akhil Santhosh",
+   "username": "akhisantho"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DUpfpUyE7Xv/",
+   "code": "DUpfpUyE7Xv",
+   "category": "dance",
+   "likes": 1600,
+   "comments": 26,
+   "publishedAt": "2026-02-12T06:54:49Z",
+   "creatorName": "Kirthika",
+   "username": "notkirthikaa"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DeJ-dl1P5HL/",
+   "code": "DeJ-dl1P5HL",
+   "category": "dance",
+   "likes": 3300,
+   "comments": 160,
+   "publishedAt": "2026-10-06T14:17:25Z",
+   "creatorName": "Akhil",
+   "username": "__mr_akhil__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DecFQL6tNq5/",
+   "code": "DecFQL6tNq5",
+   "category": "dance",
+   "likes": 10000,
+   "comments": 140,
+   "publishedAt": "2026-10-13T15:02:09Z",
+   "creatorName": "Aksharaa",
+   "username": "akkshharraa"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLmUhNToj7l/",
+   "code": "DLmUhNToj7l",
+   "category": "tamil-dance",
+   "likes": 100000,
+   "comments": 2700,
+   "publishedAt": "2025-07-02T08:30:00Z",
+   "creatorName": "Ramana Balaji",
+   "username": "ramana_balaji"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTILs9Fkkjc/",
+   "code": "DTILs9Fkkjc",
+   "category": "dance",
+   "likes": 24000,
+   "comments": 74,
+   "publishedAt": "2026-01-05T11:51:29Z",
+   "creatorName": "selva 05",
+   "username": "selva_051"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJB3T7OPQQI/",
+   "code": "DJB3T7OPQQI",
+   "category": "dance",
+   "likes": 4200,
+   "comments": 51,
+   "publishedAt": "2025-04-29T11:46:04Z",
+   "creatorName": "Priyaa Simmi",
+   "username": "priyaasimmi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXapMnQDVzQ/",
+   "code": "DXapMnQDVzQ",
+   "category": "dance",
+   "likes": 15000,
+   "comments": 150,
+   "publishedAt": "2026-04-22T01:58:17Z",
+   "creatorName": "Aathira Krishna TR",
+   "username": "_aathira.krishna"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHi4HGSMmNW/",
+   "code": "DHi4HGSMmNW",
+   "category": "telugu-dance",
+   "likes": 3700,
+   "comments": 19,
+   "publishedAt": "2025-03-23T14:23:45Z",
+   "creatorName": "Sahasra reddy",
+   "username": "sahasra_reddie03"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfcIe-8v9Lq/",
+   "code": "DfcIe-8v9Lq",
+   "category": "dance",
+   "likes": 1500,
+   "comments": 34,
+   "publishedAt": "2026-11-07T12:01:41Z",
+   "creatorName": "Anjaly Joseph",
+   "username": "anjaly_joseph._"
   }
  ]
 }
