@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T18:14:57Z",
- "source": "nts>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +79IG marathi/south/bengali-fashion/memes gate likes>=1500 comments>=4 where metrics exist | 2026-12-29 overnight W1 north IG likes>=10000 comments>=20 +71 | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +33",
+ "harvestedAt": "2026-12-29T18:17:52Z",
+ "source": "223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +79IG marathi/south/bengali-fashion/memes gate likes>=1500 comments>=4 where metrics exist | 2026-12-29 overnight W1 north IG likes>=10000 comments>=20 +71 | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +33 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +31",
  "reels": [
   {
    "url": "https://www.instagram.com/reel/DhVcUo2goKW/",
@@ -162224,6 +162224,316 @@
    "publishedAt": "2025-12-23T12:11:06Z",
    "creatorName": "Naved Khan",
    "username": "rjnaved"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DM2B1B9vA40/",
+   "code": "DM2B1B9vA40",
+   "category": "punjabi-dance",
+   "likes": 17000,
+   "comments": 310,
+   "publishedAt": "2025-08-02T07:28:28Z",
+   "creatorName": "RAHUL SHARMA",
+   "username": "rahulsharma777"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKHeWvGJAe_/",
+   "code": "DKHeWvGJAe_",
+   "category": "punjabi-dance",
+   "likes": 650000,
+   "comments": 1400,
+   "publishedAt": "2025-05-26T12:31:26Z",
+   "creatorName": "Devangshi Sen",
+   "username": "devangshisen"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIJXjXZBVbV/",
+   "code": "DIJXjXZBVbV",
+   "category": "punjabi-dance",
+   "likes": 24000,
+   "comments": 380,
+   "publishedAt": "2025-04-07T13:06:48Z",
+   "creatorName": "Manpreet singh",
+   "username": "bhatti.manpreet"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJ3dWFVoehh/",
+   "code": "DJ3dWFVoehh",
+   "category": "punjabi-dance",
+   "likes": 21000,
+   "comments": 46,
+   "publishedAt": "2025-05-20T07:12:57Z",
+   "creatorName": "Manav Chhabra",
+   "username": "mr.mnv"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFaR5xLvpn1/",
+   "code": "DFaR5xLvpn1",
+   "category": "punjabi-dance",
+   "likes": 65000,
+   "comments": 420,
+   "publishedAt": "2025-01-29T13:11:05Z",
+   "creatorName": "🔰ÑITĮŃ'Š WORLD®",
+   "username": "nitinbassi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DM4xzDFNeWp/",
+   "code": "DM4xzDFNeWp",
+   "category": "punjabi-dance",
+   "likes": 48000,
+   "comments": 190,
+   "publishedAt": "2025-08-03T09:08:57Z",
+   "creatorName": "N A V J O T ARYA",
+   "username": "iits_navi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIu4Xn9y0hY/",
+   "code": "DIu4Xn9y0hY",
+   "category": "punjabi-dance",
+   "likes": 24000,
+   "comments": 160,
+   "publishedAt": "2025-04-22T02:44:00Z",
+   "creatorName": "Vaishali choudhary",
+   "username": "vaishali_chaudhary_khutail"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DM0h1_DzsgH/",
+   "code": "DM0h1_DzsgH",
+   "category": "punjabi-dance",
+   "likes": 67000,
+   "comments": 250,
+   "publishedAt": "2025-08-01T17:28:54Z",
+   "creatorName": "Harjot Singh Narang",
+   "username": "nharjot"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSphwn_geAn/",
+   "code": "DSphwn_geAn",
+   "category": "punjabi-dance",
+   "likes": 61000,
+   "comments": 330,
+   "publishedAt": "2025-12-24T14:04:00Z",
+   "creatorName": "Muskaan Mk 👑",
+   "username": "musk_aanmk"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRSPzd2k4rB/",
+   "code": "DRSPzd2k4rB",
+   "category": "punjabi-dance",
+   "likes": 130000,
+   "comments": 580,
+   "publishedAt": "2025-11-20T16:33:18Z",
+   "creatorName": "Varun Mehra",
+   "username": "varun_mehra21"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJ822SyTRmj/",
+   "code": "DJ822SyTRmj",
+   "category": "punjabi-dance",
+   "likes": 20000,
+   "comments": 53,
+   "publishedAt": "2025-05-22T09:30:49Z",
+   "creatorName": "🥂",
+   "username": "parneet6_____"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DP_mR_9ATHt/",
+   "code": "DP_mR_9ATHt",
+   "category": "punjabi-dance",
+   "likes": 34000,
+   "comments": 170,
+   "publishedAt": "2025-10-19T14:14:38Z",
+   "creatorName": "Akshay Kumar",
+   "username": "akshay_kumar__0786"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJW03YJCIDk/",
+   "code": "DJW03YJCIDk",
+   "category": "punjabi-dance",
+   "likes": 13000,
+   "comments": null,
+   "publishedAt": "2025-05-07T15:04:12Z",
+   "creatorName": "OFFICIAL VASU",
+   "username": "official_vasu6958"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DQv9menEtwM/",
+   "code": "DQv9menEtwM",
+   "category": "punjabi-dance",
+   "likes": 84000,
+   "comments": 1700,
+   "publishedAt": "2025-11-07T09:00:57Z",
+   "creatorName": "Bsmnti",
+   "username": "baljinder.maan.52056"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSABw_vE_i_/",
+   "code": "DSABw_vE_i_",
+   "category": "punjabi-dance",
+   "likes": 24000,
+   "comments": 440,
+   "publishedAt": "2025-12-08T11:17:34Z",
+   "creatorName": "Monika Sharma (Head Co-ordinator APS)",
+   "username": "the.bhangra.lover"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHzs8qGTe1q/",
+   "code": "DHzs8qGTe1q",
+   "category": "punjabi-dance",
+   "likes": 28000,
+   "comments": 110,
+   "publishedAt": "2025-03-30T03:09:36Z",
+   "creatorName": "Userr Nandu",
+   "username": "_usernandu7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRwhuyYiXPR/",
+   "code": "DRwhuyYiXPR",
+   "category": "punjabi-dance",
+   "likes": 49000,
+   "comments": null,
+   "publishedAt": "2025-12-02T10:49:22Z",
+   "creatorName": "ਗਗਨ ਦੰਦੀਵਾਲ ❤️",
+   "username": "gaganpb31__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLtp4NwoYtm/",
+   "code": "DLtp4NwoYtm",
+   "category": "punjabi-dance",
+   "likes": 23000,
+   "comments": 120,
+   "publishedAt": "2025-07-05T04:53:27Z",
+   "creatorName": "Funboys DaNcA",
+   "username": "fun_boys21"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DJYMAstBKQz/",
+   "code": "DJYMAstBKQz",
+   "category": "punjabi-dance",
+   "likes": 53000,
+   "comments": 270,
+   "publishedAt": "2025-05-08T03:45:24Z",
+   "creatorName": "Ravinder Grewal",
+   "username": "ravindergrewalofficial"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMUE9vlSX_R/",
+   "code": "DMUE9vlSX_R",
+   "category": "punjabi-dance",
+   "likes": 86000,
+   "comments": 590,
+   "publishedAt": "2025-07-20T03:00:20Z",
+   "creatorName": "Priya Thakur | Fashion & Lifestyle",
+   "username": "priyathakur.in"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DHdgovVTXFF/",
+   "code": "DHdgovVTXFF",
+   "category": "punjabi-dance",
+   "likes": 17000,
+   "comments": 53,
+   "publishedAt": "2025-03-21T12:22:37Z",
+   "creatorName": "Amit Kumar",
+   "username": "amitkumar35_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DULNQw8DwnR/",
+   "code": "DULNQw8DwnR",
+   "category": "punjabi-dance",
+   "likes": 57000,
+   "comments": 760,
+   "publishedAt": "2026-01-31T12:30:45Z",
+   "creatorName": "Ed People",
+   "username": "ed.people"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTLtUSBkw30/",
+   "code": "DTLtUSBkw30",
+   "category": "punjabi-dance",
+   "likes": 51000,
+   "comments": 360,
+   "publishedAt": "2026-01-06T20:40:04Z",
+   "creatorName": "Ansh Kukreja",
+   "username": "anshkukreja_01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTwavd4E9aI/",
+   "code": "DTwavd4E9aI",
+   "category": "punjabi-dance",
+   "likes": 16000,
+   "comments": 68,
+   "publishedAt": "2026-01-21T02:48:44Z",
+   "creatorName": "Vikalp Mehta",
+   "username": "vikalp_mehta"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DX-t6ePKYyz/",
+   "code": "DX-t6ePKYyz",
+   "category": "punjabi-dance",
+   "likes": 25000,
+   "comments": 590,
+   "publishedAt": "2026-05-06T02:12:43Z",
+   "creatorName": "Korbin Miles",
+   "username": "korbinmiles"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTIf_8Fj8Q1/",
+   "code": "DTIf_8Fj8Q1",
+   "category": "punjabi-dance",
+   "likes": 80000,
+   "comments": 250,
+   "publishedAt": "2026-01-05T14:45:34Z",
+   "creatorName": "Tanya Meerchandani",
+   "username": "tmeerchandanii._"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DLHYxEQv10g/",
+   "code": "DLHYxEQv10g",
+   "category": "food",
+   "likes": 11000,
+   "comments": 71,
+   "publishedAt": "2025-06-20T08:12:24Z",
+   "creatorName": "Mohd Fazal",
+   "username": "non_veg_lovers"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DIf6xOlz4m0/",
+   "code": "DIf6xOlz4m0",
+   "category": "food",
+   "likes": 52000,
+   "comments": 290,
+   "publishedAt": "2025-04-16T07:19:22Z",
+   "creatorName": "CCW Balaji Bites",
+   "username": "ccw_balajibites"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DOxabGoEvlp/",
+   "code": "DOxabGoEvlp",
+   "category": "food",
+   "likes": 600000,
+   "comments": 9000,
+   "publishedAt": "2025-09-19T05:29:05Z",
+   "creatorName": "Herry Paliwal | Delhi food blogger",
+   "username": "thefoodiedhaba"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DN-hKO_gVKG/",
+   "code": "DN-hKO_gVKG",
+   "category": "food",
+   "likes": 140000,
+   "comments": 710,
+   "publishedAt": "2025-08-30T11:06:11Z",
+   "creatorName": "Momo Ethics",
+   "username": "creating.forus"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DOSu9sqkjuH/",
+   "code": "DOSu9sqkjuH",
+   "category": "food",
+   "likes": 65000,
+   "comments": 110,
+   "publishedAt": "2025-09-07T07:33:03Z",
+   "creatorName": "DforDELHI",
+   "username": "dfordelhi"
   }
  ]
 }
