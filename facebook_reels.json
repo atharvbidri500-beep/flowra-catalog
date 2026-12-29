@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T22:55:30.124225Z",
- "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes",
+ "harvestedAt": "2026-12-29T23:31:53Z",
+ "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes | 2026-12-30 04:52 IST scrape-engine2 +156 ({'instagram': 63, 'facebook': 2, 'youtube': 51, 'x': 5, 'tiktok': 7, 'snapchat': 7, 'linkedin': 15, 'reddit': 6}) gate likes>=1500 comments>=4 where metrics exist",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1861646211679896/",
@@ -56941,6 +56941,26 @@
    "publishedAt": "2026-12-21T09:58:34Z",
    "creatorName": "Shridevi Sonawane",
    "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2871203609940271/",
+   "code": "2871203609940271",
+   "category": "family",
+   "likes": 2144,
+   "comments": 201,
+   "publishedAt": "2026-11-25T07:28:43",
+   "creatorName": "We the mums",
+   "username": "wethemums"
+  },
+  {
+   "url": "https://www.facebook.com/reel/1655873276037859/",
+   "code": "1655873276037859",
+   "category": "food",
+   "likes": 12564,
+   "comments": 149,
+   "publishedAt": "2026-11-01T11:18:59",
+   "creatorName": "Mirsdairyfree",
+   "username": "Mirsdairyfree"
   }
  ]
 }
