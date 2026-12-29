@@ -1,5 +1,5 @@
 {
- "harvestedAt": "2026-12-29T18:17:55Z",
+ "harvestedAt": "2026-12-29T18:28:50Z",
  "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23",
  "reels": [
   {
@@ -51380,6 +51380,436 @@
    "comments": 61,
    "publishedAt": "2026-04-16T05:30:55Z",
    "creatorName": "NH Studioz",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1675013267186309/",
+   "code": "1675013267186309",
+   "category": "rajasthani",
+   "likes": 15000,
+   "comments": 42,
+   "publishedAt": "2026-04-02T13:45:01Z",
+   "creatorName": "Ruby Gour Rajasthani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1791790268506389/",
+   "code": "1791790268506389",
+   "category": "rajasthani",
+   "likes": 14000,
+   "comments": 29,
+   "publishedAt": "2026-09-14T02:29:01Z",
+   "creatorName": "Deepak Rajasthani comedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/936117085822971/",
+   "code": "936117085822971",
+   "category": "rajasthani",
+   "likes": 14000,
+   "comments": 39,
+   "publishedAt": "2026-03-26T14:23:01Z",
+   "creatorName": "Lkd rajsthani comedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2390511091452524/",
+   "code": "2390511091452524",
+   "category": "rajasthani",
+   "likes": 15000,
+   "comments": 170,
+   "publishedAt": "2026-03-23T07:17:59Z",
+   "creatorName": "Niilam Paanchal",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3795642853900588/",
+   "code": "3795642853900588",
+   "category": "regional",
+   "likes": 11000,
+   "comments": 12,
+   "publishedAt": "2025-12-15T01:46:06Z",
+   "creatorName": "Ratan Barwal",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1453341697009016/",
+   "code": "1453341697009016",
+   "category": "comedy",
+   "likes": 4300,
+   "comments": 17,
+   "publishedAt": "2026-11-21T12:11:58Z",
+   "creatorName": "Neha Yadav",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/604392112175778/",
+   "code": "604392112175778",
+   "category": "rajasthani",
+   "likes": 67000,
+   "comments": 11,
+   "publishedAt": "2025-01-26T11:43:40Z",
+   "creatorName": "Nimbaram choudhary",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1410349701176606/",
+   "code": "1410349701176606",
+   "category": "rajasthani",
+   "likes": 8800,
+   "comments": 51,
+   "publishedAt": "2026-11-30T16:42:28Z",
+   "creatorName": "The Agent Team",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1818244622871714/",
+   "code": "1818244622871714",
+   "category": "dance",
+   "likes": 4000,
+   "comments": 100,
+   "publishedAt": "2026-08-26T16:35:19Z",
+   "creatorName": "Prachi Nandanwar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4603819126572364/",
+   "code": "4603819126572364",
+   "category": "dance",
+   "likes": 47000,
+   "comments": 260,
+   "publishedAt": "2026-12-01T04:23:55Z",
+   "creatorName": "miss.queen94",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/26013623864916292/",
+   "code": "26013623864916292",
+   "category": "dance",
+   "likes": 13000,
+   "comments": 47,
+   "publishedAt": "2026-02-01T15:32:57Z",
+   "creatorName": "Vikalp Mehta",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1089285517506730/",
+   "code": "1089285517506730",
+   "category": "bhojpuri",
+   "likes": 6800,
+   "comments": 73,
+   "publishedAt": "2026-12-18T11:56:35Z",
+   "creatorName": "Naina Buxar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/986440754295592/",
+   "code": "986440754295592",
+   "category": "dance",
+   "likes": 2200,
+   "comments": 90,
+   "publishedAt": "2026-06-22T08:48:14Z",
+   "creatorName": "Priya Golani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/774196195413364/",
+   "code": "774196195413364",
+   "category": "dance",
+   "likes": 42000,
+   "comments": 440,
+   "publishedAt": "2025-09-24T14:49:25Z",
+   "creatorName": "Poonam",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1900648950581682/",
+   "code": "1900648950581682",
+   "category": "dance",
+   "likes": 5100,
+   "comments": 51,
+   "publishedAt": "2026-05-17T16:08:29Z",
+   "creatorName": "Sana Sultan Khan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1106581781816837/",
+   "code": "1106581781816837",
+   "category": "dance",
+   "likes": 62000,
+   "comments": 670,
+   "publishedAt": "2026-09-26T06:01:03Z",
+   "creatorName": "GDP group",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1293382766016006/",
+   "code": "1293382766016006",
+   "category": "bhojpuri",
+   "likes": 3200,
+   "comments": 39,
+   "publishedAt": "2026-06-28T14:31:54Z",
+   "creatorName": "Er Gehana Vasisth",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1110673221445674/",
+   "code": "1110673221445674",
+   "category": "dance",
+   "likes": 1700,
+   "comments": 14,
+   "publishedAt": "2026-10-21T12:38:45Z",
+   "creatorName": "Snehayadav504",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1499953965434519/",
+   "code": "1499953965434519",
+   "category": "dance",
+   "likes": 5500,
+   "comments": 140,
+   "publishedAt": "2026-12-02T02:03:40Z",
+   "creatorName": "Sonika maurya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2071282226880718/",
+   "code": "2071282226880718",
+   "category": "dance",
+   "likes": 2300,
+   "comments": 20,
+   "publishedAt": "2026-12-28T13:07:44Z",
+   "creatorName": "Viral Mahi Singh",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1301619278178140/",
+   "code": "1301619278178140",
+   "category": "bhojpuri",
+   "likes": 6200,
+   "comments": 94,
+   "publishedAt": "2026-05-25T11:48:03Z",
+   "creatorName": "Mona Lisa",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1378120554278850/",
+   "code": "1378120554278850",
+   "category": "family",
+   "likes": 20000,
+   "comments": 430,
+   "publishedAt": "2026-08-05T19:05:06Z",
+   "creatorName": "Tamera Mowry",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1581957423448487/",
+   "code": "1581957423448487",
+   "category": "comedy",
+   "likes": 34000,
+   "comments": 190,
+   "publishedAt": "2026-08-10T14:30:58Z",
+   "creatorName": "Kristen Hanby",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/914268651433915/",
+   "code": "914268651433915",
+   "category": "family",
+   "likes": 120000,
+   "comments": 330,
+   "publishedAt": "2026-04-18T20:54:13Z",
+   "creatorName": "يحيى الزعبي yahea alzo3bi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2785578071842407/",
+   "code": "2785578071842407",
+   "category": "family",
+   "likes": 17000,
+   "comments": 270,
+   "publishedAt": "2026-08-02T08:58:24Z",
+   "creatorName": "Bennyomoedo Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/998448176041470/",
+   "code": "998448176041470",
+   "category": "comedy",
+   "likes": 11000,
+   "comments": 110,
+   "publishedAt": "2026-04-30T18:31:50Z",
+   "creatorName": "KrysandKareem",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1610923197067167/",
+   "code": "1610923197067167",
+   "category": "comedy",
+   "likes": 3800,
+   "comments": 26,
+   "publishedAt": "2026-08-31T20:00:19Z",
+   "creatorName": "Joe Mele",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1169141948793451/",
+   "code": "1169141948793451",
+   "category": "comedy",
+   "likes": 11000,
+   "comments": 20,
+   "publishedAt": "2026-11-14T04:06:09Z",
+   "creatorName": "TwinKle Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1748979373109911/",
+   "code": "1748979373109911",
+   "category": "comedy",
+   "likes": 35000,
+   "comments": 300,
+   "publishedAt": "2026-07-28T22:41:22Z",
+   "creatorName": "MOONTELLTHAT",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1137319728907356/",
+   "code": "1137319728907356",
+   "category": "family",
+   "likes": 26000,
+   "comments": 240,
+   "publishedAt": "2026-11-27T01:46:55Z",
+   "creatorName": "Jeraldine Jeronimo and Jorjette",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1015661648255493/",
+   "code": "1015661648255493",
+   "category": "comedy",
+   "likes": 25000,
+   "comments": 340,
+   "publishedAt": "2026-11-23T20:33:50Z",
+   "creatorName": "Safier Universe",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3675645712573411/",
+   "code": "3675645712573411",
+   "category": "family",
+   "likes": 7600,
+   "comments": 170,
+   "publishedAt": "2026-07-29T07:21:57Z",
+   "creatorName": "The Hundt Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1856887352180562/",
+   "code": "1856887352180562",
+   "category": "family",
+   "likes": 18000,
+   "comments": 80,
+   "publishedAt": "2026-11-27T12:28:30Z",
+   "creatorName": "Kaelenzxs",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1645591303197509/",
+   "code": "1645591303197509",
+   "category": "family",
+   "likes": 33000,
+   "comments": 230,
+   "publishedAt": "2026-06-19T03:18:30Z",
+   "creatorName": "Maiya loek",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3163621377176525/",
+   "code": "3163621377176525",
+   "category": "family",
+   "likes": 48000,
+   "comments": 280,
+   "publishedAt": "2026-08-29T02:27:35Z",
+   "creatorName": "The Verse Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1168372482656444/",
+   "code": "1168372482656444",
+   "category": "food",
+   "likes": 1800,
+   "comments": 11,
+   "publishedAt": "2026-12-27T18:34:38Z",
+   "creatorName": "Achayan Army Family",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3618845134949253/",
+   "code": "3618845134949253",
+   "category": "family",
+   "likes": 29000,
+   "comments": 870,
+   "publishedAt": "2026-11-02T15:48:13Z",
+   "creatorName": "Devale Ellis",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2010904446443264/",
+   "code": "2010904446443264",
+   "category": "family",
+   "likes": 18000,
+   "comments": 680,
+   "publishedAt": "2026-03-11T18:27:55Z",
+   "creatorName": "Austin Miles Geter",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1832362994037889/",
+   "code": "1832362994037889",
+   "category": "family",
+   "likes": 170000,
+   "comments": 780,
+   "publishedAt": "2025-11-10T23:07:53Z",
+   "creatorName": "ScarlettandTiania",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1784545706184815/",
+   "code": "1784545706184815",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Roger Williams Park Zoo",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2637471143388920/",
+   "code": "2637471143388920",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Coyote Peterson",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1318620553317569/",
+   "code": "1318620553317569",
+   "category": "dance",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "BotangRecords",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1404380177932868/",
+   "code": "1404380177932868",
+   "category": "food",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "QueenLakwatsera",
    "username": null
   }
  ]
