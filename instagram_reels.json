@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-29T18:13:55Z",
- "source": "'linkedin': 10, 'threads': 1, 'youtube': 64}) gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +79IG marathi/south/bengali-fashion/memes gate likes>=1500 comments>=4 where metrics exist | 2026-12-29 overnight W1 north IG likes>=10000 comments>=20 +71",
+ "harvestedAt": "2026-12-29T18:14:57Z",
+ "source": "nts>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +79IG marathi/south/bengali-fashion/memes gate likes>=1500 comments>=4 where metrics exist | 2026-12-29 overnight W1 north IG likes>=10000 comments>=20 +71 | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +33",
  "reels": [
   {
    "url": "https://www.instagram.com/reel/DhVcUo2goKW/",
@@ -161894,6 +161894,336 @@
    "publishedAt": "2026-01-24T15:00:37Z",
    "creatorName": "Balu Choudhary comedian",
    "username": "balu_choudhary002"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMLSYSgzZqo/",
+   "code": "DMLSYSgzZqo",
+   "category": "bhojpuri",
+   "likes": 67000,
+   "comments": 260,
+   "publishedAt": "2025-07-16T17:04:06Z",
+   "creatorName": "Yash Tiwari",
+   "username": "yash.tiwariiiii"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRcesrSiV8I/",
+   "code": "DRcesrSiV8I",
+   "category": "bhojpuri",
+   "likes": 21000,
+   "comments": 89,
+   "publishedAt": "2025-11-24T16:01:51Z",
+   "creatorName": "Aayushmaan Thakur",
+   "username": "the_aayushman_thakur"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DFVHT81qbEw/",
+   "code": "DFVHT81qbEw",
+   "category": "bhojpuri",
+   "likes": 11000,
+   "comments": 62,
+   "publishedAt": "2025-01-27T13:00:42Z",
+   "creatorName": "AKSHITA VATSAYAN",
+   "username": "akshitavatsayan"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTo61MKkVNt/",
+   "code": "DTo61MKkVNt",
+   "category": "bhojpuri",
+   "likes": 26000,
+   "comments": 240,
+   "publishedAt": "2026-01-18T04:59:16Z",
+   "creatorName": "dhanrajtanwar",
+   "username": "azad_prinda__007"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DXbxsYTBvj1/",
+   "code": "DXbxsYTBvj1",
+   "category": "bhojpuri",
+   "likes": 14000,
+   "comments": 210,
+   "publishedAt": "2026-04-22T12:30:13Z",
+   "creatorName": "Akash patel",
+   "username": "akash_vlogs.01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbVIzbrhccB/",
+   "code": "DbVIzbrhccB",
+   "category": "bhojpuri",
+   "likes": 11000,
+   "comments": 93,
+   "publishedAt": "2026-07-28T08:45:34Z",
+   "creatorName": "Neha Rana",
+   "username": "hyeneharana"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTk0aJrE8lX/",
+   "code": "DTk0aJrE8lX",
+   "category": "bhojpuri",
+   "likes": 79000,
+   "comments": 430,
+   "publishedAt": "2026-01-16T14:44:50Z",
+   "creatorName": "Nitish Kumar",
+   "username": "baburao_n_k"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DUNtOgbktGP/",
+   "code": "DUNtOgbktGP",
+   "category": "bhojpuri",
+   "likes": 20000,
+   "comments": 130,
+   "publishedAt": "2026-02-01T11:48:59Z",
+   "creatorName": "Sunil Vishwakrma",
+   "username": "sunil_vishwa47"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DENFX5kzuKv/",
+   "code": "DENFX5kzuKv",
+   "category": "bhojpuri",
+   "likes": 240000,
+   "comments": 1800,
+   "publishedAt": "2024-12-30T13:38:08Z",
+   "creatorName": "Anupam Raj",
+   "username": "the_anupamtejash_72"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMAOe8bsUlR/",
+   "code": "DMAOe8bsUlR",
+   "category": "bhojpuri",
+   "likes": 100000,
+   "comments": 1100,
+   "publishedAt": "2025-07-12T10:00:37Z",
+   "creatorName": "Mohammad Zama | Comedy | Biking | Dance",
+   "username": "zamaanaa"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DbDoDoRpjE7/",
+   "code": "DbDoDoRpjE7",
+   "category": "bhojpuri",
+   "likes": 34000,
+   "comments": 1400,
+   "publishedAt": "2026-07-21T13:34:11Z",
+   "creatorName": "Your Adarsh Anand",
+   "username": "adarshanand111"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWLKWNWE37M/",
+   "code": "DWLKWNWE37M",
+   "category": "bhojpuri",
+   "likes": 230000,
+   "comments": 1300,
+   "publishedAt": "2026-03-22T05:08:28Z",
+   "creatorName": "Samar Singh",
+   "username": "samarsinghh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DKi8HRTo5ND/",
+   "code": "DKi8HRTo5ND",
+   "category": "bhojpuri",
+   "likes": 310000,
+   "comments": 6400,
+   "publishedAt": "2025-06-06T04:30:06Z",
+   "creatorName": "Saurabh Pandey",
+   "username": "saurabhinsync"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DEhuOXkNKc4/",
+   "code": "DEhuOXkNKc4",
+   "category": "bhojpuri",
+   "likes": 100000,
+   "comments": 500,
+   "publishedAt": "2025-01-07T13:59:33Z",
+   "creatorName": "Anupam Raj",
+   "username": "the_anupamtejash_72"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSM5RIMEvxh/",
+   "code": "DSM5RIMEvxh",
+   "category": "bhojpuri",
+   "likes": 10000,
+   "comments": 1700,
+   "publishedAt": "2025-12-13T11:11:11Z",
+   "creatorName": "Anshu Maddheshiya",
+   "username": "anshu.jack.01"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTjyuylD1kl/",
+   "code": "DTjyuylD1kl",
+   "category": "bhojpuri",
+   "likes": 18000,
+   "comments": 470,
+   "publishedAt": "2026-01-16T05:12:31Z",
+   "creatorName": "PIYUSH KANT | COMEDIAN",
+   "username": "pkcomedy_official_98"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaIZ8tBhBYO/",
+   "code": "DaIZ8tBhBYO",
+   "category": "bhojpuri",
+   "likes": 70000,
+   "comments": 160,
+   "publishedAt": "2026-06-28T13:32:35Z",
+   "creatorName": "Vikas Yadav",
+   "username": "vikasssx13"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSXD3Ptj0Ua/",
+   "code": "DSXD3Ptj0Ua",
+   "category": "bhojpuri",
+   "likes": 260000,
+   "comments": 19000,
+   "publishedAt": "2025-12-17T09:59:09Z",
+   "creatorName": "Aman Kumar",
+   "username": "heyaman.27"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DRUKwB8koCO/",
+   "code": "DRUKwB8koCO",
+   "category": "comedy",
+   "likes": 120000,
+   "comments": 620,
+   "publishedAt": "2025-11-21T10:27:31Z",
+   "creatorName": "Akash Singh",
+   "username": "akash_studio9"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNnapdOTNer/",
+   "code": "DNnapdOTNer",
+   "category": "comedy",
+   "likes": 200000,
+   "comments": 4200,
+   "publishedAt": "2025-08-21T11:48:16Z",
+   "creatorName": "Brijesh Shrivastav",
+   "username": "brijushrivastav"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMiXGQrNncH/",
+   "code": "DMiXGQrNncH",
+   "category": "comedy",
+   "likes": 51000,
+   "comments": 890,
+   "publishedAt": "2025-07-25T16:08:34Z",
+   "creatorName": "Zubair Sarookh",
+   "username": "zubairsarookh"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DNP18rOywsG/",
+   "code": "DNP18rOywsG",
+   "category": "comedy",
+   "likes": 71000,
+   "comments": 320,
+   "publishedAt": "2025-08-12T08:05:40Z",
+   "creatorName": "Sunny Aryaa",
+   "username": "tehelkaprank"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DOV2X-GDJfn/",
+   "code": "DOV2X-GDJfn",
+   "category": "comedy",
+   "likes": 370000,
+   "comments": 2200,
+   "publishedAt": "2025-09-08T12:37:02Z",
+   "creatorName": "Ashish Sharma",
+   "username": "rjashishsharma"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DQj_oU7gW9V/",
+   "code": "DQj_oU7gW9V",
+   "category": "comedy",
+   "likes": 990000,
+   "comments": 4400,
+   "publishedAt": "2025-11-02T17:26:50Z",
+   "creatorName": "Jaspreet Singh (दिल्ली आला)",
+   "username": "dilliaalaa"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSxaEsqEu6B/",
+   "code": "DSxaEsqEu6B",
+   "category": "comedy",
+   "likes": 50000,
+   "comments": 300,
+   "publishedAt": "2025-12-27T15:30:00Z",
+   "creatorName": "𝘈𝘴𝘩𝘸𝘢𝘯𝘪 𝘵𝘢𝘺𝘥𝘦🧿💗",
+   "username": "ashwaniprank.99"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DU8ItwKANJu/",
+   "code": "DU8ItwKANJu",
+   "category": "comedy",
+   "likes": 90000,
+   "comments": 570,
+   "publishedAt": "2026-02-19T12:35:39Z",
+   "creatorName": "❤️_Kesar_paswan_❤️",
+   "username": "kesar_paswan_444"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DMmmH1NyXrI/",
+   "code": "DMmmH1NyXrI",
+   "category": "comedy",
+   "likes": 310000,
+   "comments": 780,
+   "publishedAt": "2025-07-27T07:35:00Z",
+   "creatorName": "Sehatab ali",
+   "username": "shadabk011"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTC7BEQki8g/",
+   "code": "DTC7BEQki8g",
+   "category": "comedy",
+   "likes": 210000,
+   "comments": 680,
+   "publishedAt": "2026-01-03T10:45:00Z",
+   "creatorName": "𝗝𝗔𝗧𝗜𝗡",
+   "username": "me62ki.filam"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSXr4ErE4Rv/",
+   "code": "DSXr4ErE4Rv",
+   "category": "comedy",
+   "likes": 15000,
+   "comments": 220,
+   "publishedAt": "2025-12-17T15:47:23Z",
+   "creatorName": "Himanshu",
+   "username": "himanhuuuu026"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTrhz0-klQu/",
+   "code": "DTrhz0-klQu",
+   "category": "comedy",
+   "likes": 27000,
+   "comments": 150,
+   "publishedAt": "2026-01-19T05:14:32Z",
+   "creatorName": "Rajat Sood",
+   "username": "rajatsoodpomedy"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DTuV-bCEv-j/",
+   "code": "DTuV-bCEv-j",
+   "category": "comedy",
+   "likes": 41000,
+   "comments": 260,
+   "publishedAt": "2026-01-20T07:30:29Z",
+   "creatorName": "Sehatab ali",
+   "username": "shadabk011"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DaapUGipQRE/",
+   "code": "DaapUGipQRE",
+   "category": "comedy",
+   "likes": 120000,
+   "comments": 870,
+   "publishedAt": "2026-07-05T15:32:23Z",
+   "creatorName": "Amanjot Walia",
+   "username": "amanjotwalia__"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DSmvFUQkWlV/",
+   "code": "DSmvFUQkWlV",
+   "category": "comedy",
+   "likes": 49000,
+   "comments": 430,
+   "publishedAt": "2025-12-23T12:11:06Z",
+   "creatorName": "Naved Khan",
+   "username": "rjnaved"
   }
  ]
 }
