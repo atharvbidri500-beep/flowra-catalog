@@ -1,5 +1,5 @@
 {
- "harvestedAt": "2026-12-30T21:26:00+05:30",
+ "harvestedAt": "2026-12-30T21:28:00+05:30",
  "source": "mals/food | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation | 2026-12-30 13:22 IST scrape-engine2 +103 {'facebook': 25, 'instagram': 35, 'tiktok': 5, 'linkedin': 11, 'snapchat': 8, 'youtube': 19} gate likes>=1500 comments>=4 where visible | 2026-12-30 13:52 IST scrape-engine2 +22 {'instagram': 3, 'youtube': 8, 'tiktok': 1, 'snapchat': 1, 'linkedin': 4, 'reddit': 5} gate likes>=1500 comments>=4 where visible | 2026-12-30 14:22 IST scrape-engine2 +101 {'instagram': 14, 'facebook': 8, 'youtube': 32, 'x': 1, 'tiktok': 14, 'linkedin': 8, 'snapchat': 18, 'reddit': 6} gate likes>=1500 comments>=4 where visible; FB-regional 0, IG lanes low (index saturation), reddit direct blocked-policy, 429 x2 IG lanes | 2026-12-30 15:52 IST scrape-engine2 +121 {'facebook': 26, 'instagram': 39, 'tiktok': 10, 'linkedin': 12, 'snapchat': 1, 'x': 2, 'youtube': 31} gate likes>=1500 comments>=4 where visible; IG-punjabi-bengali 0 (403/429), reddit 0 (blocked), FB-hindi 1 IG-hindi 1 IG-marathi 3 (index saturation) | 2026-12-30 16:52 IST scrape-engine2 +90 {'instagram': 19, 'facebook': 4, 'youtube': 37, 'linkedin': 13, 'snapchat': 12, 'tiktok': 4, 'x': 1} gate likes>=1500 comments>=4 where visible; IG-marathi/punjabi-bengali/FB-hindi/reddit 0 (429/index saturation/reddit blocked-policy) | 2026-12-30 17:22 IST hourly +140 (IG 82 FB 33 social 25) gate likes>=1500 comments>=4; viraloutliers +0; FB 429 2nd wave, X/TikTok/Reddit 0 | 2026-12-30 17:59 IST scrape-engine2 +53 {'instagram': 7, 'youtube': 19, 'tiktok': 5, 'linkedin': 1, 'snapchat': 7, 'reddit': 14} gate likes>=1500 comments>=4 where shown; IG-hindi/marathi/FB both 0, X 0 (index saturation/dupes), 429 browser/IG several lanes, reddit RSS 404/429, X direct blocked-policy | 2026-12-30 18:22 IST scrape-engine2 +57 {'instagram': 19, 'facebook': 5, 'youtube': 14, 'tiktok': 1, 'snapchat': 7, 'linkedin': 4, 'reddit': 7} gate likes>=1500 comments>=4 where shown; IG marathi/tamil-telugu 0, X 0, search 429 all lanes end, reddit direct blocked-policy, index saturation | 2026-12-30 18:52 IST scrape-engine2 +92 {'instagram':32,'facebook':7,'youtube':12,'tiktok':8,'linkedin':10,'snapchat':4,'reddit':19} gate likes>=1500 comments>=4 where shown; X 0 (x.com policy-blocked, no status URLs in index), reddit direct policy-blocked (older viral only), 429 browser.open IG-global/tamil-telugu/FB lanes, index saturation IG/FB regional | 2026-12-30 19:22 IST hourly +98 (IG47 regional/global comedy-dance-cricket-fashion-animals-tech, FB35, social16 {'youtube': 9, 'linkedin': 7}; ViralOutliers +0 fetched12 dup/photo; X/TikTok/Snapchat/Reddit 0 new dup/AI-junk/geo) gate likes>=1500 comments>=4 where shown | 2026-12-30 20:22 IST scrape-engine2 +56 {'facebook': 3, 'instagram': 5, 'reddit': 8, 'tiktok': 4, 'snapchat': 9, 'linkedin': 5, 'threads': 2, 'youtube': 20} gate likes>=1500 comments>=4 where shown; IG marathi/FB hindi 0, X 0, 429 browser.open IG hindi/marathi/tamil-telugu/punjabi-bengali(partial blocked), index saturation/dupes | 2026-12-30 20:52 IST scrape-engine2 +89 {'facebook': 3, 'instagram': 21, 'reddit': 22, 'tiktok': 2, 'threads': 1, 'linkedin': 12, 'youtube': 28} gate likes>=1500 comments>=4 where shown; FB hindi 0 IG punjabi-bengali 0 (index saturation/dupes), X 0 Snapchat 0 dupes, 1 IG embed 403 stopped",
  "reels": [
   {
@@ -66470,6 +66470,316 @@
    "comments": 140,
    "publishedAt": "2026-12-29T12:40:16Z",
    "creatorName": "Peggy and Molly",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4631746727039611/",
+   "code": "4631746727039611",
+   "category": "travel",
+   "likes": 1700,
+   "comments": 27,
+   "publishedAt": "2026-12-29T13:40:15Z",
+   "creatorName": "Kajal Sharma",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1489747462651721/",
+   "code": "1489747462651721",
+   "category": "fitness",
+   "likes": 2200,
+   "comments": 15,
+   "publishedAt": "2026-12-25T10:40:04Z",
+   "creatorName": "fatfree_fitness",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1890602779037523/",
+   "code": "1890602779037523",
+   "category": "fitness",
+   "likes": 2400,
+   "comments": 80,
+   "publishedAt": "2026-12-26T12:45:12Z",
+   "creatorName": "Shredwithvk",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1523665853019723/",
+   "code": "1523665853019723",
+   "category": "gaming",
+   "likes": 2700,
+   "comments": 40,
+   "publishedAt": "2026-12-29T02:38:08Z",
+   "creatorName": "Aaniya Khan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1476341944109238/",
+   "code": "1476341944109238",
+   "category": "gaming",
+   "likes": 4500,
+   "comments": 21,
+   "publishedAt": "2026-12-24T01:30:21Z",
+   "creatorName": "Zx Fahim",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1909093586757301/",
+   "code": "1909093586757301",
+   "category": "gaming",
+   "likes": 1700,
+   "comments": 6,
+   "publishedAt": "2026-12-25T12:25:27Z",
+   "creatorName": "abhishek gamer boy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/971758339224903/",
+   "code": "971758339224903",
+   "category": "gaming",
+   "likes": 17000,
+   "comments": 120,
+   "publishedAt": "2026-12-28T08:31:49Z",
+   "creatorName": "Jawla Comedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1656232519015526/",
+   "code": "1656232519015526",
+   "category": "gaming",
+   "likes": 2800,
+   "comments": 16,
+   "publishedAt": "2026-12-22T03:56:19Z",
+   "creatorName": "DK Badshah YT",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1481198090268775/",
+   "code": "1481198090268775",
+   "category": "gaming",
+   "likes": 15000,
+   "comments": 290,
+   "publishedAt": "2026-12-27T05:16:04Z",
+   "creatorName": "Ankit Gmr",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1056660564119867/",
+   "code": "1056660564119867",
+   "category": "gaming",
+   "likes": 8000,
+   "comments": 14,
+   "publishedAt": "2026-12-26T00:34:13Z",
+   "creatorName": "Desi comedy gang 0.1",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1462806738987408/",
+   "code": "1462806738987408",
+   "category": "gaming",
+   "likes": 2200,
+   "comments": 45,
+   "publishedAt": "2026-12-30T00:50:47Z",
+   "creatorName": "Zelika",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2627833727726157/",
+   "code": "2627833727726157",
+   "category": "gaming",
+   "likes": 3300,
+   "comments": 300,
+   "publishedAt": "2026-12-30T15:22:35Z",
+   "creatorName": "Dinocornel",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2329649867579222/",
+   "code": "2329649867579222",
+   "category": "music",
+   "likes": 10000,
+   "comments": 280,
+   "publishedAt": "2026-12-28T05:20:03Z",
+   "creatorName": "Sonu Kakkar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1539563594899753/",
+   "code": "1539563594899753",
+   "category": "music",
+   "likes": 12000,
+   "comments": 75,
+   "publishedAt": "2026-12-23T15:51:49Z",
+   "creatorName": "Sneha Bhattacharya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1734910988041180/",
+   "code": "1734910988041180",
+   "category": "music",
+   "likes": 42000,
+   "comments": 180,
+   "publishedAt": "2026-12-21T06:38:54Z",
+   "creatorName": "Armaan Malik",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2596074914555114/",
+   "code": "2596074914555114",
+   "category": "music",
+   "likes": 9000,
+   "comments": 130,
+   "publishedAt": "2026-12-29T15:14:27Z",
+   "creatorName": "Hariharan A",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1917006969637280/",
+   "code": "1917006969637280",
+   "category": "music",
+   "likes": 3300,
+   "comments": 150,
+   "publishedAt": "2026-12-26T18:29:14Z",
+   "creatorName": "Sandeep Narayan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1621312960014753/",
+   "code": "1621312960014753",
+   "category": "music",
+   "likes": 4900,
+   "comments": 140,
+   "publishedAt": "2026-12-25T07:34:46Z",
+   "creatorName": "Gayatri Thakur",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2649641232140379/",
+   "code": "2649641232140379",
+   "category": "satisfying",
+   "likes": 4600,
+   "comments": 4,
+   "publishedAt": "2026-12-23T13:16:50Z",
+   "creatorName": "HaerteTest",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1422499633104375/",
+   "code": "1422499633104375",
+   "category": "satisfying",
+   "likes": 1500,
+   "comments": 9,
+   "publishedAt": "2026-12-22T14:26:34Z",
+   "creatorName": "How Ridiculous",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1747771136690126/",
+   "code": "1747771136690126",
+   "category": "satisfying",
+   "likes": 2700,
+   "comments": 9,
+   "publishedAt": "2026-12-26T20:00:51Z",
+   "creatorName": "Chris Ramsay",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1480016470916243/",
+   "code": "1480016470916243",
+   "category": "satisfying",
+   "likes": 8300,
+   "comments": 24,
+   "publishedAt": "2026-12-27T23:54:07Z",
+   "creatorName": "Diet Enak, Bahagia dan Menyenangkan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1166632399451321/",
+   "code": "1166632399451321",
+   "category": "village",
+   "likes": 2400,
+   "comments": 360,
+   "publishedAt": "2026-12-27T04:29:14Z",
+   "creatorName": "Sumila Devi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1978910190186878/",
+   "code": "1978910190186878",
+   "category": "village",
+   "likes": 2300,
+   "comments": 150,
+   "publishedAt": "2026-12-25T16:28:54Z",
+   "creatorName": "𝗩𝗮𝘀𝗮𝗻𝘁𝗵𝗮 𝗚𝗲𝗲𝘁𝗵𝗮𝗺",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1912593443455346/",
+   "code": "1912593443455346",
+   "category": "village",
+   "likes": 4800,
+   "comments": 97,
+   "publishedAt": "2026-12-20T11:29:36Z",
+   "creatorName": "Balka Suman",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1482577043944990/",
+   "code": "1482577043944990",
+   "category": "village",
+   "likes": 2100,
+   "comments": 37,
+   "publishedAt": "2026-12-29T14:08:59Z",
+   "creatorName": "Nasir Dhillon",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2235667887050235/",
+   "code": "2235667887050235",
+   "category": "village",
+   "likes": 3800,
+   "comments": 150,
+   "publishedAt": "2026-12-23T14:26:21Z",
+   "creatorName": "Laura Farms",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2187127692172834/",
+   "code": "2187127692172834",
+   "category": "village",
+   "likes": 15000,
+   "comments": 110,
+   "publishedAt": "2026-12-27T12:29:33Z",
+   "creatorName": "Ithappiris Dairy Farm",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1490116846617144/",
+   "code": "1490116846617144",
+   "category": "dance",
+   "likes": 3500,
+   "comments": 35,
+   "publishedAt": "2026-12-29T07:31:28Z",
+   "creatorName": "Nijana Bigi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2262715054283839/",
+   "code": "2262715054283839",
+   "category": "travel",
+   "likes": 25000,
+   "comments": 95,
+   "publishedAt": "2026-12-21T10:01:55Z",
+   "creatorName": "tripwithmp",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1867292604610787/",
+   "code": "1867292604610787",
+   "category": "travel",
+   "likes": 12000,
+   "comments": 38,
+   "publishedAt": "2026-12-21T04:38:57Z",
+   "creatorName": "Sunil Freaks",
    "username": null
   }
  ]
