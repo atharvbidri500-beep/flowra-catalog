@@ -1,5 +1,5 @@
 {
- "harvestedAt": "2026-12-30T20:52:00+05:30",
+ "harvestedAt": "2026-12-30T21:26:00+05:30",
  "source": "mals/food | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation | 2026-12-30 13:22 IST scrape-engine2 +103 {'facebook': 25, 'instagram': 35, 'tiktok': 5, 'linkedin': 11, 'snapchat': 8, 'youtube': 19} gate likes>=1500 comments>=4 where visible | 2026-12-30 13:52 IST scrape-engine2 +22 {'instagram': 3, 'youtube': 8, 'tiktok': 1, 'snapchat': 1, 'linkedin': 4, 'reddit': 5} gate likes>=1500 comments>=4 where visible | 2026-12-30 14:22 IST scrape-engine2 +101 {'instagram': 14, 'facebook': 8, 'youtube': 32, 'x': 1, 'tiktok': 14, 'linkedin': 8, 'snapchat': 18, 'reddit': 6} gate likes>=1500 comments>=4 where visible; FB-regional 0, IG lanes low (index saturation), reddit direct blocked-policy, 429 x2 IG lanes | 2026-12-30 15:52 IST scrape-engine2 +121 {'facebook': 26, 'instagram': 39, 'tiktok': 10, 'linkedin': 12, 'snapchat': 1, 'x': 2, 'youtube': 31} gate likes>=1500 comments>=4 where visible; IG-punjabi-bengali 0 (403/429), reddit 0 (blocked), FB-hindi 1 IG-hindi 1 IG-marathi 3 (index saturation) | 2026-12-30 16:52 IST scrape-engine2 +90 {'instagram': 19, 'facebook': 4, 'youtube': 37, 'linkedin': 13, 'snapchat': 12, 'tiktok': 4, 'x': 1} gate likes>=1500 comments>=4 where visible; IG-marathi/punjabi-bengali/FB-hindi/reddit 0 (429/index saturation/reddit blocked-policy) | 2026-12-30 17:22 IST hourly +140 (IG 82 FB 33 social 25) gate likes>=1500 comments>=4; viraloutliers +0; FB 429 2nd wave, X/TikTok/Reddit 0 | 2026-12-30 17:59 IST scrape-engine2 +53 {'instagram': 7, 'youtube': 19, 'tiktok': 5, 'linkedin': 1, 'snapchat': 7, 'reddit': 14} gate likes>=1500 comments>=4 where shown; IG-hindi/marathi/FB both 0, X 0 (index saturation/dupes), 429 browser/IG several lanes, reddit RSS 404/429, X direct blocked-policy | 2026-12-30 18:22 IST scrape-engine2 +57 {'instagram': 19, 'facebook': 5, 'youtube': 14, 'tiktok': 1, 'snapchat': 7, 'linkedin': 4, 'reddit': 7} gate likes>=1500 comments>=4 where shown; IG marathi/tamil-telugu 0, X 0, search 429 all lanes end, reddit direct blocked-policy, index saturation | 2026-12-30 18:52 IST scrape-engine2 +92 {'instagram':32,'facebook':7,'youtube':12,'tiktok':8,'linkedin':10,'snapchat':4,'reddit':19} gate likes>=1500 comments>=4 where shown; X 0 (x.com policy-blocked, no status URLs in index), reddit direct policy-blocked (older viral only), 429 browser.open IG-global/tamil-telugu/FB lanes, index saturation IG/FB regional | 2026-12-30 19:22 IST hourly +98 (IG47 regional/global comedy-dance-cricket-fashion-animals-tech, FB35, social16 {'youtube': 9, 'linkedin': 7}; ViralOutliers +0 fetched12 dup/photo; X/TikTok/Snapchat/Reddit 0 new dup/AI-junk/geo) gate likes>=1500 comments>=4 where shown | 2026-12-30 20:22 IST scrape-engine2 +56 {'facebook': 3, 'instagram': 5, 'reddit': 8, 'tiktok': 4, 'snapchat': 9, 'linkedin': 5, 'threads': 2, 'youtube': 20} gate likes>=1500 comments>=4 where shown; IG marathi/FB hindi 0, X 0, 429 browser.open IG hindi/marathi/tamil-telugu/punjabi-bengali(partial blocked), index saturation/dupes | 2026-12-30 20:52 IST scrape-engine2 +89 {'facebook': 3, 'instagram': 21, 'reddit': 22, 'tiktok': 2, 'threads': 1, 'linkedin': 12, 'youtube': 28} gate likes>=1500 comments>=4 where shown; FB hindi 0 IG punjabi-bengali 0 (index saturation/dupes), X 0 Snapchat 0 dupes, 1 IG embed 403 stopped",
  "reels": [
   {
@@ -66430,6 +66430,46 @@
    "comments": null,
    "publishedAt": null,
    "creatorName": null,
+   "username": null
+  },
+  {
+   "category": "regional",
+   "code": "2273963136851852",
+   "comments": 36,
+   "creatorName": "Sketchkarthik",
+   "likes": 4500,
+   "publishedAt": "2026-12-30T01:05:41Z",
+   "url": "https://www.facebook.com/reel/2273963136851852/",
+   "username": null
+  },
+  {
+   "category": "food",
+   "code": "1183929091014014",
+   "comments": 44,
+   "creatorName": "Migrationology",
+   "likes": 1800,
+   "publishedAt": "2026-12-30T10:12:38Z",
+   "url": "https://www.facebook.com/reel/1183929091014014/",
+   "username": null
+  },
+  {
+   "category": "food",
+   "code": "1914716999884969",
+   "comments": 57,
+   "creatorName": "Hmm",
+   "likes": 3100,
+   "publishedAt": "2026-12-30T06:20:23Z",
+   "url": "https://www.facebook.com/reel/1914716999884969/",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1015135337960212/",
+   "code": "1015135337960212",
+   "category": "animals",
+   "likes": 3800,
+   "comments": 140,
+   "publishedAt": "2026-12-29T12:40:16Z",
+   "creatorName": "Peggy and Molly",
    "username": null
   }
  ]
