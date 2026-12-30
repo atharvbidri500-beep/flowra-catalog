@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-30T06:58:16.702665Z",
- "source": "223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +79IG marathi/south/bengali-fashion/memes gate likes>=1500 comments>=4 where metrics exist | 2026-12-29 overnight W1 north IG likes>=10000 comments>=20 +71 | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +33 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +31 | 2026-12-30 00:10 IST north wave 8 lanes instagram likes>=10000 comments>=20 +60 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes | 2026-12-30 04:52 IST scrape-engine2 +156 ({'instagram': 63, 'facebook': 2, 'youtube': 51, 'x': 5, 'tiktok': 7, 'snapchat': 7, 'linkedin': 15, 'reddit': 6}) gate likes>=1500 comments>=4 where metrics exist | 2026-12-30 05:52 IST scrape-engine2 +264 {'facebook': 2, 'instagram': 216, 'reddit': 5, 'tiktok': 7, 'linkedin': 6, 'x': 4, 'snapchat': 4, 'youtube': 20} gate likes>=1500 comments>=4 | 2026-12-30 06:22 IST scrape-engine2 +159 {'facebook': 11, 'instagram': 79, 'reddit': 16, 'x': 1, 'tiktok': 14, 'snapchat': 11, 'linkedin': 6, 'youtube': 21} gate likes>=1500 comments>=4 where shown | 2026-12-30 06:52 IST scrape-engine2 +203 {'facebook': 5, 'instagram': 138, 'reddit': 2, 'x': 2, 'tiktok': 11, 'snapchat': 13, 'linkedin': 13, 'youtube': 19} gate likes>=1500 comments>=4 | scrape-engine 2026-12-30 07:22 IST +238 {'facebook': 6, 'instagram': 166, 'reddit': 12, 'x': 7, 'tiktok': 9, 'snapchat': 10, 'linkedin': 15, 'youtube': 13} gate likes>=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0 | 2026-12-30 10:22 IST hourly +174 (IG83 hindi-comedy/dance-cricket-punjabi/south-fashion-food, FB63 global-animals-family/marathi-bengali, social28 {'youtube': 22, 'reddit': 1, 'snapchat': 4, 'linkedin': 1}) viraloutliers +0 gate likes>=1500 comments>=4 | 2026-12-30 11:22 IST hourly +44 IG hindi/marathi/memes/dance/cricket | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation",
+ "harvestedAt": "2026-12-30T07:56:31Z",
+ "source": ">=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0 | 2026-12-30 10:22 IST hourly +174 (IG83 hindi-comedy/dance-cricket-punjabi/south-fashion-food, FB63 global-animals-family/marathi-bengali, social28 {'youtube': 22, 'reddit': 1, 'snapchat': 4, 'linkedin': 1}) viraloutliers +0 gate likes>=1500 comments>=4 | 2026-12-30 11:22 IST hourly +44 IG hindi/marathi/memes/dance/cricket | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation | 2026-12-30 13:22 IST scrape-engine2 +103 {'facebook': 25, 'instagram': 35, 'tiktok': 5, 'linkedin': 11, 'snapchat': 8, 'youtube': 19} gate likes>=1500 comments>=4 where visible",
  "reels": [
   {
    "url": "https://www.instagram.com/reel/DY9ESEISkHk/",
@@ -198144,6 +198144,356 @@
    "publishedAt": null,
    "creatorName": "Karan Aujla",
    "username": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg2A841zLK_/",
+   "code": "Dg2A841zLK_",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "creatorName": null,
+   "username": "tto.sagi"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfmE4Aptwqd/",
+   "code": "DfmE4Aptwqd",
+   "category": "tech",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-11T00:00:00Z",
+   "creatorName": null,
+   "username": "oleksa.ley"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfHckf3oxQ3/",
+   "code": "DfHckf3oxQ3",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-10-30T00:00:00Z",
+   "creatorName": null,
+   "username": "marsha_du_"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Ddc_TKxv3Mb/",
+   "code": "Ddc_TKxv3Mb",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-09-19T00:00:00Z",
+   "creatorName": null,
+   "username": "oato_1"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgbC5m8vTnB/",
+   "code": "DgbC5m8vTnB",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-02T00:00:00Z",
+   "creatorName": null,
+   "username": "bobybraps"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaZBKYIm0u/",
+   "code": "DgaZBKYIm0u",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-02T00:00:00Z",
+   "creatorName": null,
+   "username": "oreemart"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaqVU6NhXg/",
+   "code": "DgaqVU6NhXg",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-02T00:00:00Z",
+   "creatorName": null,
+   "username": "itsthemcfarlands"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaAL3RMpX7/",
+   "code": "DgaAL3RMpX7",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-01T00:00:00Z",
+   "creatorName": null,
+   "username": "imdainii"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgQcx4rB7lE/",
+   "code": "DgQcx4rB7lE",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-28T00:00:00Z",
+   "creatorName": null,
+   "username": "fabio"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgMrFbSoMx8/",
+   "code": "DgMrFbSoMx8",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-26T00:00:00Z",
+   "creatorName": null,
+   "username": "gongjunora"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgUBpy_haxz/",
+   "code": "DgUBpy_haxz",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-29T00:00:00Z",
+   "creatorName": null,
+   "username": "munchies.by.michelle"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgTRhtmsi_b/",
+   "code": "DgTRhtmsi_b",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-29T00:00:00Z",
+   "creatorName": null,
+   "username": "kyleistook"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Df-zPsryhY-/",
+   "code": "Df-zPsryhY-",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-21T00:00:00Z",
+   "creatorName": null,
+   "username": "sein.yeon"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgHypnOxtX6/",
+   "code": "DgHypnOxtX6",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-24T00:00:00Z",
+   "creatorName": null,
+   "username": "youneszarou"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgaTy6wIRmq/",
+   "code": "DgaTy6wIRmq",
+   "category": "tech",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-02T00:00:00Z",
+   "creatorName": null,
+   "username": "queenofsupercars"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgY3bZSITmc/",
+   "code": "DgY3bZSITmc",
+   "category": "memes",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-01T00:00:00Z",
+   "creatorName": null,
+   "username": "artist_s.g._31"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgYCrdwomGe/",
+   "code": "DgYCrdwomGe",
+   "category": "memes",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-01T00:00:00Z",
+   "creatorName": null,
+   "username": "gigisketchs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgpF-ZpB1Oe/",
+   "code": "DgpF-ZpB1Oe",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-07T00:00:00Z",
+   "creatorName": null,
+   "username": "alphamonto"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DghVVmTyfiU/",
+   "code": "DghVVmTyfiU",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "creatorName": null,
+   "username": "sjbeauty__yoon"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgXNvezTY3w/",
+   "code": "DgXNvezTY3w",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-30T00:00:00Z",
+   "creatorName": null,
+   "username": "callme.moa"
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgpq9Xey5z4/",
+   "code": "Dgpq9Xey5z4",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-07T00:00:00Z",
+   "creatorName": null,
+   "username": "myumyu_zip"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgWxAOCz8lp/",
+   "code": "DgWxAOCz8lp",
+   "category": "memes",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-30T00:00:00Z",
+   "creatorName": null,
+   "username": "illit_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgSpTWIx_AG/",
+   "code": "DgSpTWIx_AG",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-29T00:00:00Z",
+   "creatorName": null,
+   "username": "thefastfoodie.tv"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgNCueeI1f-/",
+   "code": "DgNCueeI1f-",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-26T00:00:00Z",
+   "creatorName": null,
+   "username": "twinkle_sunny7"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgXBoKRS__4/",
+   "code": "DgXBoKRS__4",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-30T00:00:00Z",
+   "creatorName": null,
+   "username": "haaasik.08"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DftaIP7hRvR/",
+   "code": "DftaIP7hRvR",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-14T00:00:00Z",
+   "creatorName": null,
+   "username": "baki_liveaction"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgCU3LITgmX/",
+   "code": "DgCU3LITgmX",
+   "category": "fashion",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-11-22T00:00:00Z",
+   "creatorName": null,
+   "username": "illit_official"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DWbPQALi9HU/",
+   "code": "DWbPQALi9HU",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Samay Raina",
+   "username": "maisamayhoon"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DT743sXD8Ly/",
+   "code": "DT743sXD8Ly",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Nischay Malhan (Triggered Insaan)",
+   "username": "triggeredinsaan"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVk8OVPjwCd/",
+   "code": "DVk8OVPjwCd",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Abhishek Malhan (Fukra Insaan)",
+   "username": "fukra_insaan"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZCDFHIKjbd/",
+   "code": "DZCDFHIKjbd",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Sourav Joshi",
+   "username": "souravjoshivlogs"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DVQIhG6DBl3/",
+   "code": "DVQIhG6DBl3",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Ashish Chanchlani",
+   "username": "ashishchanchlani"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhabrROpz5A/",
+   "code": "DhabrROpz5A",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": "2026-12-26",
+   "creatorName": "Toh_kyaa",
+   "username": "sowhat_animation"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DZPsbe2Myc6/",
+   "code": "DZPsbe2Myc6",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Aanchal Tiwari",
+   "username": "yaaraanchal"
+  },
+  {
+   "url": "https://www.instagram.com/reel/DfxIixLM_4h/",
+   "code": "DfxIixLM_4h",
+   "category": "music",
+   "likes": 2270646,
+   "comments": 47075,
+   "publishedAt": "2026-11-15T07:50:51Z",
+   "creatorName": "DILJIT DOSANJH",
+   "username": "diljitdosanjh"
   }
  ]
 }
