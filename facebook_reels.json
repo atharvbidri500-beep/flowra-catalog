@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-30T06:58:16.702665Z",
- "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes | 2026-12-30 04:52 IST scrape-engine2 +156 ({'instagram': 63, 'facebook': 2, 'youtube': 51, 'x': 5, 'tiktok': 7, 'snapchat': 7, 'linkedin': 15, 'reddit': 6}) gate likes>=1500 comments>=4 where metrics exist | 2026-12-30 05:52 IST scrape-engine2 +264 {'facebook': 2, 'instagram': 216, 'reddit': 5, 'tiktok': 7, 'linkedin': 6, 'x': 4, 'snapchat': 4, 'youtube': 20} gate likes>=1500 comments>=4 | 2026-12-30 06:22 IST scrape-engine2 +159 {'facebook': 11, 'instagram': 79, 'reddit': 16, 'x': 1, 'tiktok': 14, 'snapchat': 11, 'linkedin': 6, 'youtube': 21} gate likes>=1500 comments>=4 where shown | 2026-12-30 06:52 IST scrape-engine2 +203 {'facebook': 5, 'instagram': 138, 'reddit': 2, 'x': 2, 'tiktok': 11, 'snapchat': 13, 'linkedin': 13, 'youtube': 19} gate likes>=1500 comments>=4 | scrape-engine 2026-12-30 07:22 IST +238 {'facebook': 6, 'instagram': 166, 'reddit': 12, 'x': 7, 'tiktok': 9, 'snapchat': 10, 'linkedin': 15, 'youtube': 13} gate likes>=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0 | 2026-12-30 10:22 IST hourly +174 (IG83 hindi-comedy/dance-cricket-punjabi/south-fashion-food, FB63 global-animals-family/marathi-bengali, social28 {'youtube': 22, 'reddit': 1, 'snapchat': 4, 'linkedin': 1}) viraloutliers +0 gate likes>=1500 comments>=4 | 2026-12-30 11:22 IST hourly +37 FB tamil/telugu/bengali/animals/food | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation",
+ "harvestedAt": "2026-12-30T07:56:31Z",
+ "source": ">=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0 | 2026-12-30 10:22 IST hourly +174 (IG83 hindi-comedy/dance-cricket-punjabi/south-fashion-food, FB63 global-animals-family/marathi-bengali, social28 {'youtube': 22, 'reddit': 1, 'snapchat': 4, 'linkedin': 1}) viraloutliers +0 gate likes>=1500 comments>=4 | 2026-12-30 11:22 IST hourly +37 FB tamil/telugu/bengali/animals/food | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation | 2026-12-30 13:22 IST scrape-engine2 +103 {'facebook': 25, 'instagram': 35, 'tiktok': 5, 'linkedin': 11, 'snapchat': 8, 'youtube': 19} gate likes>=1500 comments>=4 where visible",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1861646211679896/",
@@ -61800,6 +61800,256 @@
    "comments": null,
    "publishedAt": null,
    "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/973769178303368/",
+   "code": "973769178303368",
+   "category": "dance",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1835712174171131/",
+   "code": "1835712174171131",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Flavio Belardo",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2227409244645397/",
+   "code": "2227409244645397",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Flavio Belardo",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1630705639058008/",
+   "code": "1630705639058008",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Robert René",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1485344493319273/",
+   "code": "1485344493319273",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Ryan Cayabyab",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/248721399612443/",
+   "code": "248721399612443",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/214061232868658/",
+   "code": "214061232868658",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1810193583486270/",
+   "code": "1810193583486270",
+   "category": "comedy",
+   "likes": 15000,
+   "comments": 300,
+   "publishedAt": "2026-09-03T16:42:14Z",
+   "creatorName": "Iam Neha",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1197802462218689/",
+   "code": "1197802462218689",
+   "category": "comedy",
+   "likes": 24000,
+   "comments": 130,
+   "publishedAt": "2026-03-24T12:47:12Z",
+   "creatorName": "Double Doze",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1790717085222417/",
+   "code": "1790717085222417",
+   "category": "family",
+   "likes": 6200,
+   "comments": 16,
+   "publishedAt": "2026-03-30T11:55:23Z",
+   "creatorName": "Best Bhojpuri video 01",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2116389079017833/",
+   "code": "2116389079017833",
+   "category": "comedy",
+   "likes": 170000,
+   "comments": 330,
+   "publishedAt": "2026-11-01T09:34:35Z",
+   "creatorName": "krishna kumar yadav420",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1368746435304465/",
+   "code": "1368746435304465",
+   "category": "comedy",
+   "likes": 63000,
+   "comments": 220,
+   "publishedAt": "2026-12-11T14:17:24Z",
+   "creatorName": "Oyedevu01",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1081112761367095/",
+   "code": "1081112761367095",
+   "category": "family",
+   "likes": 2100,
+   "comments": 12,
+   "publishedAt": "2026-10-06T13:19:27Z",
+   "creatorName": "Suraj Actor",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1023523523652554/",
+   "code": "1023523523652554",
+   "category": "food",
+   "likes": 2700,
+   "comments": 120,
+   "publishedAt": "2026-12-21T07:05:31Z",
+   "creatorName": "Bhukkadmahi",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1101123342444159/",
+   "code": "1101123342444159",
+   "category": "food",
+   "likes": 54000,
+   "comments": 130,
+   "publishedAt": "2026-08-28T12:05:17Z",
+   "creatorName": "The Great Indian Foodie",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/37101818726131018/",
+   "code": "37101818726131018",
+   "category": "food",
+   "likes": 28000,
+   "comments": 83,
+   "publishedAt": "2026-07-20T09:04:22Z",
+   "creatorName": "Ayyub _Ali",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1911212369478452/",
+   "code": "1911212369478452",
+   "category": "food",
+   "likes": 2000,
+   "comments": 7,
+   "publishedAt": "2026-01-20T14:43:32Z",
+   "creatorName": "Suman's World",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/961821536564502/",
+   "code": "961821536564502",
+   "category": "food",
+   "likes": 44000,
+   "comments": 110,
+   "publishedAt": "2026-05-10T08:33:26Z",
+   "creatorName": "KL BRO Biju Rithvik",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1045836661463141/",
+   "code": "1045836661463141",
+   "category": "food",
+   "likes": 3100,
+   "comments": 53,
+   "publishedAt": "2026-06-29T14:29:07Z",
+   "creatorName": "Rani Tomar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1215590636632556/",
+   "code": "1215590636632556",
+   "category": "food",
+   "likes": 5600,
+   "comments": 12,
+   "publishedAt": "2026-01-16T14:45:11Z",
+   "creatorName": "nick food girl",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1145669753675445/",
+   "code": "1145669753675445",
+   "category": "food",
+   "likes": 2300,
+   "comments": 110,
+   "publishedAt": "2025-10-02T14:04:57Z",
+   "creatorName": "Tspeed",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1180224234314325/",
+   "code": "1180224234314325",
+   "category": "food",
+   "likes": 2500,
+   "comments": 1400,
+   "publishedAt": "2025-12-25T09:04:20Z",
+   "creatorName": "Amma Ki Thaali",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4407916742755403/",
+   "code": "4407916742755403",
+   "category": "food",
+   "likes": 13000,
+   "comments": 42,
+   "publishedAt": "2026-10-07T06:51:16Z",
+   "creatorName": "Hmm",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/953858514032954/",
+   "code": "953858514032954",
+   "category": "food",
+   "likes": 87000,
+   "comments": 78,
+   "publishedAt": "2026-04-26T02:13:21Z",
+   "creatorName": "As Gaming",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2539560453147673/",
+   "code": "2539560453147673",
+   "category": "food",
+   "likes": 37000,
+   "comments": 460,
+   "publishedAt": "2026-06-04T15:10:42Z",
+   "creatorName": "Livewithvaani",
    "username": null
   }
  ]
