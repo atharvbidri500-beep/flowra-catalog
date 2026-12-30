@@ -1,6 +1,6 @@
 {
- "harvestedAt": "2026-12-30T02:57:17Z",
- "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes | 2026-12-30 04:52 IST scrape-engine2 +156 ({'instagram': 63, 'facebook': 2, 'youtube': 51, 'x': 5, 'tiktok': 7, 'snapchat': 7, 'linkedin': 15, 'reddit': 6}) gate likes>=1500 comments>=4 where metrics exist | 2026-12-30 05:52 IST scrape-engine2 +264 {'facebook': 2, 'instagram': 216, 'reddit': 5, 'tiktok': 7, 'linkedin': 6, 'x': 4, 'snapchat': 4, 'youtube': 20} gate likes>=1500 comments>=4 | 2026-12-30 06:22 IST scrape-engine2 +159 {'facebook': 11, 'instagram': 79, 'reddit': 16, 'x': 1, 'tiktok': 14, 'snapchat': 11, 'linkedin': 6, 'youtube': 21} gate likes>=1500 comments>=4 where shown | 2026-12-30 06:52 IST scrape-engine2 +203 {'facebook': 5, 'instagram': 138, 'reddit': 2, 'x': 2, 'tiktok': 11, 'snapchat': 13, 'linkedin': 13, 'youtube': 19} gate likes>=1500 comments>=4 | scrape-engine 2026-12-30 07:22 IST +238 {'facebook': 6, 'instagram': 166, 'reddit': 12, 'x': 7, 'tiktok': 9, 'snapchat': 10, 'linkedin': 15, 'youtube': 13} gate likes>=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403",
+ "harvestedAt": "2026-12-30T04:32:16Z",
+ "source": ") gate likes>=1500 comments>=4 | scrape-engine 2026-12-29 22:52 IST +430 ({'facebook': 94, 'instagram': 223, 'reddit': 11, 'x': 4, 'tiktok': 10, 'snapchat': 15, 'linkedin': 16, 'youtube': 57}) gate likes>=1500 comments>=4 | 2026-12-29 23:22 IST scrape-engine2 +432 total | 2026-12-29 23:22 IST hourly +15FB global animals/food/dance (hindi lane 429, 0) | 2026-12-29 overnight W2 north FB+IG likes>=10000 comments>=20 +17 | 2026-12-29 overnight W3 north dance/food/family likes>=10000 comments>=20 +23 | 2026-12-30 00:10 IST north wave 8 lanes facebook likes>=10000 comments>=20 +35 | 2026-12-30 02:52 IST scrape-engine2 +374 ({'instagram': 143, 'facebook': 18, 'youtube': 43, 'x': 1, 'tiktok': 11, 'snapchat': 20, 'linkedin': 13, 'reddit': 125}) gate likes>=1500 comments>=4 where shown | 2026-12-30 03:22 IST hourly +41IG +26FB +31social marathi/south/bengali-punjabi/global gate likes>=1500 comments>=4 | 2026-12-30 03:52 IST scrape-engine2 +320 (IG167 FB67 YT38 X3 TikTok10 Snap7 LinkedIn10 Reddit18) gate likes>=1500 comments>=4 | 2026-12-30 04:22 IST scrape-engine2 +164 (IG59 FB15 YT14 X1 TikTok17 Snap10 LinkedIn19 Reddit29) gate likes>=1500 comments>=4 where shown; search 429 hit most lanes | 2026-12-30 04:52 IST scrape-engine2 +156 ({'instagram': 63, 'facebook': 2, 'youtube': 51, 'x': 5, 'tiktok': 7, 'snapchat': 7, 'linkedin': 15, 'reddit': 6}) gate likes>=1500 comments>=4 where metrics exist | 2026-12-30 05:52 IST scrape-engine2 +264 {'facebook': 2, 'instagram': 216, 'reddit': 5, 'tiktok': 7, 'linkedin': 6, 'x': 4, 'snapchat': 4, 'youtube': 20} gate likes>=1500 comments>=4 | 2026-12-30 06:22 IST scrape-engine2 +159 {'facebook': 11, 'instagram': 79, 'reddit': 16, 'x': 1, 'tiktok': 14, 'snapchat': 11, 'linkedin': 6, 'youtube': 21} gate likes>=1500 comments>=4 where shown | 2026-12-30 06:52 IST scrape-engine2 +203 {'facebook': 5, 'instagram': 138, 'reddit': 2, 'x': 2, 'tiktok': 11, 'snapchat': 13, 'linkedin': 13, 'youtube': 19} gate likes>=1500 comments>=4 | scrape-engine 2026-12-30 07:22 IST +238 {'facebook': 6, 'instagram': 166, 'reddit': 12, 'x': 7, 'tiktok': 9, 'snapchat': 10, 'linkedin': 15, 'youtube': 13} gate likes>=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0",
  "reels": [
   {
    "url": "https://www.facebook.com/reel/1861646211679896/",
@@ -59250,6 +59250,316 @@
    "comments": null,
    "publishedAt": null,
    "creatorName": "Javed Alam",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1159941485370455/",
+   "code": "1159941485370455",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "NOAA Fisheries Service",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/717604434679634/",
+   "code": "717604434679634",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Costa Georgiadis Official",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/984813673947427/",
+   "code": "984813673947427",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2034323437274397/",
+   "code": "2034323437274397",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1825328078757265/",
+   "code": "1825328078757265",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3045452692468023/",
+   "code": "3045452692468023",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "The Irish Rovers",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2687548085027982/",
+   "code": "2687548085027982",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2426272231473019/",
+   "code": "2426272231473019",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Cab Calloway",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1760839095656790/",
+   "code": "1760839095656790",
+   "category": "dance",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1470908898550115/",
+   "code": "1470908898550115",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Jeorge the Dodo Bird",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2367528963788529/",
+   "code": "2367528963788529",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1516455440542106/",
+   "code": "1516455440542106",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Savagemomlife",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1544707264148227/",
+   "code": "1544707264148227",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3060260524181743/",
+   "code": "3060260524181743",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2095195071184962/",
+   "code": "2095195071184962",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "James Marsters",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1476399571128066/",
+   "code": "1476399571128066",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1079079906557030/",
+   "code": "1079079906557030",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1401536251946090/",
+   "code": "1401536251946090",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1120960064330045/",
+   "code": "1120960064330045",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Dick Van Dyke",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4191564131150079/",
+   "code": "4191564131150079",
+   "category": "music",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2004809207348795/",
+   "code": "2004809207348795",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1772835374399411/",
+   "code": "1772835374399411",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2376289413157769/",
+   "code": "2376289413157769",
+   "category": "motivation",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1395406365916131/",
+   "code": "1395406365916131",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1802627787049463/",
+   "code": "1802627787049463",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4514155542134302/",
+   "code": "4514155542134302",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/966308256448537/",
+   "code": "966308256448537",
+   "category": "comedy",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1148999057980155/",
+   "code": "1148999057980155",
+   "category": "family",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1795819265878990/",
+   "code": "1795819265878990",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1536837648507786/",
+   "code": "1536837648507786",
+   "category": "animals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": null,
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1904505554057023/",
+   "code": "1904505554057023",
+   "category": "festivals",
+   "likes": null,
+   "comments": null,
+   "publishedAt": null,
+   "creatorName": "Margo",
    "username": null
   }
  ]
