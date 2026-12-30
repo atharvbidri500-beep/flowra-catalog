@@ -1,5 +1,5 @@
 {
- "harvestedAt": "2026-12-30T07:56:31Z",
+ "harvestedAt": "2026-12-30T07:57:47.482Z",
  "source": ">=1500 comments>=4 where visible | 2026-12-30 07:52 IST scrape-engine2 +137 {'instagram': 82, 'reddit': 12, 'x': 1, 'tiktok': 3, 'linkedin': 10, 'snapchat': 20, 'youtube': 9} gate likes>=1500 comments>=4 | 2026-12-30 08:22 IST scrape-engine2 +149 {'facebook': 16, 'instagram': 44, 'reddit': 27, 'tiktok': 11, 'snapchat': 8, 'linkedin': 12, 'x': 2, 'youtube': 29} gate likes>=1500 comments>=4 where shown; 429 on IG global/marathi/punjabi-bengali/south page-fetch, reddit RSS 403 | 2026-12-30 09:52 IST scrape-engine2 +195 {'facebook': 31, 'instagram': 56, 'reddit': 36, 'tiktok': 8, 'linkedin': 13, 'x': 2, 'youtube': 49} gate likes>=1500 comments>=4 where shown; IG marathi 0 FB hindi 0 (index/source limit), snapchat 0 | 2026-12-30 10:22 IST hourly +174 (IG83 hindi-comedy/dance-cricket-punjabi/south-fashion-food, FB63 global-animals-family/marathi-bengali, social28 {'youtube': 22, 'reddit': 1, 'snapchat': 4, 'linkedin': 1}) viraloutliers +0 gate likes>=1500 comments>=4 | 2026-12-30 11:22 IST hourly +37 FB tamil/telugu/bengali/animals/food | 2026-12-30 11:22 IST scrape-engine2 +171 {'instagram': 40, 'facebook': 2, 'youtube': 52, 'reddit': 36, 'snapchat': 18, 'linkedin': 12, 'tiktok': 11, 'x': 0} gate likes>=1500 comments>=4 where shown; IG hindi/FB hindi 0 (403/429/index), X 0 | 2026-12-30 11:52 IST scrape-engine2 +52 {'instagram': 16, 'reddit': 1, 'tiktok': 1, 'snapchat': 5, 'linkedin': 9, 'youtube': 20} gate likes>=1500 comments>=4 where shown; FB-hindi 0 X 0 reddit RSS 403, search-index saturation | 2026-12-30 12:22 IST scrape-engine2 +36 {'facebook': 2, 'instagram': 7, 'reddit': 6, 'tiktok': 1, 'snapchat': 2, 'linkedin': 4, 'threads': 2, 'youtube': 12} gate likes>=1500 comments>=4 where shown; IG-hindi/FB-hindi/IG-south 0, search/browser 429 several lanes, reddit direct blocked, index saturation | 2026-12-30 13:22 IST scrape-engine2 +103 {'facebook': 25, 'instagram': 35, 'tiktok': 5, 'linkedin': 11, 'snapchat': 8, 'youtube': 19} gate likes>=1500 comments>=4 where visible",
  "reels": [
   {
@@ -62050,6 +62050,466 @@
    "comments": 460,
    "publishedAt": "2026-06-04T15:10:42Z",
    "creatorName": "Livewithvaani",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1764606031898554/",
+   "code": "1764606031898554",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 370,
+   "publishedAt": "2026-12-22T13:50:53Z",
+   "creatorName": "Sirbalo Comedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2349613219155450/",
+   "code": "2349613219155450",
+   "category": "comedy",
+   "likes": 6300,
+   "comments": 63,
+   "publishedAt": "2026-12-28T18:38:34Z",
+   "creatorName": "Geetoo Maa",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4525386137673731/",
+   "code": "4525386137673731",
+   "category": "comedy",
+   "likes": 5000,
+   "comments": 25,
+   "publishedAt": "2026-12-20T01:28:58Z",
+   "creatorName": "S.P Comedy",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1417139280328847/",
+   "code": "1417139280328847",
+   "category": "comedy",
+   "likes": 1500,
+   "comments": 27,
+   "publishedAt": "2026-12-29T10:46:05Z",
+   "creatorName": "मराठी जोडी",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2281902899378202/",
+   "code": "2281902899378202",
+   "category": "comedy",
+   "likes": 3700,
+   "comments": 37,
+   "publishedAt": "2026-12-24T13:35:43Z",
+   "creatorName": "Yaadgar Pal",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1162139826420288/",
+   "code": "1162139826420288",
+   "category": "comedy",
+   "likes": 1900,
+   "comments": 19,
+   "publishedAt": "2026-12-24T03:22:08Z",
+   "creatorName": "Kokani Editz",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4833821243513181/",
+   "code": "4833821243513181",
+   "category": "comedy",
+   "likes": 2200,
+   "comments": 13,
+   "publishedAt": "2026-12-25T16:20:00Z",
+   "creatorName": "prashantbarje",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1176710565218170/",
+   "code": "1176710565218170",
+   "category": "comedy",
+   "likes": 2300,
+   "comments": 25,
+   "publishedAt": "2026-12-30T00:36:22Z",
+   "creatorName": "मराठी कॉमेडी शॉर्ट्स",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1175346178476049/",
+   "code": "1175346178476049",
+   "category": "comedy",
+   "likes": 7200,
+   "comments": 230,
+   "publishedAt": "2026-12-23T21:06:26Z",
+   "creatorName": "Boby Kankar Dhol Beats",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1515504583861278/",
+   "code": "1515504583861278",
+   "category": "comedy",
+   "likes": 4500,
+   "comments": 100,
+   "publishedAt": "2026-12-29T08:14:33Z",
+   "creatorName": "Sherwin Bhagu",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1572652504920908/",
+   "code": "1572652504920908",
+   "category": "comedy",
+   "likes": 12000,
+   "comments": 10,
+   "publishedAt": "2026-12-22T09:23:33Z",
+   "creatorName": "Astrr hunii",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1022897450890781/",
+   "code": "1022897450890781",
+   "category": "comedy",
+   "likes": 7000,
+   "comments": 56,
+   "publishedAt": "2026-12-23T04:13:38Z",
+   "creatorName": "Jass_aman67",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1889910712004074/",
+   "code": "1889910712004074",
+   "category": "comedy",
+   "likes": 2100,
+   "comments": 8,
+   "publishedAt": "2026-12-28T04:53:23Z",
+   "creatorName": "Aman Deep",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2129530555101083/",
+   "code": "2129530555101083",
+   "category": "comedy",
+   "likes": 1800,
+   "comments": 130,
+   "publishedAt": "2026-12-28T08:16:44Z",
+   "creatorName": "Soham",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1519048103676063/",
+   "code": "1519048103676063",
+   "category": "comedy",
+   "likes": 3000,
+   "comments": 11,
+   "publishedAt": "2026-12-29T13:52:35Z",
+   "creatorName": "Rong bangla 24",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1720512823108908/",
+   "code": "1720512823108908",
+   "category": "comedy",
+   "likes": 4900,
+   "comments": 47,
+   "publishedAt": "2026-12-29T10:43:58Z",
+   "creatorName": "button figure",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1746029256946874/",
+   "code": "1746029256946874",
+   "category": "comedy",
+   "likes": 55000,
+   "comments": 1100,
+   "publishedAt": "2026-12-23T07:20:12Z",
+   "creatorName": "Madhubani Goswami",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1934815101212799/",
+   "code": "1934815101212799",
+   "category": "comedy",
+   "likes": 4600,
+   "comments": 44,
+   "publishedAt": "2026-12-20T02:30:19Z",
+   "creatorName": "Ayesha Bhattacharya",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2429951404076708/",
+   "code": "2429951404076708",
+   "category": "comedy",
+   "likes": 1500,
+   "comments": 30,
+   "publishedAt": "2026-12-29T08:04:28Z",
+   "creatorName": "Sabikonnaher19",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1991623978088163/",
+   "code": "1991623978088163",
+   "category": "cricket",
+   "likes": 290000,
+   "comments": 160,
+   "publishedAt": "2026-03-14T05:03:46Z",
+   "creatorName": "Udayjeet Bihari",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3555185644646873/",
+   "code": "3555185644646873",
+   "category": "cricket",
+   "likes": 22000,
+   "comments": 220,
+   "publishedAt": "2026-06-20T13:58:57Z",
+   "creatorName": "AB de Villiers",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1002790692105634/",
+   "code": "1002790692105634",
+   "category": "cricket",
+   "likes": 39000,
+   "comments": 54,
+   "publishedAt": "2026-05-14T13:28:39Z",
+   "creatorName": "Chennai Super Kings",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1196206549357188/",
+   "code": "1196206549357188",
+   "category": "cricket",
+   "likes": 31000,
+   "comments": 31,
+   "publishedAt": "2026-01-17T12:18:07Z",
+   "creatorName": "Delhi Capitals",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1635955878124471/",
+   "code": "1635955878124471",
+   "category": "cricket",
+   "likes": 150000,
+   "comments": 130,
+   "publishedAt": "2026-08-29T01:55:10Z",
+   "creatorName": "Dipak Rex",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/762307633002574/",
+   "code": "762307633002574",
+   "category": "cricket",
+   "likes": 30000,
+   "comments": 190,
+   "publishedAt": "2025-07-03T14:48:23Z",
+   "creatorName": "England Cricket",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1430609069098668/",
+   "code": "1430609069098668",
+   "category": "cricket",
+   "likes": 35000,
+   "comments": 170,
+   "publishedAt": "2026-06-29T12:46:45Z",
+   "creatorName": "Gona Dogar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/906624322101574/",
+   "code": "906624322101574",
+   "category": "cricket",
+   "likes": 3800,
+   "comments": 10,
+   "publishedAt": "2026-03-05T15:39:01Z",
+   "creatorName": "Mumbai Indians",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/4584095601871593/",
+   "code": "4584095601871593",
+   "category": "cricket",
+   "likes": 4200,
+   "comments": 12,
+   "publishedAt": "2026-08-03T17:01:37Z",
+   "creatorName": "Chota Pathan",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2230965254463263/",
+   "code": "2230965254463263",
+   "category": "cricket",
+   "likes": 3600,
+   "comments": 4,
+   "publishedAt": "2026-11-09T08:09:29Z",
+   "creatorName": "Enna kathal official",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3332101330306211/",
+   "code": "3332101330306211",
+   "category": "cricket",
+   "likes": 5100,
+   "comments": 13,
+   "publishedAt": "2026-06-17T07:40:56Z",
+   "creatorName": "The Tappu Parmar",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1689497675316166/",
+   "code": "1689497675316166",
+   "category": "cricket",
+   "likes": 6400,
+   "comments": 21,
+   "publishedAt": "2026-05-31T16:38:51Z",
+   "creatorName": "Oye Hoye Prank",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1222794713269650/",
+   "code": "1222794713269650",
+   "category": "food",
+   "likes": 4600,
+   "comments": 11,
+   "publishedAt": "2026-04-04T06:45:09Z",
+   "creatorName": "mouttonorchicken",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2024952598361036/",
+   "code": "2024952598361036",
+   "category": "food",
+   "likes": 2900,
+   "comments": 4,
+   "publishedAt": "2026-01-13T09:13:22Z",
+   "creatorName": "Foody Lalit",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/930526035992162/",
+   "code": "930526035992162",
+   "category": "food",
+   "likes": 3100,
+   "comments": 6,
+   "publishedAt": "2026-02-20T14:23:08Z",
+   "creatorName": "SpicyNjuicy2025",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/3747188852084582/",
+   "code": "3747188852084582",
+   "category": "food",
+   "likes": 1800,
+   "comments": 4,
+   "publishedAt": "2026-01-31T14:30:07Z",
+   "creatorName": "Desi food india vlog",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/864733359481168/",
+   "code": "864733359481168",
+   "category": "food",
+   "likes": 3200,
+   "comments": 6,
+   "publishedAt": "2026-01-02T06:21:34Z",
+   "creatorName": "Foodie Bite 2.0",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/987484690641121/",
+   "code": "987484690641121",
+   "category": "food",
+   "likes": 46000,
+   "comments": 1800,
+   "publishedAt": "2026-11-22T03:01:05Z",
+   "creatorName": "Priyanka KD",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/912142485225034/",
+   "code": "912142485225034",
+   "category": "animals",
+   "likes": 430000,
+   "comments": 760,
+   "publishedAt": "2026-05-28T12:10:07Z",
+   "creatorName": "Kody Antle",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/2151335142098410/",
+   "code": "2151335142098410",
+   "category": "animals",
+   "likes": 6500,
+   "comments": 62,
+   "publishedAt": "2026-05-07T11:01:19Z",
+   "creatorName": "Cincinnati Zoo & Botanical Garden",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/902937856171511/",
+   "code": "902937856171511",
+   "category": "animals",
+   "likes": 95000,
+   "comments": 1500,
+   "publishedAt": "2026-06-27T18:41:07Z",
+   "creatorName": "Ellie Golden Life",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/833091259327270/",
+   "code": "833091259327270",
+   "category": "animals",
+   "likes": 77000,
+   "comments": 920,
+   "publishedAt": "2025-12-11T20:32:48Z",
+   "creatorName": "The ZiggleSnort",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1083527240356020/",
+   "code": "1083527240356020",
+   "category": "animals",
+   "likes": 3800000,
+   "comments": 19000,
+   "publishedAt": "2025-10-27T12:56:10Z",
+   "creatorName": "Aarzoo Khurana Photography",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1076821577698114/",
+   "code": "1076821577698114",
+   "category": "animals",
+   "likes": 30000,
+   "comments": 510,
+   "publishedAt": "2025-07-05T12:18:07Z",
+   "creatorName": "Lucky Lou and Coco Too",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1766253621122517/",
+   "code": "1766253621122517",
+   "category": "family",
+   "likes": 23000,
+   "comments": 140,
+   "publishedAt": "2026-11-13T12:26:45Z",
+   "creatorName": "Little Family, Cute Babies",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1172291144864244/",
+   "code": "1172291144864244",
+   "category": "animals",
+   "likes": 5000,
+   "comments": 230,
+   "publishedAt": "2025-11-14T04:40:31Z",
+   "creatorName": "Jack Vale",
+   "username": null
+  },
+  {
+   "url": "https://www.facebook.com/reel/1402474331656828/",
+   "code": "1402474331656828",
+   "category": "animals",
+   "likes": 3800,
+   "comments": 120,
+   "publishedAt": "2026-01-07T22:15:06Z",
+   "creatorName": "Purrfect Moments",
    "username": null
   }
  ]
